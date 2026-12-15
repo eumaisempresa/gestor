@@ -123,14 +123,15 @@ class CurriculumTests(unittest.TestCase):
         ]
         self.assertEqual(len(set(signatures)), 10)
 
-    def test_footer_has_ecosystem_author_and_other_published_tracks(self):
+    def test_footer_has_ecosystem_author_and_all_published_tracks(self):
         index = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertIn('href="https://www.eumaisempresa.com.br"', index)
         self.assertIn('href="https://eumaisempresa.github.io/empreender/"', index)
         self.assertIn('href="https://eumaisempresa.github.io/negocio/"', index)
+        self.assertIn('href="https://eumaisempresa.github.io/gestor/"', index)
         self.assertIn("EU+ Empresa", index)
         self.assertIn("Bruno Vieira, Administrador", index)
-        self.assertIn("CRA: a preencher", index)
+        self.assertIn("CRA: __________________", index)
         self.assertNotIn("backend", index.lower())
 
     def test_site_keeps_local_storage_namespace_and_certificate_rules(self):
