@@ -1,0 +1,152 @@
+{
+  "course_id": "curso-07",
+  "slug": "delegacao-e-responsabilizacao",
+  "title": "Delegação, Autonomia e Responsabilização",
+  "summary": "Aprenda a delegar resultados com clareza, oferecer autonomia com limites proporcionais e acompanhar o trabalho sem confundir controle com apoio.",
+  "objective": "Ao concluir o curso, a pessoa gestora será capaz de escolher o que delegar, combinar resultados e critérios de qualidade, definir autoridade e limites, prover recursos e informação, estabelecer acompanhamentos proporcionais, oferecer feedback e revisar a delegação para ampliar autonomia com responsabilidade.",
+  "modules": [
+    {
+      "number": 1,
+      "title": "Prontidão, contexto e escolha do que delegar",
+      "outcome": "Analisar o contexto, a prontidão da pessoa ou equipe e o risco da tarefa para escolher o que delegar e qual apoio inicial oferecer.",
+      "lesson": "Delegar começa antes da conversa: envolve escolher uma responsabilidade adequada ao contexto. Considere o resultado a alcançar, a complexidade, os riscos, a experiência disponível e o interesse da pessoa ou equipe. Prontidão não é um rótulo fixo; depende da tarefa, das informações e das condições presentes. Uma pessoa pode atuar com autonomia em uma atividade e precisar de orientação em outra. Diferencie tarefa, responsabilidade e resultado: delegar não é apenas distribuir ações, mas combinar uma entrega sob responsabilidade compartilhada e visível. Quando o risco for alto ou a situação for nova, comece com escopo menor, apoio mais próximo e critérios explícitos. Confirme sempre o contexto antes de ampliar a autonomia.",
+      "activity": "Em 30 minutos, liste cinco responsabilidades reais da sua área. Para cada uma, registre resultado, complexidade, riscos, prontidão percebida e apoio necessário. Escolha uma para delegar, justifique a escolha em três frases e defina uma primeira conversa de alinhamento. Valide se a escolha é viável com as informações disponíveis.",
+      "book_prompt": "Registre no seu caderno de gestão: responsabilidade escolhida, contexto atual, prontidão relacionada a esta tarefa, riscos principais, apoio inicial e motivo para delegar agora. Reutilize o registro antes de novas delegações.",
+      "quiz": {
+        "question": "Qual análise apoia melhor uma decisão inicial sobre o que delegar?",
+        "options": [
+          "Delegar sempre a tarefa mais simples, independentemente do contexto.",
+          "Considerar resultado, risco, complexidade, prontidão específica e apoio disponível.",
+          "Delegar apenas atividades que a pessoa já executou muitas vezes.",
+          "Escolher a tarefa com maior visibilidade para demonstrar confiança."
+        ],
+        "answer_index": 1,
+        "explanation": "A alternativa correta combina as variáveis que tornam a delegação adequada ao contexto. Prontidão é específica para a responsabilidade e pode ser desenvolvida com apoio; simplicidade, experiência prévia ou visibilidade isoladas não bastam."
+      }
+    },
+    {
+      "number": 2,
+      "title": "Resultado esperado e critérios de qualidade",
+      "outcome": "Traduzir uma delegação em resultado observável, critérios de qualidade, prazo e condições de aceite compreensíveis.",
+      "lesson": "Uma delegação clara descreve o que precisa estar diferente ou disponível ao final, e não apenas uma lista de passos. Combine o resultado esperado em linguagem observável: qual entrega será produzida, para quem, até quando e como será considerada adequada. Critérios de qualidade podem incluir completude, precisão, utilidade, segurança, acessibilidade ou aderência a um padrão já existente, conforme o contexto. Evite detalhar cada movimento quando o objetivo é desenvolver autonomia. Diferencie requisito essencial de preferência pessoal. Peça à pessoa ou equipe que reformule o combinado com suas próprias palavras e explicite dúvidas. Se o resultado depender de terceiros ou de condições incertas, registre essas dependências e confirme o que será feito caso mudem.",
+      "activity": "Em 25 minutos, transforme uma delegação vaga, como “cuide desse assunto”, em um acordo de uma página. Escreva resultado, público, prazo, critérios essenciais de qualidade, dependências e forma de aceite. Peça a alguém que leia e aponte ambiguidades; revise o texto com base nessa leitura.",
+      "book_prompt": "Crie um modelo reutilizável com os campos: resultado esperado, público ou usuário, prazo, critérios essenciais, dependências, evidência de conclusão e perguntas abertas. Guarde uma versão preenchida como exemplo de referência.",
+      "quiz": {
+        "question": "Qual formulação favorece autonomia sem perder clareza?",
+        "options": [
+          "Faça exatamente cada passo que eu faria e me consulte a todo momento.",
+          "Resolva isso do melhor jeito possível, sem necessidade de alinhamento.",
+          "Entregue o resultado combinado até o prazo, atendendo aos critérios essenciais de qualidade e às condições de aceite.",
+          "Siga o padrão que está na minha cabeça; depois verificaremos se ficou bom."
+        ],
+        "answer_index": 2,
+        "explanation": "A alternativa correta define resultado, prazo, critérios e aceite, deixando espaço para a pessoa decidir como trabalhar. As outras opções são excessivamente controladoras, vagas ou dependem de expectativas não explicitadas."
+      }
+    },
+    {
+      "number": 3,
+      "title": "Autoridade, limites e decisões",
+      "outcome": "Definir quais decisões podem ser tomadas com autonomia, quais limites devem ser respeitados e quando escalar uma questão.",
+      "lesson": "Autonomia precisa de fronteiras compreensíveis. Ao delegar, esclareça o que a pessoa ou equipe pode decidir sem autorização, o que exige consulta e o que permanece sob decisão gerencial ou institucional. Limites podem envolver escopo, compromissos assumidos, uso de recursos, confidencialidade, segurança, impacto sobre outras áreas e padrões internos. Não presuma que silêncio significa autorização. Combine sinais para escalar: risco maior que o previsto, conflito de prioridades, dependência bloqueada, mudança relevante no contexto ou impossibilidade de cumprir um critério essencial. A autoridade deve ser suficiente para realizar o resultado, mas não maior do que o necessário. Quando regras externas ou internas forem determinantes, confirme a orientação aplicável com a área responsável.",
+      "activity": "Em 35 minutos, escolha uma responsabilidade delegável e desenhe uma matriz de decisões com três colunas: pode decidir, deve consultar e deve escalar. Inclua pelo menos quatro exemplos de decisão e um sinal de mudança de contexto. Revise a matriz com a pessoa responsável pela execução.",
+      "book_prompt": "Mantenha um registro de fronteiras de decisão: escopo da autoridade, limites, exemplos de decisões autônomas, situações de consulta, gatilhos de escalonamento e responsável por orientar dúvidas.",
+      "quiz": {
+        "question": "O que caracteriza um limite bem definido na delegação?",
+        "options": [
+          "Uma regra para consultar a gestão sobre qualquer detalhe.",
+          "Uma fronteira explícita que orienta decisões e indica quando consultar ou escalar.",
+          "A transferência total do risco para quem executa.",
+          "Uma autorização ampla, sem necessidade de considerar impactos em outras áreas."
+        ],
+        "answer_index": 1,
+        "explanation": "Um limite adequado orienta a decisão sem bloquear a autonomia e torna visível quando a situação exige consulta ou escalonamento. Ele não elimina a responsabilidade gerencial nem transforma toda decisão em dependência."
+      }
+    },
+    {
+      "number": 4,
+      "title": "Recursos, informação e apoio",
+      "outcome": "Assegurar que a delegação venha acompanhada de recursos, informações, acessos e apoio compatíveis com o resultado esperado.",
+      "lesson": "Não é razoável cobrar autonomia sem criar condições para exercê-la. Antes de iniciar, verifique quais informações, acessos, ferramentas, tempo, pessoas de referência e autorizações são necessários. Separe o que já está disponível do que precisa ser providenciado e combine quem fará cada ação. Apoio não significa assumir a tarefa de volta; pode incluir explicar o contexto, apresentar fontes, remover um bloqueio, conectar especialistas ou revisar uma decisão crítica. Também é importante declarar o que não está disponível e negociar uma alternativa realista. Pergunte o que a pessoa ou equipe considera necessário, em vez de presumir. Se o recurso essencial não puder ser garantido, revise o escopo, o prazo ou a própria decisão de delegar.",
+      "activity": "Em 30 minutos, faça um mapa de condições para uma delegação atual. Liste informação, acesso, ferramenta, tempo, interlocutores e autoridade necessários. Marque cada item como disponível, pendente ou incerto; defina uma ação e um responsável para os itens pendentes e renegocie o que não puder ser assegurado.",
+      "book_prompt": "Use um checklist reutilizável de apoio: contexto, dados, acessos, ferramentas, tempo, interlocutores, autorização, riscos e canal para dúvidas. Registre a data de revisão e as pendências assumidas.",
+      "quiz": {
+        "question": "Qual atitude demonstra apoio sem retirar a responsabilidade delegada?",
+        "options": [
+          "Refazer a entrega para garantir que fique exatamente como a gestão faria.",
+          "Disponibilizar informação, remover bloqueios e combinar momentos para dúvidas e decisões críticas.",
+          "Esperar a pessoa descobrir sozinha todos os recursos necessários.",
+          "Manter os acessos e informações com a gestão para preservar controle."
+        ],
+        "answer_index": 1,
+        "explanation": "A alternativa correta oferece condições e suporte mantendo a execução sob responsabilidade de quem recebeu a delegação. Refazer, esconder recursos ou abandonar a pessoa confundem controle, omissão e apoio."
+      }
+    },
+    {
+      "number": 5,
+      "title": "Pontos de acompanhamento proporcionais",
+      "outcome": "Planejar acompanhamentos proporcionais ao risco, à novidade e à prontidão, usando evidências do trabalho para apoiar sem microgerenciar.",
+      "lesson": "Acompanhamento é uma forma de apoio e aprendizagem, não uma inspeção contínua. Defina pontos de contato antes de começar, considerando risco, novidade, interdependências e prontidão para aquela responsabilidade. O acompanhamento pode ocorrer por marco de entrega, conversa breve, revisão de evidência ou sinal previamente combinado. Cada ponto deve responder a uma pergunta útil: o resultado continua viável? surgiu algum bloqueio? alguma decisão precisa ser tomada? Evite pedir atualizações sem finalidade ou alterar o combinado a cada contato. Se o trabalho estiver estável e os critérios forem atendidos, reduza a frequência. Se aparecer risco relevante, aumente o apoio temporariamente e registre a razão. Diferencie acompanhamento de vigilância: o foco é preservar condições, qualidade e capacidade de decisão.",
+      "activity": "Em 25 minutos, desenhe um plano de acompanhamento para uma delegação: marcos, evidências esperadas, perguntas de cada encontro, canal e frequência. Justifique por que o plano é proporcional ao risco e indique o que faria para reduzir ou aumentar o acompanhamento.",
+      "book_prompt": "Registre para cada delegação: risco e novidade, marcos, evidências, perguntas de apoio, frequência, gatilhos de ajuste e data para revisar se o acompanhamento ainda é proporcional.",
+      "quiz": {
+        "question": "Como escolher a frequência de acompanhamento?",
+        "options": [
+          "Usar a mesma frequência para todas as pessoas e responsabilidades.",
+          "Acompanhar apenas no prazo final, para não interferir.",
+          "Definir a frequência considerando risco, novidade, interdependências e prontidão, ajustando conforme evidências.",
+          "Solicitar atualizações diárias até que a entrega termine."
+        ],
+        "answer_index": 2,
+        "explanation": "A frequência proporcional considera as condições da delegação e pode mudar com o que for observado. Uma regra fixa, o abandono até o final ou a atualização diária para todos não distinguem apoio de microgestão."
+      }
+    },
+    {
+      "number": 6,
+      "title": "Responsabilização, feedback e correção de rota",
+      "outcome": "Conduzir responsabilização com fatos, feedback útil e correção de rota, preservando respeito, aprendizagem e clareza sobre compromissos.",
+      "lesson": "Responsabilizar é tornar compromissos, evidências e consequências de decisões visíveis; não é procurar culpados. Quando houver desvio, compare o combinado com o que ocorreu, descreva fatos observáveis e explore causas: entendimento, recurso, decisão, dependência, capacidade ou mudança de contexto. Dê feedback específico sobre o impacto e o próximo passo, evitando rótulos pessoais. Se o resultado ainda for recuperável, negocie uma correção de rota com nova prioridade, prazo, apoio ou escopo, registrando o acordo. Se houver repetição, trate o padrão com mais profundidade e reveja a delegação. A gestão também deve examinar sua parte: expectativas vagas, autoridade insuficiente ou acompanhamento inadequado. Em situações sensíveis, confirme os procedimentos e responsabilidades aplicáveis no contexto.",
+      "activity": "Em 40 minutos, simule uma conversa sobre uma entrega que não atendeu a um critério. Escreva o combinado, os fatos observados, o impacto, as perguntas sobre causas, a correção de rota e o novo acompanhamento. Pratique uma abertura sem acusação e peça feedback sobre clareza e respeito.",
+      "book_prompt": "Use um registro de responsabilização com: compromisso, evidência, impacto, causas a investigar, contribuição da gestão, feedback, decisão de correção, apoio, novo prazo e critério de verificação.",
+      "quiz": {
+        "question": "Qual é uma abordagem adequada diante de um desvio na entrega?",
+        "options": [
+          "Repreender a pessoa imediatamente para reforçar autoridade.",
+          "Ignorar o desvio para preservar a autonomia.",
+          "Comparar o combinado aos fatos, investigar causas e combinar uma correção de rota verificável.",
+          "Retirar toda a responsabilidade e assumir a tarefa sem conversa."
+        ],
+        "answer_index": 2,
+        "explanation": "A alternativa correta combina clareza, investigação e ação verificável. Repreender, ignorar ou assumir tudo impede aprendizagem e não esclarece como recuperar o resultado ou ajustar a delegação."
+      }
+    },
+    {
+      "number": 7,
+      "title": "Revisar a delegação e ampliar autonomia",
+      "outcome": "Revisar o acordo de delegação com base em evidências e decidir como manter, ajustar ou ampliar a autonomia com responsabilidade.",
+      "lesson": "Delegação é um acordo que pode evoluir. Ao concluir um ciclo, revise o resultado, os critérios, as decisões tomadas, os apoios usados, os pontos de acompanhamento e os desvios. Pergunte o que a pessoa ou equipe já consegue decidir com segurança, onde ainda precisa de apoio e qual novo limite pode ser testado. Ampliar autonomia não significa simplesmente retirar acompanhamento; significa aumentar o espaço de decisão de modo gradual, mantendo critérios, sinais de escalonamento e revisão. Também pode ser necessário reduzir escopo ou reforçar apoio quando o contexto mudou. Registre o aprendizado para que a próxima delegação não dependa apenas da memória. Reconheça avanços específicos e combine o próximo ciclo com expectativas realistas, sem prometer resultados automáticos.",
+      "activity": "Em 45 minutos, conduza uma revisão de uma delegação concluída. Compare resultado e critérios, identifique decisões bem-sucedidas e pontos de dependência, avalie se o acompanhamento foi proporcional e escolha uma mudança: manter, ajustar ou ampliar autonomia. Registre a decisão, a justificativa e o próximo teste observável.",
+      "book_prompt": "Mantenha uma ficha de revisão: resultado, evidências, decisões, apoios, desvios, aprendizados, autonomia demonstrada, novo limite, gatilhos de escalonamento e próximo ciclo de acompanhamento.",
+      "quiz": {
+        "question": "Qual decisão indica uma ampliação responsável de autonomia?",
+        "options": [
+          "Retirar todos os limites depois de uma entrega bem-sucedida.",
+          "Manter exatamente o mesmo controle, mesmo quando as evidências mostram maior prontidão.",
+          "Ampliar o espaço de decisão em um novo escopo, preservando critérios e gatilhos de escalonamento.",
+          "Transferir uma responsabilidade maior sem revisar recursos ou contexto."
+        ],
+        "answer_index": 2,
+        "explanation": "A alternativa correta amplia autonomia de forma gradual e verificável, mantendo referências de qualidade e segurança. Retirar limites sem análise, controlar por inércia ou aumentar escopo sem condições não constitui desenvolvimento responsável."
+      }
+    }
+  ],
+  "final_assessment": {
+    "title": "Plano verificável de delegação e ampliação de autonomia",
+    "challenge": "Escolha uma responsabilidade real de uma equipe, área ou serviço e elabore um plano completo de delegação. Justifique a escolha considerando contexto, risco e prontidão; descreva resultado e critérios; defina autoridade, limites e gatilhos de escalonamento; liste recursos e apoio; estabeleça pontos de acompanhamento proporcionais; e inclua como será feita a responsabilização, a correção de rota e a revisão para decidir o próximo nível de autonomia.",
+    "deliverable": "Um artefato de uma a duas páginas com o acordo de delegação, a matriz de decisões, o checklist de recursos, o plano de acompanhamento e a ficha de revisão prevista. O artefato deve permitir que outra pessoa identifique o resultado, as condições, os limites, as evidências e a próxima decisão de autonomia.",
+    "rubric": [
+      "Clareza e verificabilidade: o resultado, os critérios de qualidade, o prazo, as evidências e as condições de aceite estão explícitos e compreensíveis.",
+      "Autonomia com suporte: a autoridade, os limites, os gatilhos de escalonamento, os recursos e os pontos de acompanhamento são proporcionais ao contexto, ao risco e à prontidão.",
+      "Aprendizagem e responsabilização: o plano prevê feedback baseado em fatos, correção de rota, participação da gestão e revisão que pode manter, ajustar ou ampliar a autonomia."
+    ]
+  }
+}

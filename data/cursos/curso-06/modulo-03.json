@@ -1,0 +1,21 @@
+{
+  "number": 3,
+  "title": "Escuta e conversas individuais",
+  "outcome": "Conduzir conversas individuais com presença, perguntas úteis, síntese e próximos passos respeitosos.",
+  "lesson": "Uma conversa individual de qualidade não é monólogo da liderança nem interrogatório. É um espaço com propósito, tempo e atenção suficientes para compreender a experiência da outra pessoa e construir um próximo passo. Comece explicando o objetivo e perguntando o que seria útil abordar. Escute sem preparar a resposta, use perguntas abertas, faça sínteses provisórias e diferencie fato, interpretação, impacto e necessidade. Não prometa sigilo absoluto se houver responsabilidades institucionais envolvidas; explique os limites aplicáveis e confirme o que pode ser compartilhado. Ao final, recapitule o que foi entendido, combine ações e verifique se a pessoa se sente compreendida. Escuta não exige concordar com tudo: exige demonstrar que a perspectiva foi considerada antes de decidir.",
+  "activity": "Faça uma conversa individual de 30 minutos com uma pessoa da equipe, com autorização e propósito claro. Use esta sequência: abertura e objetivo; pergunta ampla; duas perguntas de aprofundamento; síntese do que ouviu; pergunta sobre necessidade; acordo de próximo passo; fechamento. Depois, peça uma avaliação breve sobre o que ajudou e o que poderia melhorar. Registre apenas o necessário e respeite os limites de confidencialidade.",
+  "book_prompt": "No Book, escreva: qual era o propósito da conversa; o que ouvi sem concluir depressa; que pergunta abriu compreensão; que acordo foi feito; e qual comportamento de escuta vou repetir.",
+  "quiz": {
+    "question": "O que caracteriza uma escuta gerencial responsável?",
+    "options": [
+      "Interromper para corrigir a interpretação da pessoa",
+      "Fazer muitas perguntas até obter uma resposta conveniente",
+      "Ouvir, sintetizar, verificar entendimento e combinar próximos passos",
+      "Prometer confidencialidade total em qualquer situação"
+    ],
+    "answer_index": 2,
+    "explanation": "Escutar envolve presença, síntese e verificação, além de encaminhamento claro. Promessas de sigilo precisam respeitar limites e responsabilidades do contexto."
+  },
+  "course_id": "curso-06",
+  "course_title": "Liderança, Perfil e Autoconhecimento"
+}

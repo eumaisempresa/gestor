@@ -1,0 +1,21 @@
+{
+  "number": 6,
+  "title": "Responsabilização, feedback e correção de rota",
+  "outcome": "Conduzir responsabilização com fatos, feedback útil e correção de rota, preservando respeito, aprendizagem e clareza sobre compromissos.",
+  "lesson": "Responsabilizar é tornar compromissos, evidências e consequências de decisões visíveis; não é procurar culpados. Quando houver desvio, compare o combinado com o que ocorreu, descreva fatos observáveis e explore causas: entendimento, recurso, decisão, dependência, capacidade ou mudança de contexto. Dê feedback específico sobre o impacto e o próximo passo, evitando rótulos pessoais. Se o resultado ainda for recuperável, negocie uma correção de rota com nova prioridade, prazo, apoio ou escopo, registrando o acordo. Se houver repetição, trate o padrão com mais profundidade e reveja a delegação. A gestão também deve examinar sua parte: expectativas vagas, autoridade insuficiente ou acompanhamento inadequado. Em situações sensíveis, confirme os procedimentos e responsabilidades aplicáveis no contexto.",
+  "activity": "Em 40 minutos, simule uma conversa sobre uma entrega que não atendeu a um critério. Escreva o combinado, os fatos observados, o impacto, as perguntas sobre causas, a correção de rota e o novo acompanhamento. Pratique uma abertura sem acusação e peça feedback sobre clareza e respeito.",
+  "book_prompt": "Use um registro de responsabilização com: compromisso, evidência, impacto, causas a investigar, contribuição da gestão, feedback, decisão de correção, apoio, novo prazo e critério de verificação.",
+  "quiz": {
+    "question": "Qual é uma abordagem adequada diante de um desvio na entrega?",
+    "options": [
+      "Repreender a pessoa imediatamente para reforçar autoridade.",
+      "Ignorar o desvio para preservar a autonomia.",
+      "Comparar o combinado aos fatos, investigar causas e combinar uma correção de rota verificável.",
+      "Retirar toda a responsabilidade e assumir a tarefa sem conversa."
+    ],
+    "answer_index": 2,
+    "explanation": "A alternativa correta combina clareza, investigação e ação verificável. Repreender, ignorar ou assumir tudo impede aprendizagem e não esclarece como recuperar o resultado ou ajustar a delegação."
+  },
+  "course_id": "curso-07",
+  "course_title": "Delegação, Autonomia e Responsabilização"
+}

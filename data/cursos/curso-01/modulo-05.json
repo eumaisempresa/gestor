@@ -1,0 +1,21 @@
+{
+  "number": 5,
+  "title": "Confiança, coerência e responsabilidade",
+  "outcome": "Traduzir confiança em comportamentos observáveis de coerência, transparência, acompanhamento e responsabilização.",
+  "lesson": "Confiança no papel gerencial não significa concordância permanente nem ausência de cobrança. Ela se constrói quando as pessoas conseguem prever como decisões serão tomadas, encontram coerência entre discurso e prática e recebem retorno sobre compromissos. Coerência não é tratar todas as situações de modo idêntico; é aplicar critérios compreensíveis, explicar exceções e reconhecer quando uma decisão mudou. Responsabilidade inclui assumir a própria parte, nomear impactos, reparar o que for possível e evitar procurar culpados como substituto de aprendizagem. Transparência precisa respeitar confidencialidade e limites de acesso: comunicar tudo não é o mesmo que comunicar bem. Em situações delicadas, diga o que sabe, o que ainda não sabe, o que será feito agora e quando haverá nova atualização.",
+  "activity": "Em 30 minutos, escolha um compromisso gerencial recente e faça uma revisão em quatro perguntas: eu deixei o acordo claro? cumpri ou atualizei no prazo? expliquei mudanças e limites? assumi minha parte no resultado? Registre uma ação de reparação ou melhoria, se necessária, e faça uma comunicação breve às pessoas afetadas.",
+  "book_prompt": "Abra um registro chamado “Evidências de coerência”. A cada semana, anote um compromisso cumprido, uma expectativa explicitada, uma mudança comunicada e uma situação em que você assumiu responsabilidade. Inclua o que pretende repetir ou ajustar.",
+  "quiz": {
+    "question": "Qual comportamento combina confiança e responsabilidade?",
+    "options": [
+      "Prometer certeza mesmo quando faltam informações.",
+      "Manter uma decisão em segredo para evitar questionamentos.",
+      "Comunicar o que se sabe, reconhecer limites, cumprir acordos e corrigir desvios quando necessário.",
+      "Evitar cobrança para preservar relações agradáveis."
+    ],
+    "answer_index": 2,
+    "explanation": "A alternativa correta mostra confiança como previsibilidade, honestidade sobre limites e disposição para acompanhar e corrigir. Promessas excessivas, segredo e ausência de cobrança fragilizam a responsabilidade."
+  },
+  "course_id": "curso-01",
+  "course_title": "Papel e Mandato do Gestor"
+}

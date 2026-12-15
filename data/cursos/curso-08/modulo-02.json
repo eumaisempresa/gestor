@@ -1,0 +1,21 @@
+{
+  "number": 2,
+  "title": "Impactos sobre pessoas e trabalho",
+  "outcome": "Mapear como a mudança pode alterar atividades, decisões, capacidades, relações e condições de trabalho para diferentes grupos.",
+  "lesson": "Uma mudança não acontece apenas em um plano ou em uma ferramenta; ela altera o trabalho vivido. Examine quais atividades podem desaparecer, surgir ou mudar de sequência, quais decisões mudam de mãos e quais capacidades serão necessárias. Observe também efeitos sobre carga, autonomia, colaboração, segurança para falar, aprendizagem e atendimento a quem depende do serviço. O mesmo anúncio pode produzir impactos diferentes entre grupos e turnos. Evite presumir que resistência seja falta de compromisso: ela pode indicar risco, perda, dúvida, sobrecarga ou experiência anterior. Um mapa de impactos é uma hipótese para conversar, não um diagnóstico definitivo. Valide-o com pessoas que conhecem o trabalho e confirme qualquer ponto que dependa de regras, condições locais ou informações ainda não disponíveis.",
+  "activity": "Em 40 minutos, escolha uma mudança concreta e desenhe uma tabela com quatro colunas: grupo afetado, trabalho atual, trabalho provável após a mudança e impacto a investigar. Inclua pelo menos três grupos e classifique cada impacto como positivo, negativo, incerto ou misto. Valide dois itens com pessoas que executam o trabalho e anote os ajustes.",
+  "book_prompt": "Mantenha um mapa de impactos com grupo, atividade, decisão, capacidade, condição de trabalho, possível benefício, possível risco, evidência disponível, pessoa consultada e próximo cuidado.",
+  "quiz": {
+    "question": "Por que validar o mapa de impactos com quem executa o trabalho?",
+    "options": [
+      "Para transferir a responsabilidade da decisão para a equipe.",
+      "Para garantir que toda pessoa concorde antes de qualquer ação.",
+      "Para confrontar hipóteses com a experiência concreta e descobrir efeitos não previstos.",
+      "Para substituir a necessidade de acompanhar a mudança depois do lançamento."
+    ],
+    "answer_index": 2,
+    "explanation": "Quem realiza o trabalho pode revelar dependências, custos e riscos que não aparecem em uma visão abstrata; a validação melhora o desenho sem eliminar a responsabilidade gerencial."
+  },
+  "course_id": "curso-08",
+  "course_title": "Liderança da Mudança"
+}

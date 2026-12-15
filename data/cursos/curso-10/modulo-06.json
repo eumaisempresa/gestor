@@ -1,0 +1,21 @@
+{
+  "number": 6,
+  "title": "Preparar equipe, riscos e mudanças",
+  "outcome": "Incluir pessoas, riscos e mudanças no plano de modo responsável, com comunicação, respostas proporcionais e espaço para aprendizagem.",
+  "lesson": "Um plano pode falhar mesmo quando a lógica das prioridades é boa, porque pessoas precisam compreender o propósito, os papéis e as mudanças esperadas. Prepare a equipe explicando o resultado, o que muda, o que permanece, como decisões serão tomadas e onde dúvidas serão tratadas. Mapeie riscos como incertezas que podem afetar o resultado; descreva sinais de alerta, resposta inicial, responsável e condição para escalar. Não trate toda resistência como problema de atitude: ela pode indicar impacto não compreendido, capacidade insuficiente ou risco real. Também não prometa estabilidade absoluta. Combine comunicação regular, escuta e revisão. Aspectos de pessoas, segurança, privacidade ou conformidade podem depender de políticas e especialistas locais; confirme o contexto antes de decidir.",
+  "activity": "Em 40 a 60 minutos, elabore um mapa com até cinco grupos ou papéis afetados, mensagem principal, dúvida provável e canal de escuta. Em seguida, registre de três a cinco riscos com sinal, impacto possível, resposta inicial, responsável e gatilho de revisão. Faça uma conversa de validação com representantes da equipe. Como avaliação formativa, verifique se cada risco tem dono e se cada mudança descrita informa impacto e apoio necessário, sem atribuir intenções às pessoas.",
+  "book_prompt": "Registre o mapa de preparação: público ou papel, impacto, mensagem, escuta, apoio, risco, sinal, resposta, responsável e decisão pendente. Atualize após cada conversa relevante.",
+  "quiz": {
+    "question": "Qual abordagem é mais adequada para preparar uma equipe para mudanças do plano?",
+    "options": [
+      "Comunicar apenas a decisão final para evitar perguntas antecipadas.",
+      "Explicar propósito, impactos, papéis, formas de apoio e canais de escuta.",
+      "Interpretar toda dúvida como resistência que deve ser eliminada.",
+      "Adiar a comunicação até que todos os riscos estejam resolvidos."
+    ],
+    "answer_index": 1,
+    "explanation": "Preparação responsável combina clareza sobre propósito e impactos com escuta e apoio. Isso permite identificar riscos reais e ajustar o plano sem presumir que dúvidas sejam má vontade."
+  },
+  "course_id": "curso-10",
+  "course_title": "Resultados Sustentáveis e Integração Gerencial"
+}

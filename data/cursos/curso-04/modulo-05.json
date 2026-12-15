@@ -1,0 +1,21 @@
+{
+  "number": 5,
+  "title": "Painéis e conversas de desempenho",
+  "outcome": "Construir painéis legíveis e conduzir conversas que transformem dados contextualizados em entendimento compartilhado e próximos passos.",
+  "lesson": "Um painel de desempenho deve apoiar uma conversa, não apenas exibir números. Mostre poucas medidas ligadas às decisões atuais, com definição, período, fonte, referência, tendência e ressalvas visíveis. Diferencie o que está acontecendo, o que pode explicar e o que precisa ser decidido. Use linguagem acessível e formatos que funcionem no celular, sem esconder variações relevantes em médias. Na conversa, comece pela pergunta de gestão, convide quem executa a interpretar, escute evidências qualitativas e registre desacordos. Evite transformar o painel em instrumento de vigilância ou ranking automático. Termine com uma decisão, uma hipótese a testar, uma pessoa responsável pelo próximo passo e uma data de retorno. O valor está no ciclo de leitura e ação.",
+  "activity": "Em 45 a 60 minutos, faça um protótipo de painel de uma tela com até quatro medidas. Inclua definição curta, período, referência, tendência, fonte, ressalva e pergunta para a conversa. Teste o protótipo com duas pessoas: peça que expliquem o que entenderam e qual decisão tomariam. Registre ambiguidades e revise o painel. O produto verificável é a versão revisada acompanhada de três aprendizados do teste de compreensão.",
+  "book_prompt": "Registre a pauta de cada conversa: pergunta de gestão, medidas vistas, contexto trazido pela equipe, interpretações concorrentes, decisão tomada, responsável, prazo, riscos e data de retorno.",
+  "quiz": {
+    "question": "Qual elemento torna um painel mais útil para uma conversa de desempenho?",
+    "options": [
+      "Exibir o máximo de medidas possível em uma única tela.",
+      "Ocultar ressalvas para facilitar uma mensagem positiva.",
+      "Apresentar medidas definidas, contextualizadas e ligadas a perguntas e decisões.",
+      "Ordenar pessoas do melhor ao pior resultado."
+    ],
+    "answer_index": 2,
+    "explanation": "Definições, contexto e conexão com decisões ajudam o grupo a interpretar. Volume, ocultação e ranking podem distorcer a conversa e estimular comportamentos defensivos."
+  },
+  "course_id": "curso-04",
+  "course_title": "Desempenho e Resultados"
+}

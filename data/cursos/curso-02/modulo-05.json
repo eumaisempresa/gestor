@@ -1,0 +1,22 @@
+{
+  "number": 5,
+  "title": "Alinhar prioridades entre áreas",
+  "outcome": "Coordenar prioridades interdependentes, tornando conflitos, interfaces e decisões necessárias visíveis.",
+  "lesson": "Uma prioridade de uma área pode criar trabalho, espera ou risco para outra. Alinhamento não é fazer todas as áreas escolherem a mesma coisa; é construir entendimento sobre resultados compartilhados, interfaces e decisões de coordenação. Mapeie quem fornece algo, quem recebe, quais informações precisam circular e onde há conflito de capacidade ou sequência. Em uma conversa interáreas, comece pelos resultados e não pela defesa de tarefas locais. Diferencie divergência legítima de falta de informação. Quando não houver acordo, registre as alternativas, o impacto de cada uma e quem tem autoridade para decidir. Evite resolver o conflito por pressão informal ou por promessas que uma área não controla. O alinhamento fica mais forte quando há um próximo passo observável e uma data de retorno.",
+  "activity": "Em 60 minutos, reúna representantes de duas ou mais áreas ligadas a uma prioridade. Desenhe a interface em cinco colunas: resultado, entrada, saída, dependência e decisão pendente. Feche a conversa com um acordo mínimo, um ponto de escalonamento e uma data de verificação. Registre desacordos sem apagá-los.",
+  "book_prompt": "Registre cada interface com: áreas envolvidas, resultado comum, contribuição de cada uma, dependência crítica, conflito atual, decisão necessária, autoridade decisória e próximo contato.",
+  "quiz": {
+    "question": "Qual é o objetivo principal de uma conversa de alinhamento entre áreas?",
+    "options": [
+      "Fazer todas as áreas adotarem exatamente as mesmas tarefas",
+      "Tornar resultados, interfaces, dependências e decisões visíveis",
+      "Evitar registrar divergências para preservar o relacionamento",
+      "Transferir conflitos para a equipe com menor autoridade"
+    ],
+    "answer_index": 1,
+    "explanation": "Alinhamento coordena contribuições diferentes em torno de resultados e explicita decisões necessárias. Não exige tarefas idênticas e não melhora a coordenação quando divergências ficam ocultas."
+  },
+  "formative_assessment": "Realize uma reunião curta e entregue um mapa de interface com pelo menos uma dependência e uma decisão pendente. O critério é que cada área consiga confirmar sua contribuição e o próximo ponto de coordenação.",
+  "course_id": "curso-02",
+  "course_title": "Direção e Prioridades"
+}

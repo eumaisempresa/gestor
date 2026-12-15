@@ -1,0 +1,152 @@
+{
+  "course_id": "curso-09",
+  "slug": "governanca-riscos-e-etica",
+  "title": "Governança, Riscos e Ética Gerencial",
+  "summary": "Curso prático para organizar responsabilidades, decisões, riscos, controles, evidências e dilemas éticos no trabalho gerencial, com proporcionalidade, transparência e respeito aos limites de orientação jurídica, regulatória ou profissional específica.",
+  "objective": "Ao concluir o curso, a pessoa gestora deverá conseguir mapear responsabilidades e alçadas, priorizar riscos de modo explícito, definir controles e evidências proporcionais, analisar dilemas éticos, proteger informações, usar tecnologia com responsabilidade e responder, escalar ou manter a continuidade diante de situações críticas.",
+  "modules": [
+    {
+      "number": 1,
+      "title": "Governança no trabalho gerencial",
+      "outcome": "Reconhecer governança como o conjunto de acordos, decisões, responsabilidades e formas de prestação de contas que orientam o trabalho gerencial.",
+      "lesson": "Governança gerencial é tornar claro quem decide, com que finalidade, sob quais limites e como a decisão será acompanhada. Ela não é burocracia por si só: ajuda a alinhar trabalho, responsabilidade e transparência. Uma pessoa gestora pratica governança quando conecta objetivos da equipe a critérios de decisão, combina formas de comunicação e registra escolhas relevantes. O nível de formalidade deve ser proporcional ao impacto, à incerteza e à possibilidade de dano. Governança também inclui ouvir pessoas afetadas, reconhecer limites de competência e revisar acordos quando o contexto muda. Este curso não substitui orientação jurídica, regulatória ou profissional específica; quando houver dependência de contexto, confirme com as referências adequadas.",
+      "activity": "Em 30 minutos, escolha uma decisão recorrente da sua equipe. Registre seu objetivo, as pessoas afetadas, os critérios usados, quem precisa ser ouvido, quem decide, como a decisão será comunicada e quando será revisada. Compartilhe o registro com uma pessoa da equipe e anote uma melhoria sugerida.",
+      "book_prompt": "Registre uma prática de governança que ajudou ou atrapalhou uma decisão: situação, objetivo, participantes, acordo adotado, evidência de acompanhamento e ajuste recomendado.",
+      "quiz": {
+        "question": "Qual prática melhor demonstra governança proporcional no trabalho gerencial?",
+        "options": [
+          "Concentrar todas as decisões na pessoa gestora para evitar divergências.",
+          "Definir propósito, papéis, critérios, comunicação e revisão conforme o impacto da decisão.",
+          "Registrar todo e qualquer detalhe, independentemente de relevância ou risco.",
+          "Deixar cada pessoa decidir sem acordos para preservar autonomia total."
+        ],
+        "answer_index": 1,
+        "explanation": "A alternativa correta combina clareza e proporcionalidade: explicita como a decisão funciona sem impor controles excessivos nem eliminar a participação e a autonomia responsáveis."
+      }
+    },
+    {
+      "number": 2,
+      "title": "Papéis, alçadas e rastreabilidade",
+      "outcome": "Delimitar papéis, níveis de decisão e registros mínimos para que ações possam ser compreendidas e acompanhadas.",
+      "lesson": "Papéis e alçadas reduzem ambiguidades. Papel indica contribuição ou responsabilidade; alçada indica o que uma pessoa pode decidir, aprovar, executar ou recomendar. Uma matriz simples pode separar quem realiza, quem decide, quem deve ser consultado e quem precisa ser informado. Rastreabilidade é a capacidade de reconstruir o caminho de uma decisão: contexto, alternativas consideradas, responsável, data, aprovação e próximos passos. O registro não precisa ser longo; precisa ser suficiente para explicar o que ocorreu e permitir continuidade. Evite atribuir responsabilidade a quem não tinha autoridade ou informação para agir. Se uma alçada depender de política interna, contrato ou regra externa, confirme a fonte vigente antes de decidir.",
+      "activity": "Em 40 minutos, desenhe uma matriz de papéis para uma entrega da equipe com quatro funções: execução, decisão, consulta e informação. Marque duas situações que exigem escalonamento. Teste a matriz com um caso hipotético e ajuste qualquer sobreposição ou lacuna encontrada.",
+      "book_prompt": "Mantenha um registro de decisão reutilizável com: data, questão, contexto, responsável pela decisão, consultados, alçada utilizada, decisão, justificativa, comunicação e data de revisão.",
+      "quiz": {
+        "question": "O que torna um registro gerencial rastreável?",
+        "options": [
+          "Apenas o nome de quem executou a tarefa.",
+          "Uma descrição extensa de todas as conversas informais.",
+          "Contexto, decisão, autoridade utilizada, data, participantes relevantes e próximos passos.",
+          "Somente a aprovação final, sem registrar alternativas ou responsáveis."
+        ],
+        "answer_index": 2,
+        "explanation": "A rastreabilidade depende de elementos que permitam entender por que, como, quando e por quem uma decisão foi tomada, sem exigir transcrição de tudo."
+      }
+    },
+    {
+      "number": 3,
+      "title": "Identificar e priorizar riscos",
+      "outcome": "Identificar incertezas relevantes e priorizar respostas com critérios explícitos, sem criar falsa precisão.",
+      "lesson": "Risco é a possibilidade de um evento afetar objetivos, pessoas, informações, recursos ou continuidade. Identificar riscos começa por perguntar: o que pode acontecer, por que aconteceria, quem seria afetado e como perceberíamos sinais? Para priorizar, use critérios simples e declarados, como gravidade, probabilidade, urgência, exposição e capacidade de resposta. Evite tratar uma classificação como verdade exata: ela é uma convenção para orientar atenção. Diferencie risco de problema já ocorrido e de mera preocupação sem evidência suficiente. Registre também incertezas e hipóteses. A prioridade deve considerar impactos desiguais e vulnerabilidades, não apenas conveniência operacional. Em temas especializados, valide a análise com profissionais ou referências competentes.",
+      "activity": "Em 45 minutos, faça um inventário de cinco riscos de uma entrega real ou simulada. Para cada um, descreva causa, evento, impacto, sinais de alerta, pessoas afetadas, responsável pelo acompanhamento e prioridade justificada em uma frase. Revise o inventário com alguém que conheça o trabalho.",
+      "book_prompt": "Use um registro de risco com os campos: risco, causa, evento, impacto, sinais, prioridade, responsável, resposta prevista, prazo de revisão e incertezas a confirmar.",
+      "quiz": {
+        "question": "Qual abordagem é mais adequada para priorizar riscos?",
+        "options": [
+          "Escolher apenas o risco mais fácil de explicar.",
+          "Usar critérios explícitos, considerar impacto e incerteza e registrar a justificativa.",
+          "Ordenar riscos somente pela opinião da pessoa mais antiga da equipe.",
+          "Aguardar o risco se concretizar para evitar avaliações especulativas."
+        ],
+        "answer_index": 1,
+        "explanation": "Critérios explícitos tornam a priorização discutível e revisável. Considerar impacto e incerteza evita falsa precisão e ajuda a direcionar atenção para o que importa."
+      }
+    },
+    {
+      "number": 4,
+      "title": "Controles e evidências",
+      "outcome": "Desenhar controles proporcionais e evidências úteis para prevenir, detectar ou corrigir desvios.",
+      "lesson": "Controle é uma ação, verificação ou condição que reduz a chance ou o impacto de um desvio. Um controle preventivo atua antes; um detectivo identifica o que ocorreu; um corretivo ajuda a recuperar ou aprender. Bons controles têm finalidade clara, responsável, momento, critério e evidência proporcional. Mais controle não significa automaticamente mais segurança: excesso pode esconder prioridades, atrasar decisões e incentivar registros sem uso. A evidência deve permitir verificar que o controle ocorreu, sem coletar dados desnecessários. Teste se o controle é realmente executável no fluxo de trabalho e se há tratamento para exceções. O desenho final pode depender de políticas internas, requisitos setoriais ou orientação especializada.",
+      "activity": "Em 35 minutos, selecione um risco priorizado e proponha um controle preventivo, um detectivo ou um corretivo. Defina responsável, frequência, critério de sucesso, evidência mínima e ação para exceção. Faça uma simulação curta e remova qualquer etapa que não mude uma decisão.",
+      "book_prompt": "Documente cada controle em uma ficha: risco tratado, finalidade, tipo, responsável, momento, critério, evidência, exceção, ação corretiva e data de revisão.",
+      "quiz": {
+        "question": "Qual é uma característica de um controle bem desenhado?",
+        "options": [
+          "Ele tem finalidade, responsável, critério e evidência proporcionais ao risco.",
+          "Ele exige aprovação de várias pessoas em qualquer situação.",
+          "Ele coleta o máximo de informações para servir a qualquer uso futuro.",
+          "Ele funciona apenas quando não existem exceções no trabalho."
+        ],
+        "answer_index": 0,
+        "explanation": "Um controle útil conecta diretamente risco e ação, define quem faz o quê e produz evidência suficiente, mantendo proporcionalidade e tratamento para exceções."
+      }
+    },
+    {
+      "number": 5,
+      "title": "Dilemas éticos e conflitos de interesse",
+      "outcome": "Analisar dilemas éticos e conflitos de interesse com transparência, critérios e proteção contra retaliação ou favorecimento.",
+      "lesson": "Dilema ético surge quando valores, deveres ou interesses relevantes entram em tensão. Conflito de interesse não prova má conduta, mas pode comprometer ou aparentar comprometer a imparcialidade. Antes de agir, descreva os fatos sem acusações, identifique pessoas afetadas, deveres envolvidos, alternativas e consequências previsíveis. Pergunte se a decisão resistiria a uma explicação transparente, se trata pessoas em situação comparável de modo coerente e se existe influência indevida. Declare conflitos, afaste-se quando apropriado e busque orientação pelos canais confiáveis. Não prometa sigilo absoluto nem faça investigação para a qual não tenha competência. Registre o encaminhamento e proteja a dignidade das pessoas, evitando fofoca, retaliação e conclusões antecipadas.",
+      "activity": "Em 50 minutos, analise um caso hipotético em que uma pessoa gestora precisa escolher entre duas alternativas com interesses conflitantes. Registre fatos conhecidos, lacunas, afetados, valores em tensão, opções, salvaguardas, decisão provisória e canal de consulta. Peça a revisão de uma pessoa sem envolvimento no caso.",
+      "book_prompt": "Use um diário de decisão ética: fatos confirmados, suposições, conflito declarado, pessoas afetadas, alternativas, critérios, consulta realizada, salvaguardas e revisão posterior.",
+      "quiz": {
+        "question": "Diante de um possível conflito de interesse, qual é a resposta mais responsável?",
+        "options": [
+          "Ocultar o vínculo para evitar questionamentos sobre a decisão.",
+          "Decidir rapidamente e explicar apenas se alguém reclamar.",
+          "Declarar o conflito, avaliar afastamento ou salvaguardas e consultar o canal adequado.",
+          "Acusar publicamente a pessoa envolvida para demonstrar tolerância zero."
+        ],
+        "answer_index": 2,
+        "explanation": "A declaração e o encaminhamento transparente permitem avaliar imparcialidade e proteção. Salvaguardas ou afastamento devem considerar o contexto e a orientação aplicável."
+      }
+    },
+    {
+      "number": 6,
+      "title": "Dados, confidencialidade e uso responsável de tecnologia",
+      "outcome": "Tomar decisões gerenciais mais responsáveis sobre acesso, compartilhamento, retenção e uso de tecnologias.",
+      "lesson": "Dados de trabalho devem ser tratados conforme finalidade, necessidade, acesso autorizado e contexto. Antes de coletar ou compartilhar, pergunte: isso é necessário, quem precisa saber, por quanto tempo, como será protegido e qual dano pode ocorrer? Confidencialidade não significa esconder tudo; significa limitar acesso e uso ao propósito legítimo. Ao usar automação ou inteligência artificial, mantenha supervisão humana, verifique resultados, proteja informações sensíveis e informe limitações relevantes. Não insira dados restritos em ferramentas sem autorização. Registre decisões importantes e ofereça um caminho para contestação ou correção. Requisitos específicos podem variar por organização, setor e localidade; confirme políticas vigentes e busque orientação especializada quando necessário.",
+      "activity": "Em 40 minutos, faça um mapa de um fluxo de informação da equipe: origem, finalidade, acesso, compartilhamento, armazenamento, retenção e descarte. Identifique um acesso excessivo e uma dependência tecnológica. Proponha uma salvaguarda e defina quem deve confirmar sua adequação.",
+      "book_prompt": "Registre uma decisão de uso responsável de dados ou tecnologia com finalidade, necessidade, pessoas autorizadas, riscos, salvaguardas, limitações, revisão e canal para correção.",
+      "quiz": {
+        "question": "Qual prática é mais responsável ao usar uma ferramenta tecnológica para apoiar uma decisão gerencial?",
+        "options": [
+          "Aceitar o resultado automaticamente porque a ferramenta é imparcial.",
+          "Inserir todas as informações disponíveis para aumentar a precisão.",
+          "Manter supervisão humana, limitar dados, verificar resultados e considerar contestação.",
+          "Evitar qualquer registro para preservar flexibilidade e velocidade."
+        ],
+        "answer_index": 2,
+        "explanation": "Supervisão, minimização de dados, verificação e contestabilidade reduzem dependência indevida e tornam o uso tecnológico mais responsável e transparente."
+      }
+    },
+    {
+      "number": 7,
+      "title": "Resposta, escalonamento e continuidade",
+      "outcome": "Responder a desvios e incidentes com critérios, escalar decisões adequadamente e preservar a continuidade do trabalho.",
+      "lesson": "Resposta gerencial começa por proteger pessoas, informações e serviços essenciais, estabilizando a situação antes de buscar explicações completas. Um plano simples define sinais de acionamento, responsáveis, autoridade temporária, comunicação, alternativas e critérios para encerrar ou revisar a resposta. Escalonar não é abandonar a responsabilidade: é levar a decisão ao nível com competência, recursos ou autoridade adequados, mantendo fatos e próximos passos claros. Depois, separe correção imediata de aprendizagem: registre o que aconteceu, o que funcionou, lacunas e mudanças necessárias. Continuidade também envolve substituição, acesso a informações essenciais e comunicação de indisponibilidade. A resposta deve seguir políticas aplicáveis e orientação especializada quando houver risco grave ou requisito específico.",
+      "activity": "Em 60 minutos, conduza uma simulação de interrupção de uma entrega importante. Defina os primeiros passos, responsável pelo comando, critérios de escalonamento, mensagem para afetados, alternativa de continuidade, registro de decisões e reunião de aprendizagem. Ao final, liste duas melhorias priorizadas.",
+      "book_prompt": "Mantenha um plano de resposta com sinais, prioridades, contatos funcionais, alçadas, mensagens, alternativas, registros, critérios de encerramento e revisão pós-incidente.",
+      "quiz": {
+        "question": "Qual sequência melhor orienta uma resposta gerencial a um incidente relevante?",
+        "options": [
+          "Procurar culpados, publicar detalhes e só depois proteger o serviço.",
+          "Estabilizar, proteger pessoas e informações, escalar conforme critérios, comunicar e aprender.",
+          "Esperar certeza completa antes de tomar qualquer medida.",
+          "Delegar tudo sem registrar decisões para reduzir exposição."
+        ],
+        "answer_index": 1,
+        "explanation": "A sequência prioriza proteção e continuidade, usa escalonamento responsável, comunica o necessário e transforma a experiência em melhoria sem antecipar culpa."
+      }
+    }
+  ],
+  "final_assessment": {
+    "title": "Mini-prova: decisão gerencial responsável",
+    "challenge": "Escolha um cenário realista de equipe, área ou serviço que envolva uma decisão com risco, possível conflito de interesse, informação sensível ou necessidade de continuidade. Produza um artefato único que mostre a governança da decisão, os papéis e a alçada, o registro de riscos, os controles e evidências, a análise ética, as salvaguardas de dados e o plano de resposta e escalonamento. O artefato deve explicitar o que ainda precisa ser confirmado com orientação jurídica, regulatória ou profissional específica.",
+    "deliverable": "Um registro de decisão de 2 a 4 páginas, ou equivalente digital acessível, contendo contexto e objetivo; papéis, alçada e rastreabilidade; riscos priorizados e justificativas; controles e evidências; dilemas, conflitos e salvaguardas; dados e tecnologia; resposta, continuidade, comunicação e data de revisão.",
+    "rubric": [
+      "Clareza e proporcionalidade: o artefato conecta objetivo, responsabilidades, riscos e controles sem criar exigências desnecessárias.",
+      "Transparência e responsabilidade: registra critérios, incertezas, conflitos, limites de competência, evidências e encaminhamentos verificáveis.",
+      "Capacidade de resposta: apresenta ações, escalonamento, proteção de pessoas e informações, continuidade e aprendizagem posterior."
+    ]
+  }
+}

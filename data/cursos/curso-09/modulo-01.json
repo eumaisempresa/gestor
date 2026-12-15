@@ -1,0 +1,21 @@
+{
+  "number": 1,
+  "title": "Governança no trabalho gerencial",
+  "outcome": "Reconhecer governança como o conjunto de acordos, decisões, responsabilidades e formas de prestação de contas que orientam o trabalho gerencial.",
+  "lesson": "Governança gerencial é tornar claro quem decide, com que finalidade, sob quais limites e como a decisão será acompanhada. Ela não é burocracia por si só: ajuda a alinhar trabalho, responsabilidade e transparência. Uma pessoa gestora pratica governança quando conecta objetivos da equipe a critérios de decisão, combina formas de comunicação e registra escolhas relevantes. O nível de formalidade deve ser proporcional ao impacto, à incerteza e à possibilidade de dano. Governança também inclui ouvir pessoas afetadas, reconhecer limites de competência e revisar acordos quando o contexto muda. Este curso não substitui orientação jurídica, regulatória ou profissional específica; quando houver dependência de contexto, confirme com as referências adequadas.",
+  "activity": "Em 30 minutos, escolha uma decisão recorrente da sua equipe. Registre seu objetivo, as pessoas afetadas, os critérios usados, quem precisa ser ouvido, quem decide, como a decisão será comunicada e quando será revisada. Compartilhe o registro com uma pessoa da equipe e anote uma melhoria sugerida.",
+  "book_prompt": "Registre uma prática de governança que ajudou ou atrapalhou uma decisão: situação, objetivo, participantes, acordo adotado, evidência de acompanhamento e ajuste recomendado.",
+  "quiz": {
+    "question": "Qual prática melhor demonstra governança proporcional no trabalho gerencial?",
+    "options": [
+      "Concentrar todas as decisões na pessoa gestora para evitar divergências.",
+      "Definir propósito, papéis, critérios, comunicação e revisão conforme o impacto da decisão.",
+      "Registrar todo e qualquer detalhe, independentemente de relevância ou risco.",
+      "Deixar cada pessoa decidir sem acordos para preservar autonomia total."
+    ],
+    "answer_index": 1,
+    "explanation": "A alternativa correta combina clareza e proporcionalidade: explicita como a decisão funciona sem impor controles excessivos nem eliminar a participação e a autonomia responsáveis."
+  },
+  "course_id": "curso-09",
+  "course_title": "Governança, Riscos e Ética Gerencial"
+}

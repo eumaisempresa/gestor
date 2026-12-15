@@ -1,0 +1,21 @@
+{
+  "number": 7,
+  "title": "Revisar medidas e aprender sem incentivos perversos",
+  "outcome": "Revisar o sistema de medidas com participação e detectar incentivos que favoreçam números aparentes em vez de resultados responsáveis.",
+  "lesson": "Medidas orientam atenção e, por isso, podem mudar comportamentos de maneiras desejadas e indesejadas. Um incentivo perverso aparece quando alcançar o indicador fica mais importante do que a finalidade: selecionar apenas casos fáceis, adiar registros, deslocar problemas para outra equipe ou reduzir qualidade não capturada. Para aprender, revise periodicamente se a medida ainda responde à pergunta, se seus custos são aceitáveis, quem fica invisível e quais efeitos colaterais surgiram. Converse com pessoas afetadas, compare perspectivas e registre decisões de manter, alterar, combinar ou retirar medidas. Não conserte uma distorção adicionando indicadores sem propósito. Use limites, amostras de contexto e relatos qualitativos quando necessário. Aprendizagem responsável trata o sistema de medição como hipótese revisável.",
+  "activity": "Em 45 a 60 minutos, faça uma revisão participativa de até quatro medidas. Para cada uma, pergunte: que comportamento ela incentiva, que comportamento pode ocultar, quem é prejudicado ou não aparece, que qualidade fica de fora e qual alternativa existe? Classifique os riscos por atenção imediata, acompanhamento ou baixo risco. Decida uma mudança pequena, um teste de efeitos colaterais e uma data de revisão. O produto é um registro de revisão assinado pelos participantes, sem expor pessoas individualmente.",
+  "book_prompt": "Mantenha um diário de aprendizagem das medidas: finalidade, uso atual, efeitos desejados e indesejados, vozes consultadas, decisão de revisão, hipótese do teste, sinais de dano e data de reavaliação.",
+  "quiz": {
+    "question": "Qual prática reduz o risco de incentivos perversos?",
+    "options": [
+      "Vincular toda decisão a um único número simples.",
+      "Revisar efeitos colaterais com pessoas afetadas e combinar medidas com contexto e qualidade.",
+      "Aumentar a pressão sempre que a meta não for atingida.",
+      "Manter uma medida indefinidamente porque ela já existe."
+    ],
+    "answer_index": 1,
+    "explanation": "Revisar consequências com quem vive o trabalho e observar dimensões não capturadas ajuda a detectar distorções e ajustar o sistema de medidas."
+  },
+  "course_id": "curso-04",
+  "course_title": "Desempenho e Resultados"
+}

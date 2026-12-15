@@ -1,0 +1,152 @@
+{
+  "course_id": "curso-08",
+  "slug": "lideranca-da-mudanca",
+  "title": "Liderança da Mudança",
+  "summary": "Um curso prático para conduzir mudanças organizacionais com propósito, participação, aprendizagem e responsabilidade, considerando pessoas, trabalho, comunicação, experimentação, suporte e decisões de continuidade.",
+  "objective": "Ao concluir o curso, a pessoa gestora será capaz de enquadrar uma mudança com clareza, reconhecer impactos e atores, criar uma narrativa honesta, organizar testes seguros, observar sinais de adoção, responder a resistências e decidir como sustentar, ajustar ou interromper a mudança com responsabilidade.",
+  "modules": [
+    {
+      "number": 1,
+      "title": "Motivo e contexto da mudança",
+      "outcome": "Descrever o motivo da mudança, o contexto que a condiciona e o resultado pretendido sem confundir urgência com clareza.",
+      "lesson": "Liderar uma mudança começa por torná-la compreensível. Antes de anunciar ações, descreva o que está acontecendo, por que merece atenção agora, o que se pretende melhorar e o que ainda é incerto. Diferencie fato observado, interpretação e hipótese; essa separação reduz exageros e abre espaço para aprendizagem. Considere o contexto da equipe, da área e das pessoas afetadas, incluindo restrições, dependências, capacidades disponíveis e mudanças já em curso. Um bom enquadramento não promete que tudo será previsível nem apresenta uma solução como inevitável. Ele oferece direção suficiente para agir e perguntas suficientes para investigar. Se o motivo depender de dados ou de uma decisão externa, registre a fonte e confirme o contexto antes de avançar.",
+      "activity": "Em 30 minutos, preencha uma ficha com seis campos: situação atual, motivo para agir, resultado desejado, o que não muda, incertezas e dependências. Depois, peça a uma pessoa da equipe que leia a ficha e marque trechos que parecem fato, hipótese ou opinião. Revise o texto e registre uma pergunta que ainda precisa ser respondida.",
+      "book_prompt": "Registre a mudança em uma página reutilizável: data, contexto, motivo, resultado pretendido, limites, fatos conhecidos, hipóteses, incertezas, dependências e próxima pergunta de investigação.",
+      "quiz": {
+        "question": "Qual formulação enquadra melhor uma mudança ainda incerta?",
+        "options": [
+          "Apresentar a solução como obrigatória para evitar questionamentos.",
+          "Descrever o contexto, o motivo, o resultado pretendido e as incertezas que serão investigadas.",
+          "Esperar todas as informações possíveis antes de conversar com as pessoas afetadas.",
+          "Usar apenas uma meta numérica, sem explicar o problema que a motivou."
+        ],
+        "answer_index": 1,
+        "explanation": "Essa formulação combina direção e honestidade: esclarece por que agir e preserva espaço para aprender e ajustar o caminho."
+      }
+    },
+    {
+      "number": 2,
+      "title": "Impactos sobre pessoas e trabalho",
+      "outcome": "Mapear como a mudança pode alterar atividades, decisões, capacidades, relações e condições de trabalho para diferentes grupos.",
+      "lesson": "Uma mudança não acontece apenas em um plano ou em uma ferramenta; ela altera o trabalho vivido. Examine quais atividades podem desaparecer, surgir ou mudar de sequência, quais decisões mudam de mãos e quais capacidades serão necessárias. Observe também efeitos sobre carga, autonomia, colaboração, segurança para falar, aprendizagem e atendimento a quem depende do serviço. O mesmo anúncio pode produzir impactos diferentes entre grupos e turnos. Evite presumir que resistência seja falta de compromisso: ela pode indicar risco, perda, dúvida, sobrecarga ou experiência anterior. Um mapa de impactos é uma hipótese para conversar, não um diagnóstico definitivo. Valide-o com pessoas que conhecem o trabalho e confirme qualquer ponto que dependa de regras, condições locais ou informações ainda não disponíveis.",
+      "activity": "Em 40 minutos, escolha uma mudança concreta e desenhe uma tabela com quatro colunas: grupo afetado, trabalho atual, trabalho provável após a mudança e impacto a investigar. Inclua pelo menos três grupos e classifique cada impacto como positivo, negativo, incerto ou misto. Valide dois itens com pessoas que executam o trabalho e anote os ajustes.",
+      "book_prompt": "Mantenha um mapa de impactos com grupo, atividade, decisão, capacidade, condição de trabalho, possível benefício, possível risco, evidência disponível, pessoa consultada e próximo cuidado.",
+      "quiz": {
+        "question": "Por que validar o mapa de impactos com quem executa o trabalho?",
+        "options": [
+          "Para transferir a responsabilidade da decisão para a equipe.",
+          "Para garantir que toda pessoa concorde antes de qualquer ação.",
+          "Para confrontar hipóteses com a experiência concreta e descobrir efeitos não previstos.",
+          "Para substituir a necessidade de acompanhar a mudança depois do lançamento."
+        ],
+        "answer_index": 2,
+        "explanation": "Quem realiza o trabalho pode revelar dependências, custos e riscos que não aparecem em uma visão abstrata; a validação melhora o desenho sem eliminar a responsabilidade gerencial."
+      }
+    },
+    {
+      "number": 3,
+      "title": "Atores, influência e participação",
+      "outcome": "Definir quem precisa ser informado, ouvido, envolvido ou responsável em cada decisão da mudança.",
+      "lesson": "Participação não é convidar todas as pessoas para todas as decisões. É tornar explícito quem será afetado, quem tem conhecimento relevante, quem pode bloquear ou viabilizar uma etapa e quem responde por uma decisão. Mapeie atores por relação com a mudança, influência, interesse, proximidade do trabalho e necessidade de suporte. Depois, defina formas proporcionais de participação: informar, consultar, cocriar, testar, decidir ou apoiar. Diga o que está aberto à contribuição e o que já foi definido, explicando por quê. Isso evita a aparência de escuta simbólica. Inclua vozes menos visíveis e considere acessibilidade, horários e segurança para discordar. Participação responsável também registra como as contribuições foram consideradas e onde a decisão final permanece.",
+      "activity": "Em 45 minutos, faça um mapa de atores com pelo menos seis perfis. Para cada um, registre interesse, influência, conhecimento, possível preocupação, forma de participação e responsável pelo contato. Escolha uma decisão e escreva uma pergunta de consulta que possa realmente alterar o desenho. Termine definindo como você devolverá às pessoas o que foi incorporado ou não.",
+      "book_prompt": "Atualize um registro de participação: ator ou grupo, relação com a mudança, necessidade de informação, canal acessível, contribuição recebida, decisão relacionada, retorno dado e próximo contato.",
+      "quiz": {
+        "question": "O que caracteriza uma participação bem definida?",
+        "options": [
+          "Prometer que toda sugestão será adotada.",
+          "Convidar pessoas sem dizer qual decisão está em aberto.",
+          "Informar o papel de cada grupo, o espaço real de influência e como haverá retorno.",
+          "Limitar a participação a quem concorda com a mudança."
+        ],
+        "answer_index": 2,
+        "explanation": "Clareza sobre papéis, limites e retorno evita falsas expectativas e permite que a contribuição seja feita no momento e no nível adequados."
+      }
+    },
+    {
+      "number": 4,
+      "title": "Narrativa e comunicação honesta",
+      "outcome": "Construir uma comunicação coerente que explique propósito, impactos, escolhas, incertezas e próximos passos sem manipulação.",
+      "lesson": "Uma narrativa de mudança conecta motivo, direção e experiência cotidiana. Ela deve responder: o que está mudando, por que agora, para quem, o que se espera aprender, o que não está decidido e como as pessoas poderão participar ou pedir ajuda. Use linguagem direta e reconheça custos, riscos e limites, em vez de vender entusiasmo obrigatório. Comunicação é uma sequência, não um evento: prepare a mensagem inicial, espaços de perguntas, atualizações sobre o que foi aprendido e devolutivas sobre decisões. Alinhe fala, prática e canais; contradições rapidamente corroem confiança. Adapte formato e acessibilidade ao público, sem alterar o sentido. Quando uma informação não puder ser confirmada, diga isso e informe quando ou como será revisada.",
+      "activity": "Em 35 minutos, redija uma mensagem de uma página para uma equipe afetada. Inclua motivo, mudança concreta, impactos conhecidos, incertezas, participação, suporte e próximos passos. Faça uma revisão procurando promessas absolutas, termos vagos e omissões relevantes. Peça a uma pessoa leitora que escreva três perguntas que a mensagem ainda não responde; incorpore respostas ou registre-as como pendências.",
+      "book_prompt": "Guarde versões datadas da narrativa: público, mensagem principal, fatos confirmados, incertezas declaradas, perguntas recebidas, respostas, canal e data da próxima atualização.",
+      "quiz": {
+        "question": "Qual é uma prática de comunicação honesta durante uma mudança?",
+        "options": [
+          "Omitir riscos para preservar o engajamento.",
+          "Comunicar apenas quando todas as decisões estiverem encerradas.",
+          "Explicar o que se sabe, o que ainda não se sabe, como participar e quando haverá atualização.",
+          "Usar a mesma mensagem sem adaptação para públicos com necessidades diferentes."
+        ],
+        "answer_index": 2,
+        "explanation": "A honestidade combina informação verificável, limites e próximos passos; ela sustenta confiança sem fingir que a mudança é totalmente previsível."
+      }
+    },
+    {
+      "number": 5,
+      "title": "Testes, pilotos e sinais de adoção",
+      "outcome": "Planejar um teste delimitado, observar sinais de uso e aprendizagem e decidir o que fazer com os achados.",
+      "lesson": "Testar uma mudança reduz o risco de ampliar um desenho ainda frágil. Um piloto responsável tem escopo, duração, participantes, condições de segurança, pergunta de aprendizagem e critérios de revisão definidos antes de começar. O objetivo não é produzir uma demonstração perfeita, mas observar como a mudança se comporta no trabalho real. Combine sinais de adoção, como uso compreensível ou conclusão de uma etapa, com sinais de qualidade, esforço, efeitos indesejados e experiência das pessoas. Não confunda atividade registrada com benefício comprovado. Registre desvios e relatos, incluindo casos em que a proposta não funcionou. Ao final, decida se deve ajustar, repetir, ampliar com cautela ou interromper o teste. Se a interpretação depender de contexto, confirme antes de generalizar.",
+      "activity": "Em 50 minutos, desenhe um piloto de escopo limitado. Especifique pergunta, grupo participante, período, preparação, apoio, riscos, sinais de adoção, sinais de dano ou esforço e regra de revisão. Crie um formulário curto com até cinco perguntas e uma área para observações. Faça uma simulação de leitura e identifique um sinal que poderia ser interpretado de mais de uma maneira.",
+      "book_prompt": "Registre cada teste com hipótese, escopo, participantes, condições, sinais observados, relatos, desvios, decisões e limites para qualquer conclusão.",
+      "quiz": {
+        "question": "Qual desenho favorece aprendizagem responsável em um piloto?",
+        "options": [
+          "Começar em toda a organização para obter muitos dados rapidamente.",
+          "Definir pergunta, escopo, apoio, sinais de adoção e regra de revisão antes do teste.",
+          "Medir somente quantas pessoas receberam a comunicação.",
+          "Alterar o objetivo do piloto sempre que surgir uma dificuldade."
+        ],
+        "answer_index": 1,
+        "explanation": "Um desenho delimitado torna possível observar, apoiar, interpretar e revisar o teste sem transformar uma hipótese inicial em compromisso irreversível."
+      }
+    },
+    {
+      "number": 6,
+      "title": "Resistência, ajustes e suporte",
+      "outcome": "Responder a dúvidas, resistência e falhas com escuta, proteção, ajustes verificáveis e suporte proporcional.",
+      "lesson": "Resistência é um sinal a interpretar, não um rótulo para encerrar a conversa. Escute a preocupação, peça exemplos e diferencie falta de informação, dificuldade de capacidade, conflito de prioridades, risco percebido, perda de autonomia e discordância legítima. Ao mesmo tempo, não transforme toda objeção em veto: esclareça limites, responsabilidades e critérios de decisão. Ofereça suporte adequado, como orientação, tempo de prática, pares de apoio, canais de dúvida ou revisão de uma etapa. Monitore se o custo está sendo distribuído de forma injusta e intervenha quando houver dano, exclusão ou pressão indevida. Ajustes devem ser registrados: o que mudou, por qual evidência, quem foi afetado e como será verificado. Se o contexto exigir orientação especializada, confirme com a instância responsável.",
+      "activity": "Em 45 minutos, analise três reações hipotéticas à mudança: dúvida, sobrecarga e discordância. Para cada uma, escreva uma pergunta de escuta, um risco a verificar, um suporte possível, um limite de decisão e um ajuste observável. Depois, escolha uma reação real ou simulada e pratique uma conversa de dez minutos, encerrando com próximo passo e data de retorno.",
+      "book_prompt": "Mantenha um diário de aprendizagem e suporte: sinal recebido, interpretação provisória, conversa realizada, apoio oferecido, ajuste feito, responsável, data de verificação e resultado observado.",
+      "quiz": {
+        "question": "Como agir diante de uma resistência que aponta sobrecarga?",
+        "options": [
+          "Classificar a pessoa como pouco comprometida.",
+          "Acelerar a implementação para evitar novas objeções.",
+          "Investigar a carga concreta, oferecer suporte, ajustar a execução quando necessário e acompanhar o efeito.",
+          "Suspender toda a mudança sem examinar a evidência."
+        ],
+        "answer_index": 2,
+        "explanation": "A resposta trata a resistência como informação sobre condições de trabalho, sem presumir a conclusão; combina escuta, cuidado, ajuste e acompanhamento."
+      }
+    },
+    {
+      "number": 7,
+      "title": "Sustentar, consolidar ou interromper",
+      "outcome": "Tomar uma decisão responsável sobre continuidade, consolidação, ajuste ou interrupção e organizar a próxima etapa.",
+      "lesson": "Uma mudança não termina quando o piloto acaba ou quando uma comunicação é enviada. É preciso decidir se a prática será sustentada, consolidada, ajustada ou interrompida. Use os registros acumulados: propósito, impactos, participação, sinais de adoção, qualidade, efeitos indesejados, suporte e capacidade disponível. Compare o que foi aprendido com os critérios definidos, sem forçar uma conclusão favorável. Sustentar exige responsabilidades, rotinas de acompanhamento, aprendizagem de pessoas novas e espaço para corrigir desvios. Consolidar pode significar incorporar uma prática a um processo, esclarecer responsabilidades ou retirar um apoio temporário, sempre confirmando as condições. Interromper também é uma decisão de gestão: comunique o motivo, cuide das consequências e preserve o que foi aprendido. Registre a decisão, sua autoridade, os riscos residuais e a data de revisão.",
+      "activity": "Em 60 minutos, prepare uma decisão de continuidade para a mudança trabalhada no curso. Reúna evidências e relatos, compare-os com três critérios previamente definidos, escolha sustentar, consolidar, ajustar ou interromper e justifique a escolha. Escreva um plano de 30 dias com responsáveis, suporte, sinais de acompanhamento, comunicação e condição que faria revisar a decisão.",
+      "book_prompt": "Crie um registro de decisão: propósito, evidências, vozes consideradas, critérios, decisão, autoridade, riscos residuais, responsabilidades, comunicação, data de revisão e aprendizagem preservada.",
+      "quiz": {
+        "question": "O que torna responsável uma decisão de interromper uma mudança?",
+        "options": [
+          "Tratá-la como fracasso pessoal e ocultar os aprendizados.",
+          "Encerrá-la sem comunicar quem será afetado.",
+          "Baseá-la em critérios e evidências, cuidar das consequências, comunicar o motivo e preservar o que foi aprendido.",
+          "Manter a mudança indefinidamente para evitar a aparência de recuo."
+        ],
+        "answer_index": 2,
+        "explanation": "Interromper pode ser a decisão mais cuidadosa quando os critérios não são atendidos; responsabilidade inclui transparência, cuidado e aprendizagem."
+      }
+    }
+  ],
+  "final_assessment": {
+    "title": "Decisão responsável sobre uma mudança",
+    "challenge": "Escolha uma mudança realista em uma equipe, área ou serviço e produza um artefato integrado que mostre como você a conduziria: enquadramento do motivo e contexto, mapa de impactos e atores, narrativa de comunicação, desenho de um teste ou plano de suporte, sinais de acompanhamento e decisão de sustentar, consolidar, ajustar ou interromper. A decisão deve ser verificável, indicar o que ainda depende de confirmação e respeitar as pessoas afetadas.",
+    "deliverable": "Um registro de decisão de duas a quatro páginas, ou equivalente digital acessível, contendo: contexto e propósito; impactos; atores e participação; mensagem honesta; piloto, suporte ou ajuste; sinais de adoção e riscos; decisão escolhida; responsáveis; próximos passos; data de revisão e aprendizagem preservada.",
+    "rubric": [
+      "Clareza e coerência: o artefato conecta motivo, contexto, impactos, participação, comunicação e decisão sem prometer o que não pode confirmar.",
+      "Responsabilidade e participação: reconhece efeitos sobre pessoas e trabalho, define escuta e suporte, registra limites e explicita quem responde pelas decisões.",
+      "Aprendizagem e verificabilidade: apresenta teste ou acompanhamento delimitado, sinais observáveis, critérios de revisão, próximos passos e uma condição clara para ajustar ou interromper."
+    ]
+  }
+}

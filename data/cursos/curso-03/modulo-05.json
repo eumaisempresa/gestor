@@ -1,0 +1,21 @@
+{
+  "number": 5,
+  "title": "Remover impedimentos e renegociar",
+  "outcome": "Tratar impedimentos com responsabilidade e renegociar compromissos de modo explícito quando as condições mudarem.",
+  "lesson": "Impedimento é uma condição que impede ou limita o avanço, como uma decisão ausente, uma dependência atrasada, uma informação indisponível ou uma capacidade alterada. O papel gerencial não é absorver todos os problemas, mas ajudar a torná-los tratáveis. Primeiro, descreva o impacto no compromisso; depois, identifique a decisão, o apoio ou a mudança necessária. Diferencie remover, contornar e aceitar temporariamente um impedimento. Quando o acordo original deixou de ser viável, renegocie antes do vencimento sempre que possível. Explique o que mudou, apresente opções e registre a nova combinação: escopo, prazo, dono, dependências e consequência conhecida. Renegociar não é abandonar o resultado; é preservar a transparência e a qualidade da decisão diante das condições reais. Se a autoridade estiver fora da equipe, encaminhe a questão com contexto suficiente.",
+  "activity": "Em 40 minutos, escolha um compromisso em risco. Escreva o impedimento, seu impacto, a decisão ou apoio necessário e duas opções de tratamento. Converse com o dono e, se necessário, com quem tem autoridade para decidir. Faça uma renegociação explícita ou registre por que o compromisso será mantido. Atualize o registro e comunique a mudança às interfaces afetadas.",
+  "book_prompt": "Registre: compromisso em risco; impedimento; impacto; evidência; opções; decisão necessária; pessoa ou instância decisora; novo acordo; interfaces comunicadas; próximo ponto de verificação.",
+  "quiz": {
+    "question": "Qual atitude é mais adequada quando um compromisso deixa de ser viável nas condições originais?",
+    "options": [
+      "Esperar o prazo passar para explicar o que aconteceu.",
+      "Manter o compromisso em silêncio e pedir esforço adicional indefinidamente.",
+      "Explicitar a mudança, apresentar opções e renegociar escopo, prazo ou apoio.",
+      "Retirar o compromisso do registro para evitar preocupação da equipe."
+    ],
+    "answer_index": 2,
+    "explanation": "A renegociação transparente permite decidir com informação atualizada e preserva a coordenação com as pessoas afetadas."
+  },
+  "course_id": "curso-03",
+  "course_title": "Execução e Cadência Gerencial"
+}

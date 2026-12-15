@@ -1,0 +1,21 @@
+{
+  "number": 6,
+  "title": "Resistência, ajustes e suporte",
+  "outcome": "Responder a dúvidas, resistência e falhas com escuta, proteção, ajustes verificáveis e suporte proporcional.",
+  "lesson": "Resistência é um sinal a interpretar, não um rótulo para encerrar a conversa. Escute a preocupação, peça exemplos e diferencie falta de informação, dificuldade de capacidade, conflito de prioridades, risco percebido, perda de autonomia e discordância legítima. Ao mesmo tempo, não transforme toda objeção em veto: esclareça limites, responsabilidades e critérios de decisão. Ofereça suporte adequado, como orientação, tempo de prática, pares de apoio, canais de dúvida ou revisão de uma etapa. Monitore se o custo está sendo distribuído de forma injusta e intervenha quando houver dano, exclusão ou pressão indevida. Ajustes devem ser registrados: o que mudou, por qual evidência, quem foi afetado e como será verificado. Se o contexto exigir orientação especializada, confirme com a instância responsável.",
+  "activity": "Em 45 minutos, analise três reações hipotéticas à mudança: dúvida, sobrecarga e discordância. Para cada uma, escreva uma pergunta de escuta, um risco a verificar, um suporte possível, um limite de decisão e um ajuste observável. Depois, escolha uma reação real ou simulada e pratique uma conversa de dez minutos, encerrando com próximo passo e data de retorno.",
+  "book_prompt": "Mantenha um diário de aprendizagem e suporte: sinal recebido, interpretação provisória, conversa realizada, apoio oferecido, ajuste feito, responsável, data de verificação e resultado observado.",
+  "quiz": {
+    "question": "Como agir diante de uma resistência que aponta sobrecarga?",
+    "options": [
+      "Classificar a pessoa como pouco comprometida.",
+      "Acelerar a implementação para evitar novas objeções.",
+      "Investigar a carga concreta, oferecer suporte, ajustar a execução quando necessário e acompanhar o efeito.",
+      "Suspender toda a mudança sem examinar a evidência."
+    ],
+    "answer_index": 2,
+    "explanation": "A resposta trata a resistência como informação sobre condições de trabalho, sem presumir a conclusão; combina escuta, cuidado, ajuste e acompanhamento."
+  },
+  "course_id": "curso-08",
+  "course_title": "Liderança da Mudança"
+}

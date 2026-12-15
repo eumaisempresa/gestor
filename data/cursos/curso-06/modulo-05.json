@@ -1,0 +1,21 @@
+{
+  "number": 5,
+  "title": "Acordos e segurança relacional",
+  "outcome": "Construir acordos explícitos que apoiem confiança, participação, responsabilidade e possibilidade de discordância respeitosa.",
+  "lesson": "Segurança relacional não significa ausência de cobrança, conflito ou desconforto. Significa que as pessoas conseguem fazer perguntas, admitir dúvidas, apontar riscos e discordar sem serem humilhadas ou punidas por isso. A liderança contribui ao separar pessoa e problema, acolher sinais difíceis, cumprir combinados e corrigir desvios com respeito. Acordos de equipe tornam essa intenção observável: como decidimos, como damos voz a quem ainda não falou, como sinalizamos riscos, como tratamos erros e como retomamos compromissos. Não basta criar um documento; é preciso revisar o acordo quando a rotina mostrar lacunas. Considere diferenças de comunicação, acessibilidade e poder na equipe. Se houver riscos de assédio, discriminação ou violência, siga os canais e orientações responsáveis do contexto.",
+  "activity": "Facilite uma conversa de 40 minutos para criar ou revisar de três a cinco acordos relacionais. Pergunte: o que ajuda a participação, o que dificulta a discordância, como sinalizamos riscos e como repararemos um combinado quebrado? Transforme respostas em frases observáveis, valide o entendimento do grupo e defina uma data de revisão. Observe uma reunião posterior e marque evidências de um acordo praticado e uma lacuna.",
+  "book_prompt": "No Book, registre os acordos escolhidos pela equipe, o comportamento que demonstrará cada um, um sinal de segurança relacional e uma situação em que a liderança precisará intervir para proteger o acordo.",
+  "quiz": {
+    "question": "Qual prática fortalece a segurança relacional sem eliminar a responsabilidade?",
+    "options": [
+      "Evitar qualquer discordância para manter harmonia",
+      "Permitir que apenas pessoas experientes apontem riscos",
+      "Definir como discordar, ouvir sinais e retomar combinados com respeito",
+      "Substituir acordos claros por confiança implícita"
+    ],
+    "answer_index": 2,
+    "explanation": "Segurança relacional combina voz, respeito e responsabilidade. Acordos observáveis ajudam a tornar esse padrão praticável e revisável."
+  },
+  "course_id": "curso-06",
+  "course_title": "Liderança, Perfil e Autoconhecimento"
+}

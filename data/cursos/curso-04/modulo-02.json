@@ -1,0 +1,21 @@
+{
+  "number": 2,
+  "title": "Escolher medidas úteis",
+  "outcome": "Selecionar medidas que apoiem decisões e aprendizagem, combinando relevância, qualidade e viabilidade de coleta.",
+  "lesson": "Uma medida é útil quando ajuda a responder uma pergunta de gestão e orienta uma decisão. Antes de escolher um indicador, formule a pergunta: o que precisamos saber, para fazer o quê? Depois avalie relevância para o resultado, definição clara, fonte acessível, frequência adequada, esforço de coleta, possibilidade de desagregar contextos e riscos de interpretação. Combine, quando fizer sentido, medidas de quantidade, qualidade, tempo, experiência, alcance ou equidade; nenhuma dimensão deve ser presumida suficiente. Diferencie dado de interpretação: o valor observado é uma descrição, enquanto a explicação exige contexto. Se a medida não puder mudar uma conversa ou decisão, talvez seja apenas informação acumulada. Comece com um conjunto pequeno e revisável.",
+  "activity": "Em 30 a 60 minutos, reúna uma lista de cinco a oito medidas usadas em uma equipe, área ou iniciativa. Para cada uma, preencha: pergunta de gestão, definição, fonte, periodicidade, decisão apoiada, limitações e risco de uso indevido. Classifique cada medida como manter, esclarecer, complementar ou retirar. Valide duas definições com alguém que produz ou utiliza os dados. O exercício termina com uma seleção de até quatro medidas e uma justificativa escrita para cada escolha.",
+  "book_prompt": "Mantenha um catálogo de medidas com nome, pergunta que responde, definição operacional, fonte, periodicidade, responsável pela leitura, limitações, decisão associada e data da próxima revisão.",
+  "quiz": {
+    "question": "Qual é o melhor primeiro passo para escolher uma medida?",
+    "options": [
+      "Perguntar qual decisão a medida deve apoiar.",
+      "Escolher a medida mais fácil de coletar, independentemente do uso.",
+      "Adicionar o maior número possível de indicadores ao painel.",
+      "Usar apenas medidas que permitam comparar pessoas entre si."
+    ],
+    "answer_index": 0,
+    "explanation": "Começar pela decisão mantém a medida conectada a uma necessidade real de gestão. Facilidade, quantidade e comparação individual podem ser consideradas depois, mas não definem utilidade por si só."
+  },
+  "course_id": "curso-04",
+  "course_title": "Desempenho e Resultados"
+}

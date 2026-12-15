@@ -1,0 +1,152 @@
+{
+  "course_id": "curso-04",
+  "slug": "desempenho-e-resultados",
+  "title": "Desempenho e Resultados",
+  "summary": "Curso para interpretar o desempenho de equipes, áreas e iniciativas por meio de indicadores contextualizados, conectando contribuições, medidas, metas, sinais, conversas e aprendizagem responsável.",
+  "objective": "Ao final, a pessoa gestora será capaz de construir e revisar uma leitura de desempenho com medidas úteis, linha de base, metas e limites explícitos, distinguindo sinais antecedentes de resultados observados e tomando decisões de ajuste sem reduzir a realidade a um número nem criar incentivos perversos.",
+  "modules": [
+    {
+      "number": 1,
+      "title": "Resultados e cadeia de contribuição",
+      "outcome": "Relacionar ações, entregas, mudanças observadas e resultados pretendidos sem confundir atividade com impacto.",
+      "lesson": "Desempenho não é apenas volume de atividade nem um resultado isolado. Para interpretar o que está acontecendo, descreva uma cadeia de contribuição: condições e recursos disponíveis, ações realizadas, entregas produzidas, mudanças percebidas por pessoas usuárias ou partes interessadas e resultados pretendidos. A cadeia não prova que uma ação causou sozinha um resultado; ela organiza hipóteses que precisam ser observadas e discutidas. Em uma equipe ou área, pergunte: o que fazemos, o que entregamos, para quem, que mudança esperamos e quais fatores externos também podem explicar essa mudança? Essa sequência ajuda a escolher medidas coerentes e evita cobrar o resultado final de quem não controla todas as etapas.",
+      "activity": "Em 30 a 45 minutos, escolha uma iniciativa real de sua equipe ou área e desenhe uma cadeia com cinco caixas: condições, ações, entregas, mudanças e resultados. Para cada seta, escreva uma hipótese de contribuição e um fator externo que pode interferir. Marque com um asterisco as etapas sob controle direto da equipe. Compartilhe o desenho com uma pessoa envolvida e registre uma divergência encontrada e uma pergunta que ainda precisa de evidência. O produto observável é uma cadeia de uma página, com hipóteses e limites de responsabilidade explícitos.",
+      "book_prompt": "Registre o nome da iniciativa, a cadeia em cinco etapas, as principais hipóteses de contribuição, fatores externos relevantes, pontos sob controle direto e perguntas para investigação. Reutilize este registro ao revisar medidas ou explicar decisões.",
+      "quiz": {
+        "question": "Qual formulação melhor representa uma cadeia de contribuição?",
+        "options": [
+          "Listar somente as tarefas executadas pela equipe.",
+          "Conectar condições, ações, entregas, mudanças e resultados, reconhecendo hipóteses e fatores externos.",
+          "Escolher um resultado final e atribuí-lo integralmente à equipe.",
+          "Substituir a conversa sobre desempenho por uma classificação numérica única."
+        ],
+        "answer_index": 1,
+        "explanation": "A alternativa correta organiza o caminho entre trabalho e resultado sem afirmar causalidade exclusiva. As demais reduzem desempenho a atividade, atribuem controle que pode não existir ou eliminam o contexto."
+      }
+    },
+    {
+      "number": 2,
+      "title": "Escolher medidas úteis",
+      "outcome": "Selecionar medidas que apoiem decisões e aprendizagem, combinando relevância, qualidade e viabilidade de coleta.",
+      "lesson": "Uma medida é útil quando ajuda a responder uma pergunta de gestão e orienta uma decisão. Antes de escolher um indicador, formule a pergunta: o que precisamos saber, para fazer o quê? Depois avalie relevância para o resultado, definição clara, fonte acessível, frequência adequada, esforço de coleta, possibilidade de desagregar contextos e riscos de interpretação. Combine, quando fizer sentido, medidas de quantidade, qualidade, tempo, experiência, alcance ou equidade; nenhuma dimensão deve ser presumida suficiente. Diferencie dado de interpretação: o valor observado é uma descrição, enquanto a explicação exige contexto. Se a medida não puder mudar uma conversa ou decisão, talvez seja apenas informação acumulada. Comece com um conjunto pequeno e revisável.",
+      "activity": "Em 30 a 60 minutos, reúna uma lista de cinco a oito medidas usadas em uma equipe, área ou iniciativa. Para cada uma, preencha: pergunta de gestão, definição, fonte, periodicidade, decisão apoiada, limitações e risco de uso indevido. Classifique cada medida como manter, esclarecer, complementar ou retirar. Valide duas definições com alguém que produz ou utiliza os dados. O exercício termina com uma seleção de até quatro medidas e uma justificativa escrita para cada escolha.",
+      "book_prompt": "Mantenha um catálogo de medidas com nome, pergunta que responde, definição operacional, fonte, periodicidade, responsável pela leitura, limitações, decisão associada e data da próxima revisão.",
+      "quiz": {
+        "question": "Qual é o melhor primeiro passo para escolher uma medida?",
+        "options": [
+          "Perguntar qual decisão a medida deve apoiar.",
+          "Escolher a medida mais fácil de coletar, independentemente do uso.",
+          "Adicionar o maior número possível de indicadores ao painel.",
+          "Usar apenas medidas que permitam comparar pessoas entre si."
+        ],
+        "answer_index": 0,
+        "explanation": "Começar pela decisão mantém a medida conectada a uma necessidade real de gestão. Facilidade, quantidade e comparação individual podem ser consideradas depois, mas não definem utilidade por si só."
+      }
+    },
+    {
+      "number": 3,
+      "title": "Linha de base, metas e limites",
+      "outcome": "Estabelecer referências e expectativas interpretáveis, deixando incertezas, condições e limites de decisão explícitos.",
+      "lesson": "Linha de base é uma referência para entender de onde se parte; não é um julgamento sobre a qualidade do trabalho. Ela pode ser um período anterior, uma situação comparável, uma descrição qualitativa ou uma distribuição de observações, desde que sua origem e suas limitações estejam claras. Meta é uma expectativa orientadora, não uma garantia. Deve indicar horizonte, escopo, condições relevantes e como será acompanhada. Limites ajudam a decidir quando observar, investigar, ajustar ou escalar uma questão. Evite metas sem relação com capacidade, contexto ou qualidade. Quando não houver dados confiáveis, registre a incerteza e combine uma etapa de aprendizagem antes de fixar um número. Transparência sobre o que a referência não mostra protege decisões mais responsáveis.",
+      "activity": "Em 30 a 45 minutos, selecione uma medida do módulo anterior e escreva sua ficha de referência: ponto de partida, período ou fonte, o que ficou fora, meta provisória, prazo, condições necessárias e três limites de atenção. Peça a uma colega ou colega para identificar uma interpretação que a ficha não permite fazer. Revise a ficha incorporando essa ressalva. O produto verificável é uma página que diferencia linha de base, meta, limite e incerteza.",
+      "book_prompt": "Registre, para cada medida prioritária, a linha de base e sua origem, a meta e seu horizonte, condições assumidas, limites de atenção, incertezas conhecidas e a data de revisão da referência.",
+      "quiz": {
+        "question": "O que caracteriza uma boa linha de base?",
+        "options": [
+          "Uma meta ambiciosa definida sem olhar dados ou contexto.",
+          "Um ranking entre pessoas com diferentes condições de trabalho.",
+          "Uma referência descrita com origem, período e limitações conhecidas.",
+          "Um limite que determina automaticamente uma punição."
+        ],
+        "answer_index": 2,
+        "explanation": "A linha de base serve para contextualizar a evolução e precisa ser interpretável. Ela não é meta, ranking nem gatilho automático de sanção."
+      }
+    },
+    {
+      "number": 4,
+      "title": "Sinais antecedentes e resultados observados",
+      "outcome": "Distinguir sinais que antecipam possíveis mudanças de resultados já observados, combinando ambos sem tratá-los como prova isolada.",
+      "lesson": "Sinais antecedentes são observações que podem indicar uma mudança futura, como adesão a uma prática, pendências acumuladas, solicitações de apoio ou estabilidade de um fluxo. Resultados observados mostram o que já aconteceu, como uma entrega concluída, uma mudança percebida ou uma consequência registrada. O antecedente pode variar sem produzir o resultado esperado; o resultado pode mudar por causas externas. Por isso, use os dois em conjunto e declare o intervalo entre sinal e resultado. Observe tendências, exceções e diferenças entre grupos ou contextos, respeitando a qualidade dos dados. Um sinal deve acionar uma pergunta ou experimento de acompanhamento, não uma conclusão automática. A interpretação melhora quando quem vive o trabalho explica o que o indicador não captura.",
+      "activity": "Em 30 a 50 minutos, escolha uma iniciativa e identifique dois sinais antecedentes e dois resultados observados. Para cada item, descreva o intervalo esperado, a fonte, a decisão que pode apoiar e uma explicação alternativa. Monte uma tabela simples e conduza uma conversa de 15 minutos com alguém da execução para revisar se os sinais são observáveis e não apenas opiniões. O produto é a tabela revisada com pelo menos uma pergunta de acompanhamento por sinal.",
+      "book_prompt": "Mantenha um registro com sinal antecedente, resultado observado relacionado, intervalo esperado, fonte, tendência, explicações alternativas, perguntas para a equipe e decisão de acompanhamento.",
+      "quiz": {
+        "question": "Como um sinal antecedente deve ser usado?",
+        "options": [
+          "Como prova suficiente de que o resultado futuro ocorrerá.",
+          "Como uma pista para investigar e acompanhar, em conjunto com resultados e contexto.",
+          "Como substituto permanente de qualquer resultado observado.",
+          "Como base para comparar indivíduos sem considerar condições."
+        ],
+        "answer_index": 1,
+        "explanation": "Um sinal antecedente é uma pista, não uma garantia. A leitura responsável combina acompanhamento, resultado observado e contexto antes de decidir."
+      }
+    },
+    {
+      "number": 5,
+      "title": "Painéis e conversas de desempenho",
+      "outcome": "Construir painéis legíveis e conduzir conversas que transformem dados contextualizados em entendimento compartilhado e próximos passos.",
+      "lesson": "Um painel de desempenho deve apoiar uma conversa, não apenas exibir números. Mostre poucas medidas ligadas às decisões atuais, com definição, período, fonte, referência, tendência e ressalvas visíveis. Diferencie o que está acontecendo, o que pode explicar e o que precisa ser decidido. Use linguagem acessível e formatos que funcionem no celular, sem esconder variações relevantes em médias. Na conversa, comece pela pergunta de gestão, convide quem executa a interpretar, escute evidências qualitativas e registre desacordos. Evite transformar o painel em instrumento de vigilância ou ranking automático. Termine com uma decisão, uma hipótese a testar, uma pessoa responsável pelo próximo passo e uma data de retorno. O valor está no ciclo de leitura e ação.",
+      "activity": "Em 45 a 60 minutos, faça um protótipo de painel de uma tela com até quatro medidas. Inclua definição curta, período, referência, tendência, fonte, ressalva e pergunta para a conversa. Teste o protótipo com duas pessoas: peça que expliquem o que entenderam e qual decisão tomariam. Registre ambiguidades e revise o painel. O produto verificável é a versão revisada acompanhada de três aprendizados do teste de compreensão.",
+      "book_prompt": "Registre a pauta de cada conversa: pergunta de gestão, medidas vistas, contexto trazido pela equipe, interpretações concorrentes, decisão tomada, responsável, prazo, riscos e data de retorno.",
+      "quiz": {
+        "question": "Qual elemento torna um painel mais útil para uma conversa de desempenho?",
+        "options": [
+          "Exibir o máximo de medidas possível em uma única tela.",
+          "Ocultar ressalvas para facilitar uma mensagem positiva.",
+          "Apresentar medidas definidas, contextualizadas e ligadas a perguntas e decisões.",
+          "Ordenar pessoas do melhor ao pior resultado."
+        ],
+        "answer_index": 2,
+        "explanation": "Definições, contexto e conexão com decisões ajudam o grupo a interpretar. Volume, ocultação e ranking podem distorcer a conversa e estimular comportamentos defensivos."
+      }
+    },
+    {
+      "number": 6,
+      "title": "Agir diante de desvios",
+      "outcome": "Investigar desvios com proporcionalidade e escolher respostas ajustadas ao tipo de problema, sem saltar diretamente para culpabilização.",
+      "lesson": "Desvio é a diferença relevante entre o observado e uma referência, mas não explica sozinho por que ocorreu nem qual resposta cabe. Primeiro confirme definição, período, fonte e qualidade do dado. Depois descreva a magnitude e quem ou o que foi afetado, ouvindo a experiência de quem executa. Investigue hipóteses: mudança de demanda, capacidade, processo, dependência, prioridade, registro ou condição externa. Escolha uma resposta proporcional: corrigir uma informação, remover um obstáculo, ajustar uma prática, redistribuir apoio, testar uma alternativa ou revisar a expectativa. Defina o que será observado depois e quando. A responsabilização justa distingue falha de sistema, decisão consciente, erro de aprendizagem e comportamento que exige intervenção específica. Não transforme todo desvio em julgamento pessoal.",
+      "activity": "Em 30 a 60 minutos, use um desvio real ou um cenário genérico e preencha um roteiro: fato observado, referência, qualidade do dado, impacto, hipóteses, pessoas a ouvir, resposta provisória, risco da resposta, sinal de acompanhamento e data de revisão. Faça uma conversa curta com alguém próximo do trabalho para testar duas hipóteses. O produto é um plano de ação com uma decisão reversível ou uma justificativa para investigação adicional.",
+      "book_prompt": "Registre cada desvio com fato, referência, impacto, qualidade do dado, hipóteses, vozes consultadas, decisão, responsável, prazo, indicador de acompanhamento e revisão da decisão.",
+      "quiz": {
+        "question": "Qual sequência é mais adequada diante de um desvio?",
+        "options": [
+          "Punir, depois verificar se o dado estava correto.",
+          "Confirmar o dado, investigar contexto e hipóteses, escolher resposta proporcional e acompanhar.",
+          "Ignorar o desvio para evitar qualquer desconforto.",
+          "Trocar a medida imediatamente por outra mais favorável."
+        ],
+        "answer_index": 1,
+        "explanation": "A sequência correta protege a qualidade da decisão: valida o fato, considera contexto, escolhe uma resposta proporcional e verifica seus efeitos."
+      }
+    },
+    {
+      "number": 7,
+      "title": "Revisar medidas e aprender sem incentivos perversos",
+      "outcome": "Revisar o sistema de medidas com participação e detectar incentivos que favoreçam números aparentes em vez de resultados responsáveis.",
+      "lesson": "Medidas orientam atenção e, por isso, podem mudar comportamentos de maneiras desejadas e indesejadas. Um incentivo perverso aparece quando alcançar o indicador fica mais importante do que a finalidade: selecionar apenas casos fáceis, adiar registros, deslocar problemas para outra equipe ou reduzir qualidade não capturada. Para aprender, revise periodicamente se a medida ainda responde à pergunta, se seus custos são aceitáveis, quem fica invisível e quais efeitos colaterais surgiram. Converse com pessoas afetadas, compare perspectivas e registre decisões de manter, alterar, combinar ou retirar medidas. Não conserte uma distorção adicionando indicadores sem propósito. Use limites, amostras de contexto e relatos qualitativos quando necessário. Aprendizagem responsável trata o sistema de medição como hipótese revisável.",
+      "activity": "Em 45 a 60 minutos, faça uma revisão participativa de até quatro medidas. Para cada uma, pergunte: que comportamento ela incentiva, que comportamento pode ocultar, quem é prejudicado ou não aparece, que qualidade fica de fora e qual alternativa existe? Classifique os riscos por atenção imediata, acompanhamento ou baixo risco. Decida uma mudança pequena, um teste de efeitos colaterais e uma data de revisão. O produto é um registro de revisão assinado pelos participantes, sem expor pessoas individualmente.",
+      "book_prompt": "Mantenha um diário de aprendizagem das medidas: finalidade, uso atual, efeitos desejados e indesejados, vozes consultadas, decisão de revisão, hipótese do teste, sinais de dano e data de reavaliação.",
+      "quiz": {
+        "question": "Qual prática reduz o risco de incentivos perversos?",
+        "options": [
+          "Vincular toda decisão a um único número simples.",
+          "Revisar efeitos colaterais com pessoas afetadas e combinar medidas com contexto e qualidade.",
+          "Aumentar a pressão sempre que a meta não for atingida.",
+          "Manter uma medida indefinidamente porque ela já existe."
+        ],
+        "answer_index": 1,
+        "explanation": "Revisar consequências com quem vive o trabalho e observar dimensões não capturadas ajuda a detectar distorções e ajustar o sistema de medidas."
+      }
+    }
+  ],
+  "final_assessment": {
+    "title": "Mini-prova: leitura e decisão responsável de desempenho",
+    "challenge": "Escolha uma equipe, área ou iniciativa e prepare uma leitura de desempenho para uma conversa gerencial. Conecte a cadeia de contribuição, selecione medidas úteis, declare linha de base, meta e limites, diferencie sinais antecedentes de resultados observados, apresente um painel simples e proponha uma decisão diante de um desvio. Inclua uma revisão de riscos de incentivos perversos e indique como a decisão será acompanhada.",
+    "deliverable": "Um artefato verificável de até três páginas ou três telas, contendo: cadeia de contribuição; catálogo resumido de até quatro medidas; referências, metas e limites; painel com contexto; análise de um desvio; decisão e plano de acompanhamento; riscos e revisão prevista. A pessoa deve apresentar o artefato em uma conversa de até 15 minutos ou registrar uma decisão equivalente.",
+    "rubric": [
+      "Coerência: as medidas, referências e decisões estão conectadas à cadeia de contribuição e distinguem sinais de resultados, sem atribuir controle indevido.",
+      "Contexto e ação: o artefato explicita fontes, limitações, hipóteses, vozes consultadas e uma resposta proporcional, observável e revisável.",
+      "Aprendizagem responsável: identifica possíveis incentivos perversos, inclui qualidade e efeitos colaterais e define acompanhamento e revisão das medidas."
+    ]
+  }
+}

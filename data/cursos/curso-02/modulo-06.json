@@ -1,0 +1,22 @@
+{
+  "number": 6,
+  "title": "Comunicar escolhas e renúncias",
+  "outcome": "Explicar prioridades, limites e renúncias com clareza, respeito e abertura para dúvidas relevantes.",
+  "lesson": "Comunicar prioridades é explicar uma escolha de atenção, não apenas divulgar uma lista. Uma mensagem útil conecta direção, resultados esperados, prioridades escolhidas, o que será adiado ou não assumido, compromissos iniciais e forma de revisão. Diga também o que permanece incerto e como as pessoas podem trazer informação nova. Renúncias merecem linguagem cuidadosa: não são julgamento sobre o valor de uma demanda, mas decisão sobre foco e capacidade no período. Adapte o nível de detalhe ao público, mantendo o sentido central. Verifique entendimento pedindo que as pessoas resumam implicações para seu trabalho, em vez de perguntar apenas se ficou claro. Comunicação responsável evita prometer o que não foi decidido e mantém espaço para correção baseada em evidências.",
+  "activity": "Em 35 minutos, escreva uma mensagem de prioridade para um canal de equipe e um roteiro de cinco minutos para uma conversa ao vivo. Inclua direção, resultados, escolhas, renúncias, compromissos, incertezas e canal para dúvidas. Teste com duas pessoas e registre quais trechos geraram interpretações diferentes.",
+  "book_prompt": "Arquive versões das comunicações com data, público, escolhas anunciadas, renúncias, dúvidas recebidas, respostas dadas e ajustes necessários. Não substitua o registro de decisão pelo texto da mensagem.",
+  "quiz": {
+    "question": "Qual elemento deve aparecer ao comunicar uma prioridade de forma responsável?",
+    "options": [
+      "Somente a lista do que será feito",
+      "Escolhas, renúncias, incertezas e como trazer novas informações",
+      "Uma promessa de que o plano não será alterado",
+      "Termos técnicos iguais para todos os públicos"
+    ],
+    "answer_index": 1,
+    "explanation": "Explicar escolhas, limites e incertezas ajuda as pessoas a agir e a trazer evidências. Planos podem precisar de revisão, e públicos diferentes podem exigir linguagem adequada."
+  },
+  "formative_assessment": "Faça uma checagem de entendimento: peça a três pessoas que descrevam o foco e uma renúncia em suas próprias palavras. Revise a mensagem se houver interpretações incompatíveis com a decisão registrada.",
+  "course_id": "curso-02",
+  "course_title": "Direção e Prioridades"
+}

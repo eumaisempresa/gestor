@@ -1,0 +1,21 @@
+{
+  "number": 1,
+  "title": "Transformar prioridades em trabalho visível",
+  "outcome": "Converter prioridades gerais em um conjunto limitado de frentes de trabalho observáveis, com resultado esperado, próximo passo e critério de conclusão.",
+  "lesson": "Uma prioridade só orienta a execução quando pode ser reconhecida no trabalho cotidiano. Comece registrando o resultado que precisa ser alcançado, sem confundi-lo com uma lista extensa de tarefas. Depois, delimite as frentes de trabalho que contribuem para esse resultado e descreva o próximo passo observável de cada uma. Um bom registro permite responder: o que está sendo feito, por que importa, qual evidência indicará avanço e o que ainda está indefinido? Evite transformar toda intenção em urgência. Se houver mais frentes do que a equipe consegue sustentar, explicite o que ficará para depois. A forma de visualizar pode variar — quadro, lista ou documento —, mas deve ser simples, acessível e atualizada por quem executa.",
+  "activity": "Em 30 a 45 minutos, escolha uma prioridade real da sua equipe ou área. Registre o resultado esperado, até quatro frentes de trabalho, o próximo passo de cada frente e um critério de conclusão. Marque também uma frente que não será iniciada agora e explique a escolha. Peça a uma pessoa envolvida que leia o registro e aponte uma ambiguidade. Revise o material e deixe a versão final acessível à equipe.",
+  "book_prompt": "Registre: prioridade; resultado esperado; frentes de trabalho; próximo passo de cada frente; critério de conclusão; o que foi explicitamente deixado para depois; dúvidas que ainda dependem de contexto.",
+  "quiz": {
+    "question": "Qual registro melhor transforma uma prioridade em trabalho visível?",
+    "options": [
+      "Uma frase motivacional sobre a importância da prioridade.",
+      "Uma lista de todas as tarefas possíveis, sem ordem ou critério de conclusão.",
+      "Resultado esperado, frentes de trabalho, próximo passo e evidência de conclusão.",
+      "Um prazo final definido antes de esclarecer o que precisa ser entregue."
+    ],
+    "answer_index": 2,
+    "explanation": "A alternativa correta conecta a prioridade a elementos observáveis, permitindo que a equipe reconheça avanço, conclusão e pontos ainda indefinidos."
+  },
+  "course_id": "curso-03",
+  "course_title": "Execução e Cadência Gerencial"
+}

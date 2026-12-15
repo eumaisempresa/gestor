@@ -1,0 +1,21 @@
+{
+  "number": 7,
+  "title": "Revisar o plano e conduzir o próximo ciclo",
+  "outcome": "Revisar o plano de 90 dias com base em evidências e aprendizagem, decidir continuidade ou ajuste e iniciar o próximo ciclo com clareza.",
+  "lesson": "A revisão encerra um ciclo e inaugura o próximo. Ela deve comparar o resultado pretendido com o que foi observado, examinar entregas, decisões, indicadores, riscos e efeitos sobre as pessoas. Pergunte o que funcionou, o que não funcionou, o que foi aprendido e quais condições mudaram. Evite transformar a revisão em julgamento retrospectivo sem contexto: registre decisões tomadas com as informações disponíveis naquele momento. Depois, escolha uma decisão de ciclo: continuar, ajustar, pausar ou encerrar uma prioridade. Preserve o que deve permanecer, descarte o que não serve e formule o próximo resultado ou hipótese de trabalho. O novo plano deve incorporar a aprendizagem, não apenas repetir o anterior com novas datas.",
+  "activity": "Em 45 a 60 minutos, conduza uma revisão estruturada do plano. Compare resultado, entregas, sinais, riscos e preparação da equipe; registre evidências e lacunas. Classifique cada prioridade como continuar, ajustar, pausar ou encerrar, justificando a decisão. Redija uma página para o próximo ciclo com resultado, até três prioridades, primeiro marco e principal risco. Como avaliação formativa, peça que outra pessoa consiga reconstruir a decisão a partir do registro, sem depender da memória da reunião.",
+  "book_prompt": "Mantenha um registro de encerramento e transição com resultado observado, evidências, decisões, aprendizados, itens preservados, itens encerrados, hipóteses novas e desenho inicial do próximo ciclo.",
+  "quiz": {
+    "question": "Qual é o propósito central da revisão ao final de um ciclo de 90 dias?",
+    "options": [
+      "Provar que o plano original estava correto em todos os detalhes.",
+      "Substituir todas as prioridades por novas ideias, independentemente das evidências.",
+      "Aprender com evidências e decidir o que continuar, ajustar, pausar ou encerrar.",
+      "Registrar apenas as atividades concluídas para evitar interpretações."
+    ],
+    "answer_index": 2,
+    "explanation": "A revisão usa evidências e contexto para transformar experiência em decisão. Ela preserva o que funciona e ajusta o que precisa mudar, sem tratar o plano inicial como intocável nem reduzir o ciclo a uma lista de atividades."
+  },
+  "course_id": "curso-10",
+  "course_title": "Resultados Sustentáveis e Integração Gerencial"
+}

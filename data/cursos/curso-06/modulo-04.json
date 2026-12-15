@@ -1,0 +1,21 @@
+{
+  "number": 4,
+  "title": "Feedback para desenvolvimento",
+  "outcome": "Oferecer feedback específico, equilibrado e orientado a desenvolvimento, com espaço para resposta e acordo de experimentação.",
+  "lesson": "Feedback para desenvolvimento descreve algo observável e abre uma conversa sobre impacto e próximo passo. Em vez de rotular a pessoa como desorganizada ou descomprometida, descreva a situação, o comportamento percebido e o efeito produzido. Explique por que isso importa para a entrega ou para a relação, pergunte como a pessoa viu o episódio e construa uma alternativa praticável. Feedback positivo também deve ser específico: nomeie a ação que vale preservar e seu efeito. Dê retorno próximo do fato quando possível, em ambiente adequado e sem expor a pessoa desnecessariamente. Um feedback não é sentença final; é uma hipótese que pode ser corrigida pela escuta. Combine como observar a mudança e quando retomar o assunto.",
+  "activity": "Prepare um feedback usando quatro frases: situação, comportamento observável, impacto e convite ao próximo passo. Faça a conversa em até 20 minutos, começando por pedir espaço para compartilhar uma observação. Depois de falar, fique em silêncio suficiente para ouvir. Registre o acordo em termos de comportamento observável e marque uma revisão. Se a pessoa trouxer informação nova, ajuste sua leitura e reconheça isso explicitamente.",
+  "book_prompt": "Registre no Book um feedback que ofereci ou recebi: fato observado, impacto, perspectiva da outra pessoa, próximo comportamento combinado e data ou sinal de revisão.",
+  "quiz": {
+    "question": "Qual formulação é mais adequada para um feedback de desenvolvimento?",
+    "options": [
+      "Você é desorganizado e precisa mudar",
+      "Sempre faço tudo melhor que você",
+      "Na reunião de hoje, a pauta mudou sem aviso; isso dificultou a preparação. Como podemos sinalizar mudanças antes da próxima?",
+      "Todo mundo percebe que você não se importa"
+    ],
+    "answer_index": 2,
+    "explanation": "A formulação correta descreve situação e impacto sem rotular, e convida a construir um próximo comportamento observável."
+  },
+  "course_id": "curso-06",
+  "course_title": "Liderança, Perfil e Autoconhecimento"
+}

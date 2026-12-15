@@ -1,0 +1,21 @@
+{
+  "number": 7,
+  "title": "Contrato de atuação e plano pessoal de desenvolvimento",
+  "outcome": "Consolidar o mandato em um contrato de atuação e definir um plano pessoal de desenvolvimento com práticas observáveis.",
+  "lesson": "Um contrato de atuação é um acordo de trabalho explícito sobre como a pessoa gestora exercerá seu mandato. Ele pode reunir propósito, responsabilidades, direitos de decisão, relações prioritárias, formas de comunicação, critérios de escalonamento e comportamentos esperados de si e da equipe. Não é um documento para substituir políticas ou acordos formais; é uma ferramenta de clareza que precisa ser validada com as pessoas pertinentes. O plano pessoal de desenvolvimento transforma reflexões em prática: escolha poucas capacidades, descreva comportamentos observáveis, combine oportunidades de aplicação e defina como buscará retorno. Evite metas genéricas como “melhorar liderança”. Prefira “iniciar reuniões com decisão esperada e confirmar próximos passos”. Revise o contrato e o plano quando o contexto mudar, sem tratá-los como promessa rígida de resultado.",
+  "activity": "Em 60 minutos, produza uma primeira versão do seu contrato de atuação com seis seções: propósito, responsabilidades, decisões, relações, comunicação e escalonamento. Em seguida, escolha duas capacidades para desenvolver e escreva para cada uma: comportamento observável, situação de prática, pessoa que pode oferecer retorno, evidência a observar e data de revisão. Valide o contrato e o plano com a liderança ou com interlocutores relevantes.",
+  "book_prompt": "Mantenha um documento vivo chamado “Contrato de atuação e plano pessoal”. Registre versão, data, validações, mudanças no mandato, práticas realizadas, retornos recebidos e próximos ajustes. A cada revisão, preserve uma nota breve sobre o que aprendeu e o que ainda precisa confirmar.",
+  "quiz": {
+    "question": "Qual formulação é mais adequada para um plano pessoal de desenvolvimento?",
+    "options": [
+      "Tornar-me um gestor melhor o quanto antes.",
+      "Evitar qualquer erro nas próximas decisões.",
+      "Praticar uma conduta observável em uma situação definida, buscar retorno e revisar a prática em uma data combinada.",
+      "Fazer muitos cursos antes de aplicar qualquer mudança."
+    ],
+    "answer_index": 2,
+    "explanation": "A alternativa correta transforma desenvolvimento em prática observável, com contexto, retorno e revisão. Formulações vagas, perfeccionistas ou baseadas apenas em cursos não tornam o progresso verificável."
+  },
+  "course_id": "curso-01",
+  "course_title": "Papel e Mandato do Gestor"
+}

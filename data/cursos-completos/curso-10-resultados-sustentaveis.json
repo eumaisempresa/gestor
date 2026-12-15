@@ -1,0 +1,152 @@
+{
+  "course_id": "curso-10",
+  "slug": "resultados-sustentaveis",
+  "title": "Resultados Sustentáveis e Integração Gerencial",
+  "summary": "Curso para integrar direção, execução, pessoas, desempenho e riscos em um plano gerencial de 90 dias aplicável a uma equipe, área ou iniciativa existente.",
+  "objective": "Ao final, a pessoa participante será capaz de construir, revisar e conduzir um plano gerencial de 90 dias, com mandato explícito, resultado definido, prioridades limitadas, responsáveis, acompanhamento, indicadores, preparação da equipe e tratamento inicial de riscos e mudanças.",
+  "modules": [
+    {
+      "number": 1,
+      "title": "Diagnóstico gerencial integrado",
+      "outcome": "Mapear a situação atual de uma equipe, área ou iniciativa, conectando direção, execução, pessoas, desempenho e riscos sem confundir fatos, percepções e hipóteses.",
+      "lesson": "Um diagnóstico gerencial integrado começa pela situação concreta: o que está sob responsabilidade da equipe, o que precisa acontecer e o que hoje facilita ou dificulta o trabalho. Observe cinco dimensões: direção, execução, pessoas, desempenho e riscos. Registre fatos disponíveis, percepções de quem participa e hipóteses que ainda precisam de confirmação. Evite procurar um culpado ou começar por uma solução. O diagnóstico deve revelar relações: uma prioridade pouco clara pode afetar decisões; uma dependência não tratada pode comprometer prazos; um indicador mal definido pode esconder esforço sem resultado. O objetivo não é produzir um relatório extenso, mas uma leitura compartilhada que ajude a escolher o próximo ciclo de gestão.",
+      "activity": "Em 30 a 45 minutos, escolha uma equipe, área ou iniciativa existente. Preencha uma matriz com as cinco dimensões: registre até três fatos observáveis, até duas percepções e até duas hipóteses por dimensão. Marque cada item como confirmado, a confirmar ou desconhecido. Ao final, escreva três conexões entre dimensões e uma pergunta que precisa ser respondida antes de definir prioridades. Como avaliação formativa, verifique se cada afirmação foi classificada e se as conexões explicam uma relação de gestão, não apenas uma lista de problemas.",
+      "book_prompt": "Registre no diário gerencial: contexto analisado, cinco dimensões, fatos, percepções, hipóteses, conexões encontradas, perguntas em aberto e a decisão que o diagnóstico deverá apoiar.",
+      "quiz": {
+        "question": "Qual prática torna um diagnóstico gerencial mais útil para iniciar um plano de 90 dias?",
+        "options": [
+          "Listar todas as dificuldades percebidas e escolher a mais grave sem confirmar informações.",
+          "Separar fatos, percepções e hipóteses e relacioná-los às dimensões de gestão.",
+          "Começar pela solução mais conhecida e adaptar o diagnóstico a ela.",
+          "Usar somente indicadores numéricos para evitar interpretações diferentes."
+        ],
+        "answer_index": 1,
+        "explanation": "Separar fatos, percepções e hipóteses melhora a qualidade da leitura e mostra o que ainda precisa ser confirmado. Relacionar as dimensões evita tratar um problema isolado como se explicasse todo o sistema gerencial."
+      }
+    },
+    {
+      "number": 2,
+      "title": "Explicitar mandato e resultado",
+      "outcome": "Transformar o diagnóstico em um mandato compreensível e em um resultado verificável, respeitando autoridade, dependências e contexto.",
+      "lesson": "Mandato é a autorização e a responsabilidade que orientam a atuação gerencial. Ele não é uma intenção genérica nem uma promessa de controlar tudo. Para explicitá-lo, descreva quem delega ou reconhece a responsabilidade, qual problema ou oportunidade está em pauta, quais decisões estão dentro do escopo e quais dependem de outras instâncias. Depois, defina o resultado esperado: uma mudança observável para a equipe, área, serviço ou iniciativa, dentro do horizonte de 90 dias. Diferencie resultado de atividade. Reuniões, análises e entregas são meios; o resultado expressa o que deverá estar diferente. Quando houver incerteza, registre condições de validade e pontos que precisam ser confirmados.",
+      "activity": "Em 20 a 40 minutos, redija uma ficha de mandato para o contexto escolhido. Inclua: responsável, autoridade disponível, resultado esperado em 90 dias, escopo incluído, limites, dependências e decisões que precisam de autorização. Reescreva o resultado duas vezes até que uma pessoa externa ao contexto consiga dizer como observará a mudança. Como avaliação formativa, peça a alguém que identifique o que está sob sua responsabilidade e o que não está; ajuste a ficha se houver ambiguidade.",
+      "book_prompt": "Mantenha um registro de mandato com data, contexto, autoridade, resultado, escopo, limites, dependências, premissas e perguntas para confirmação. Atualize quando a autorização ou o contexto mudar.",
+      "quiz": {
+        "question": "Qual formulação diferencia melhor resultado de atividade em um mandato gerencial?",
+        "options": [
+          "Realizar encontros semanais com as pessoas envolvidas.",
+          "Produzir uma apresentação detalhada sobre o trabalho realizado.",
+          "Deixar uma mudança observável no serviço ou na forma de trabalho dentro do ciclo.",
+          "Manter a equipe ocupada com tarefas previamente escolhidas."
+        ],
+        "answer_index": 2,
+        "explanation": "Resultado descreve uma mudança observável que o trabalho pretende produzir. Reuniões, apresentações e tarefas podem apoiar essa mudança, mas não a substituem."
+      }
+    },
+    {
+      "number": 3,
+      "title": "Selecionar prioridades e limites",
+      "outcome": "Escolher poucas prioridades coerentes com o resultado e declarar limites, critérios de escolha e renúncias necessárias.",
+      "lesson": "Priorizar é escolher onde a atenção gerencial será concentrada e também declarar o que não será feito agora. Um bom conjunto de prioridades deriva do resultado e considera valor, urgência, dependências, capacidade disponível e riscos de não agir. Não é preciso criar uma fórmula universal; é preciso tornar os critérios explícitos e aplicá-los de modo consistente. Diferencie prioridade de preferência: uma prioridade tem conexão com o mandato e recebe proteção de tempo, decisões ou recursos. Limites evitam que o plano se expanda silenciosamente. Eles podem envolver escopo, prazo, nível de serviço, decisões reservadas ou condições para inclusão de novas demandas. Toda escolha deve permanecer revisável quando surgirem informações relevantes.",
+      "activity": "Em 30 a 50 minutos, liste de seis a dez demandas atuais e avalie cada uma com quatro perguntas: contribui para o resultado, é necessária neste ciclo, depende de outra decisão e qual é o risco de adiá-la? Selecione até três prioridades, registre duas não prioridades e escreva os critérios usados. Como avaliação formativa, teste cada prioridade perguntando qual decisão, entrega ou mudança ela protege; retire ou reformule as que não tiverem resposta clara.",
+      "book_prompt": "Registre a carteira do ciclo: prioridades, não prioridades, critérios, limites, dependências, capacidade assumida e gatilhos que poderiam justificar uma revisão.",
+      "quiz": {
+        "question": "O que caracteriza uma prioridade gerencial bem definida?",
+        "options": [
+          "É a demanda mais recente, independentemente do mandato.",
+          "É tudo aquilo que a equipe gostaria de realizar no período.",
+          "Tem vínculo com o resultado, critérios explícitos e proteção contra expansão contínua.",
+          "É uma lista fixa que não pode ser revisada em nenhuma circunstância."
+        ],
+        "answer_index": 2,
+        "explanation": "Uma prioridade precisa estar ligada ao resultado, ser escolhida com critérios compreensíveis e ter limites. Ela pode ser revisada com base em informações relevantes, sem perder a disciplina do ciclo."
+      }
+    },
+    {
+      "number": 4,
+      "title": "Organizar execução e responsáveis",
+      "outcome": "Converter prioridades em um arranjo de execução com entregas, responsáveis, interfaces, decisões e cadência de trabalho.",
+      "lesson": "Execução gerencial depende de clareza sobre o próximo movimento e sobre quem pode agir. Para cada prioridade, descreva entregas ou marcos observáveis, responsável pela coordenação, pessoas que contribuem, dependências, decisões necessárias e sequência aproximada. Responsável não significa fazer tudo; significa garantir que o trabalho avance, que as interfaces sejam tratadas e que os impedimentos apareçam. Uma distribuição saudável combina autonomia com pontos de alinhamento. Evite planos que sejam apenas listas de tarefas: conecte cada entrega ao resultado e indique como será reconhecida. Quando papéis se sobrepõem, explicite a fronteira de decisão. Quando algo depender de outra equipe ou instância, registre a solicitação e a data de revisão, sem presumir que a dependência será atendida.",
+      "activity": "Em 40 a 60 minutos, crie um quadro de execução para as prioridades selecionadas. Para cada uma, preencha resultado associado, três a cinco entregas, responsável, colaboradores, dependências, decisão pendente e próximo marco. Faça uma conversa curta com as pessoas envolvidas para validar papéis e identificar sobrecargas. Como avaliação formativa, peça que cada responsável explique seu próximo passo e a condição que precisa para avançar; registre correções no quadro.",
+      "book_prompt": "Use um log de execução com prioridade, entrega, responsável, colaboradores, dependência, decisão, marco, status e próximo passo. Anote mudanças de responsabilidade e o motivo.",
+      "quiz": {
+        "question": "Qual é a função principal de um responsável por uma prioridade?",
+        "options": [
+          "Executar sozinho todas as tarefas relacionadas.",
+          "Garantir avanço, tratar interfaces e tornar impedimentos visíveis.",
+          "Aprovar qualquer decisão de todas as áreas envolvidas.",
+          "Substituir a autonomia das demais pessoas para reduzir divergências."
+        ],
+        "answer_index": 1,
+        "explanation": "O responsável coordena o avanço e assegura que dependências, decisões e impedimentos sejam tratados. Isso não significa concentrar toda a execução nem eliminar a autonomia de quem contribui."
+      }
+    },
+    {
+      "number": 5,
+      "title": "Criar acompanhamento e indicadores",
+      "outcome": "Estabelecer uma cadência de acompanhamento com indicadores úteis para aprender, decidir e corrigir o plano durante os 90 dias.",
+      "lesson": "Acompanhamento não é fiscalização permanente; é um mecanismo para saber se o plano continua coerente e para decidir cedo. Combine sinais de execução, resultado e contexto. Um indicador deve ter nome compreensível, definição, fonte ou forma de observação, periodicidade, responsável pela atualização e uso previsto. Nem tudo precisa virar número: evidências qualitativas, decisões tomadas, relatos estruturados e verificação de entregas também podem ser adequados. Evite medir apenas o que é fácil ou criar tantos sinais que ninguém os utiliza. Para cada indicador, defina o que faria a equipe investigar, manter a direção ou ajustar a prioridade. Se não houver dado confiável, registre a limitação e escolha uma forma simples de construir evidência sem inventar precisão.",
+      "activity": "Em 30 a 45 minutos, escolha de quatro a seis sinais para o plano: pelo menos um de resultado, um de execução e um de contexto ou risco. Para cada sinal, registre definição, fonte, frequência, responsável, interpretação possível e ação diante de mudança. Faça uma simulação de reunião de acompanhamento usando informações disponíveis, inclusive lacunas. Como avaliação formativa, confirme se cada sinal poderia levar a uma decisão; elimine os que não orientarem nenhuma ação.",
+      "book_prompt": "Mantenha um painel de ciclo com sinal, definição, fonte, data, leitura, decisão, responsável e próxima verificação. Registre também limites de confiabilidade e mudanças na interpretação.",
+      "quiz": {
+        "question": "Qual característica torna um indicador útil para a gestão do ciclo?",
+        "options": [
+          "Ser complexo o bastante para parecer abrangente.",
+          "Ser usado apenas no encerramento para avaliar culpabilidade.",
+          "Ter definição, fonte, frequência, responsável e relação com uma decisão.",
+          "Ser sempre numérico e comparável com qualquer outro contexto."
+        ],
+        "answer_index": 2,
+        "explanation": "Um indicador apoia a gestão quando sua leitura é compreensível, possível de atualizar e ligada a uma decisão. Nem todo indicador precisa ser numérico, e a comparação depende do contexto."
+      }
+    },
+    {
+      "number": 6,
+      "title": "Preparar equipe, riscos e mudanças",
+      "outcome": "Incluir pessoas, riscos e mudanças no plano de modo responsável, com comunicação, respostas proporcionais e espaço para aprendizagem.",
+      "lesson": "Um plano pode falhar mesmo quando a lógica das prioridades é boa, porque pessoas precisam compreender o propósito, os papéis e as mudanças esperadas. Prepare a equipe explicando o resultado, o que muda, o que permanece, como decisões serão tomadas e onde dúvidas serão tratadas. Mapeie riscos como incertezas que podem afetar o resultado; descreva sinais de alerta, resposta inicial, responsável e condição para escalar. Não trate toda resistência como problema de atitude: ela pode indicar impacto não compreendido, capacidade insuficiente ou risco real. Também não prometa estabilidade absoluta. Combine comunicação regular, escuta e revisão. Aspectos de pessoas, segurança, privacidade ou conformidade podem depender de políticas e especialistas locais; confirme o contexto antes de decidir.",
+      "activity": "Em 40 a 60 minutos, elabore um mapa com até cinco grupos ou papéis afetados, mensagem principal, dúvida provável e canal de escuta. Em seguida, registre de três a cinco riscos com sinal, impacto possível, resposta inicial, responsável e gatilho de revisão. Faça uma conversa de validação com representantes da equipe. Como avaliação formativa, verifique se cada risco tem dono e se cada mudança descrita informa impacto e apoio necessário, sem atribuir intenções às pessoas.",
+      "book_prompt": "Registre o mapa de preparação: público ou papel, impacto, mensagem, escuta, apoio, risco, sinal, resposta, responsável e decisão pendente. Atualize após cada conversa relevante.",
+      "quiz": {
+        "question": "Qual abordagem é mais adequada para preparar uma equipe para mudanças do plano?",
+        "options": [
+          "Comunicar apenas a decisão final para evitar perguntas antecipadas.",
+          "Explicar propósito, impactos, papéis, formas de apoio e canais de escuta.",
+          "Interpretar toda dúvida como resistência que deve ser eliminada.",
+          "Adiar a comunicação até que todos os riscos estejam resolvidos."
+        ],
+        "answer_index": 1,
+        "explanation": "Preparação responsável combina clareza sobre propósito e impactos com escuta e apoio. Isso permite identificar riscos reais e ajustar o plano sem presumir que dúvidas sejam má vontade."
+      }
+    },
+    {
+      "number": 7,
+      "title": "Revisar o plano e conduzir o próximo ciclo",
+      "outcome": "Revisar o plano de 90 dias com base em evidências e aprendizagem, decidir continuidade ou ajuste e iniciar o próximo ciclo com clareza.",
+      "lesson": "A revisão encerra um ciclo e inaugura o próximo. Ela deve comparar o resultado pretendido com o que foi observado, examinar entregas, decisões, indicadores, riscos e efeitos sobre as pessoas. Pergunte o que funcionou, o que não funcionou, o que foi aprendido e quais condições mudaram. Evite transformar a revisão em julgamento retrospectivo sem contexto: registre decisões tomadas com as informações disponíveis naquele momento. Depois, escolha uma decisão de ciclo: continuar, ajustar, pausar ou encerrar uma prioridade. Preserve o que deve permanecer, descarte o que não serve e formule o próximo resultado ou hipótese de trabalho. O novo plano deve incorporar a aprendizagem, não apenas repetir o anterior com novas datas.",
+      "activity": "Em 45 a 60 minutos, conduza uma revisão estruturada do plano. Compare resultado, entregas, sinais, riscos e preparação da equipe; registre evidências e lacunas. Classifique cada prioridade como continuar, ajustar, pausar ou encerrar, justificando a decisão. Redija uma página para o próximo ciclo com resultado, até três prioridades, primeiro marco e principal risco. Como avaliação formativa, peça que outra pessoa consiga reconstruir a decisão a partir do registro, sem depender da memória da reunião.",
+      "book_prompt": "Mantenha um registro de encerramento e transição com resultado observado, evidências, decisões, aprendizados, itens preservados, itens encerrados, hipóteses novas e desenho inicial do próximo ciclo.",
+      "quiz": {
+        "question": "Qual é o propósito central da revisão ao final de um ciclo de 90 dias?",
+        "options": [
+          "Provar que o plano original estava correto em todos os detalhes.",
+          "Substituir todas as prioridades por novas ideias, independentemente das evidências.",
+          "Aprender com evidências e decidir o que continuar, ajustar, pausar ou encerrar.",
+          "Registrar apenas as atividades concluídas para evitar interpretações."
+        ],
+        "answer_index": 2,
+        "explanation": "A revisão usa evidências e contexto para transformar experiência em decisão. Ela preserva o que funciona e ajusta o que precisa mudar, sem tratar o plano inicial como intocável nem reduzir o ciclo a uma lista de atividades."
+      }
+    }
+  ],
+  "final_assessment": {
+    "title": "Mini-prova: plano gerencial integrado de 90 dias",
+    "challenge": "Escolha uma equipe, área ou iniciativa existente e construa um plano gerencial de 90 dias. O artefato deve partir de um diagnóstico integrado, explicitar mandato e resultado, selecionar prioridades e limites, organizar execução, definir acompanhamento e indicadores, preparar equipe e riscos e incluir a revisão do ciclo e o próximo passo.",
+    "deliverable": "Entregue um documento de uma a três páginas ou um quadro equivalente, com: diagnóstico em cinco dimensões; mandato, escopo e resultado; prioridades e não prioridades; entregas, responsáveis e dependências; sinais de acompanhamento; mapa de equipe e riscos; cadência de revisão; decisão esperada ao final e desenho inicial do próximo ciclo.",
+    "rubric": [
+      "Coerência gerencial: o mandato, o resultado, as prioridades, as entregas e os indicadores se conectam e respeitam limites e dependências.",
+      "Verificabilidade e condução: o artefato define responsáveis, marcos, sinais, decisões, riscos e uma cadência que permite observar avanço e corrigir o plano.",
+      "Aprendizagem e responsabilidade: o plano distingue fatos de hipóteses, considera impactos sobre pessoas, explicita incertezas e prevê revisão baseada em evidências, sem prometer resultados garantidos."
+    ]
+  }
+}

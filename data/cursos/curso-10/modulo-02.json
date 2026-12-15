@@ -1,0 +1,21 @@
+{
+  "number": 2,
+  "title": "Explicitar mandato e resultado",
+  "outcome": "Transformar o diagnóstico em um mandato compreensível e em um resultado verificável, respeitando autoridade, dependências e contexto.",
+  "lesson": "Mandato é a autorização e a responsabilidade que orientam a atuação gerencial. Ele não é uma intenção genérica nem uma promessa de controlar tudo. Para explicitá-lo, descreva quem delega ou reconhece a responsabilidade, qual problema ou oportunidade está em pauta, quais decisões estão dentro do escopo e quais dependem de outras instâncias. Depois, defina o resultado esperado: uma mudança observável para a equipe, área, serviço ou iniciativa, dentro do horizonte de 90 dias. Diferencie resultado de atividade. Reuniões, análises e entregas são meios; o resultado expressa o que deverá estar diferente. Quando houver incerteza, registre condições de validade e pontos que precisam ser confirmados.",
+  "activity": "Em 20 a 40 minutos, redija uma ficha de mandato para o contexto escolhido. Inclua: responsável, autoridade disponível, resultado esperado em 90 dias, escopo incluído, limites, dependências e decisões que precisam de autorização. Reescreva o resultado duas vezes até que uma pessoa externa ao contexto consiga dizer como observará a mudança. Como avaliação formativa, peça a alguém que identifique o que está sob sua responsabilidade e o que não está; ajuste a ficha se houver ambiguidade.",
+  "book_prompt": "Mantenha um registro de mandato com data, contexto, autoridade, resultado, escopo, limites, dependências, premissas e perguntas para confirmação. Atualize quando a autorização ou o contexto mudar.",
+  "quiz": {
+    "question": "Qual formulação diferencia melhor resultado de atividade em um mandato gerencial?",
+    "options": [
+      "Realizar encontros semanais com as pessoas envolvidas.",
+      "Produzir uma apresentação detalhada sobre o trabalho realizado.",
+      "Deixar uma mudança observável no serviço ou na forma de trabalho dentro do ciclo.",
+      "Manter a equipe ocupada com tarefas previamente escolhidas."
+    ],
+    "answer_index": 2,
+    "explanation": "Resultado descreve uma mudança observável que o trabalho pretende produzir. Reuniões, apresentações e tarefas podem apoiar essa mudança, mas não a substituem."
+  },
+  "course_id": "curso-10",
+  "course_title": "Resultados Sustentáveis e Integração Gerencial"
+}

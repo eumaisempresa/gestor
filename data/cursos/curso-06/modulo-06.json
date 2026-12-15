@@ -1,0 +1,21 @@
+{
+  "number": 6,
+  "title": "Tensões e conversas difíceis",
+  "outcome": "Preparar e conduzir conversas difíceis distinguindo fatos, impactos, necessidades, limites e decisões possíveis.",
+  "lesson": "Conversas difíceis ficam mais manejáveis quando a liderança não tenta resolver tudo de uma vez. Prepare o propósito, os fatos que consegue sustentar, o impacto observado, o que precisa ser preservado e o limite que não pode ser ignorado. Fale com clareza e curiosidade: descreva sua leitura como uma perspectiva, pergunte como a outra pessoa percebeu e procure pontos de convergência. Evite atribuir intenção sem evidência, ameaçar, expor ou transformar um episódio em julgamento de caráter. Se a tensão envolver segurança, discriminação, assédio, risco grave ou conflito de responsabilidades, interrompa a tentativa informal quando necessário e acione os canais adequados; confirme o procedimento aplicável ao contexto. Encerrar uma conversa não exige concordância total: exige clareza sobre decisão, responsabilidade e próximo ponto de contato.",
+  "activity": "Escolha uma tensão real de baixo risco e prepare uma página com: propósito, fatos, impacto, hipótese a verificar, limite, pedido e alternativas. Conduza a conversa em 30 minutos usando uma abertura não acusatória. Ao final, escreva a decisão ou o desacordo, o responsável por cada ação e o momento de revisão. Se a situação for sensível ou envolver risco, não a conduza sozinho: busque orientação apropriada.",
+  "book_prompt": "Registre no Book uma conversa difícil: o que eu sabia e o que eu estava supondo; que limite precisava ser nomeado; como ouvi a outra perspectiva; qual decisão ou encaminhamento foi possível; e o que farei para reparar ou acompanhar.",
+  "quiz": {
+    "question": "Qual é um bom primeiro passo para preparar uma conversa difícil?",
+    "options": [
+      "Definir previamente a culpa da outra pessoa",
+      "Reunir fatos observáveis, propósito, impacto e limite relevante",
+      "Enviar uma mensagem pública para evitar desconforto presencial",
+      "Esperar que a tensão desapareça sem conversar"
+    ],
+    "answer_index": 1,
+    "explanation": "Preparar fatos, propósito, impacto e limites reduz julgamentos e aumenta a chance de uma conversa clara. Situações de risco podem exigir canais e orientação específicos."
+  },
+  "course_id": "curso-06",
+  "course_title": "Liderança, Perfil e Autoconhecimento"
+}

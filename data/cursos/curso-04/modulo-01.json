@@ -1,0 +1,21 @@
+{
+  "number": 1,
+  "title": "Resultados e cadeia de contribuição",
+  "outcome": "Relacionar ações, entregas, mudanças observadas e resultados pretendidos sem confundir atividade com impacto.",
+  "lesson": "Desempenho não é apenas volume de atividade nem um resultado isolado. Para interpretar o que está acontecendo, descreva uma cadeia de contribuição: condições e recursos disponíveis, ações realizadas, entregas produzidas, mudanças percebidas por pessoas usuárias ou partes interessadas e resultados pretendidos. A cadeia não prova que uma ação causou sozinha um resultado; ela organiza hipóteses que precisam ser observadas e discutidas. Em uma equipe ou área, pergunte: o que fazemos, o que entregamos, para quem, que mudança esperamos e quais fatores externos também podem explicar essa mudança? Essa sequência ajuda a escolher medidas coerentes e evita cobrar o resultado final de quem não controla todas as etapas.",
+  "activity": "Em 30 a 45 minutos, escolha uma iniciativa real de sua equipe ou área e desenhe uma cadeia com cinco caixas: condições, ações, entregas, mudanças e resultados. Para cada seta, escreva uma hipótese de contribuição e um fator externo que pode interferir. Marque com um asterisco as etapas sob controle direto da equipe. Compartilhe o desenho com uma pessoa envolvida e registre uma divergência encontrada e uma pergunta que ainda precisa de evidência. O produto observável é uma cadeia de uma página, com hipóteses e limites de responsabilidade explícitos.",
+  "book_prompt": "Registre o nome da iniciativa, a cadeia em cinco etapas, as principais hipóteses de contribuição, fatores externos relevantes, pontos sob controle direto e perguntas para investigação. Reutilize este registro ao revisar medidas ou explicar decisões.",
+  "quiz": {
+    "question": "Qual formulação melhor representa uma cadeia de contribuição?",
+    "options": [
+      "Listar somente as tarefas executadas pela equipe.",
+      "Conectar condições, ações, entregas, mudanças e resultados, reconhecendo hipóteses e fatores externos.",
+      "Escolher um resultado final e atribuí-lo integralmente à equipe.",
+      "Substituir a conversa sobre desempenho por uma classificação numérica única."
+    ],
+    "answer_index": 1,
+    "explanation": "A alternativa correta organiza o caminho entre trabalho e resultado sem afirmar causalidade exclusiva. As demais reduzem desempenho a atividade, atribuem controle que pode não existir ou eliminam o contexto."
+  },
+  "course_id": "curso-04",
+  "course_title": "Desempenho e Resultados"
+}

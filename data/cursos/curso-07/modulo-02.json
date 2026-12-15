@@ -1,0 +1,21 @@
+{
+  "number": 2,
+  "title": "Resultado esperado e critérios de qualidade",
+  "outcome": "Traduzir uma delegação em resultado observável, critérios de qualidade, prazo e condições de aceite compreensíveis.",
+  "lesson": "Uma delegação clara descreve o que precisa estar diferente ou disponível ao final, e não apenas uma lista de passos. Combine o resultado esperado em linguagem observável: qual entrega será produzida, para quem, até quando e como será considerada adequada. Critérios de qualidade podem incluir completude, precisão, utilidade, segurança, acessibilidade ou aderência a um padrão já existente, conforme o contexto. Evite detalhar cada movimento quando o objetivo é desenvolver autonomia. Diferencie requisito essencial de preferência pessoal. Peça à pessoa ou equipe que reformule o combinado com suas próprias palavras e explicite dúvidas. Se o resultado depender de terceiros ou de condições incertas, registre essas dependências e confirme o que será feito caso mudem.",
+  "activity": "Em 25 minutos, transforme uma delegação vaga, como “cuide desse assunto”, em um acordo de uma página. Escreva resultado, público, prazo, critérios essenciais de qualidade, dependências e forma de aceite. Peça a alguém que leia e aponte ambiguidades; revise o texto com base nessa leitura.",
+  "book_prompt": "Crie um modelo reutilizável com os campos: resultado esperado, público ou usuário, prazo, critérios essenciais, dependências, evidência de conclusão e perguntas abertas. Guarde uma versão preenchida como exemplo de referência.",
+  "quiz": {
+    "question": "Qual formulação favorece autonomia sem perder clareza?",
+    "options": [
+      "Faça exatamente cada passo que eu faria e me consulte a todo momento.",
+      "Resolva isso do melhor jeito possível, sem necessidade de alinhamento.",
+      "Entregue o resultado combinado até o prazo, atendendo aos critérios essenciais de qualidade e às condições de aceite.",
+      "Siga o padrão que está na minha cabeça; depois verificaremos se ficou bom."
+    ],
+    "answer_index": 2,
+    "explanation": "A alternativa correta define resultado, prazo, critérios e aceite, deixando espaço para a pessoa decidir como trabalhar. As outras opções são excessivamente controladoras, vagas ou dependem de expectativas não explicitadas."
+  },
+  "course_id": "curso-07",
+  "course_title": "Delegação, Autonomia e Responsabilização"
+}

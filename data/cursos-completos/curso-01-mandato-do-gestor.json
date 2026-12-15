@@ -1,0 +1,152 @@
+{
+  "course_id": "curso-01",
+  "slug": "mandato-do-gestor",
+  "title": "Papel e Mandato do Gestor",
+  "summary": "Curso para tornar explícitos o mandato gerencial, os limites de autoridade, as responsabilidades e as relações de influência no trabalho de gestão.",
+  "objective": "Ao concluir o curso, a pessoa participante será capaz de descrever seu mandato, distinguir autoridade de influência, explicitar direitos de decisão e limites, alinhar relações de trabalho, lidar com conflitos de prioridade e registrar um contrato de atuação e um plano pessoal de desenvolvimento.",
+  "modules": [
+    {
+      "number": 1,
+      "title": "Transição para o papel gerencial e identidade profissional",
+      "outcome": "Reconhecer as mudanças de responsabilidade na passagem para a gestão e formular uma identidade profissional coerente com o novo papel.",
+      "lesson": "Tornar-se gestor não é apenas receber um novo título. A mudança envolve responder pelo trabalho coletivo, criar condições para que outras pessoas realizem seu trabalho e tomar decisões que afetam prioridades, qualidade e relações. A identidade profissional precisa incluir essa responsabilidade sem apagar conhecimentos e valores construídos anteriormente. É comum haver tensão entre continuar sendo a pessoa especialista e passar a atuar como referência de direção, contexto e desenvolvimento. Uma transição cuidadosa começa distinguindo tarefas que agora precisam ser delegadas, decisões que precisam ser assumidas e comportamentos que precisam ser aprendidos. O papel será interpretado de modos diferentes conforme a organização, a equipe e o contexto; por isso, expectativas devem ser conversadas e confirmadas, não presumidas.",
+      "activity": "Em 30 minutos, faça um mapa de transição com três colunas: “eu fazia”, “agora preciso responder por” e “preciso aprender ou negociar”. Preencha ao menos cinco itens em cada coluna. Depois, escolha duas mudanças prioritárias e escreva uma frase observável para cada uma, começando por “No meu papel, as pessoas poderão perceber que eu...”. Compartilhe o mapa com uma pessoa de confiança ou use-o para preparar uma conversa com a liderança.",
+      "book_prompt": "Registre uma página com o título “Minha transição para a gestão”. Inclua: responsabilidades que assumo, hábitos que deixo de centralizar, valores que quero preservar, comportamentos que quero praticar e uma pergunta que preciso levar à liderança. Atualize o registro após cada conversa relevante.",
+      "quiz": {
+        "question": "Qual atitude melhor caracteriza uma transição consciente para o papel gerencial?",
+        "options": [
+          "Manter todas as tarefas anteriores para provar competência.",
+          "Esperar que a equipe descubra sozinha o que mudou.",
+          "Explicitar novas responsabilidades, negociar expectativas e desenvolver comportamentos adequados ao papel.",
+          "Evitar decisões até dominar completamente todos os assuntos técnicos."
+        ],
+        "answer_index": 2,
+        "explanation": "A alternativa correta reconhece que a transição combina responsabilidade, alinhamento de expectativas e aprendizagem. Manter tudo, esperar que os outros adivinhem ou adiar decisões tende a preservar a ambiguidade e não responde ao papel coletivo do gestor."
+      }
+    },
+    {
+      "number": 2,
+      "title": "Mandato, autoridade e prestação de contas",
+      "outcome": "Descrever o mandato recebido, as fontes de autoridade e as responsabilidades de prestação de contas sem confundir posição, influência e poder pessoal.",
+      "lesson": "Mandato é o conjunto de resultados, decisões e responsabilidades que a organização espera que uma pessoa conduza. Autoridade é a permissão, formal ou acordada, para agir dentro de determinados limites. Prestação de contas é tornar decisões, andamento, riscos e resultados legíveis para quem precisa acompanhar ou decidir. Esses elementos se relacionam, mas não são iguais: alguém pode ter conhecimento e influência sem ter autoridade formal; também pode ter autoridade para decidir, mas precisar consultar outras pessoas. Um mandato claro responde: pelo quê sou responsável, sobre o que posso decidir, a quem devo informar e quando devo pedir apoio? Como estruturas variam, confirme essas respostas com a liderança e registre exemplos concretos, evitando interpretar silêncio como autorização.",
+      "activity": "Em 40 minutos, elabore uma ficha de mandato para uma frente real de trabalho. Preencha: propósito, resultados esperados, decisões sob sua responsabilidade, decisões que exigem consulta, pessoas a quem você presta contas, informações que deve comunicar e sinais que indicam necessidade de escalonamento. Marque com “confirmar” qualquer item baseado em suposição e transforme os três principais em perguntas para sua liderança.",
+      "book_prompt": "Mantenha um registro reutilizável chamado “Ficha de mandato”. Revise-o quando houver mudança de escopo, liderança, equipe, prioridade ou risco. Para cada atualização, anote a data, o que mudou, quem confirmou e qual impacto prático isso tem nas suas decisões.",
+      "quiz": {
+        "question": "Qual afirmação diferencia melhor mandato, autoridade e prestação de contas?",
+        "options": [
+          "Mandato é o título; autoridade é a personalidade; prestação de contas é a opinião da equipe.",
+          "Mandato define o que se espera conduzir; autoridade delimita o que pode ser decidido; prestação de contas torna o trabalho e as decisões acompanháveis.",
+          "Autoridade e mandato são sempre idênticos, independentemente do contexto.",
+          "Prestação de contas só ocorre quando um resultado dá errado."
+        ],
+        "answer_index": 1,
+        "explanation": "A alternativa correta separa expectativa de responsabilidade, permissão para decidir e transparência sobre o trabalho. Os três conceitos podem se apoiar, mas não são sinônimos e precisam ser confirmados no contexto específico."
+      }
+    },
+    {
+      "number": 3,
+      "title": "Direitos de decisão e limites",
+      "outcome": "Classificar decisões por nível de autonomia e explicitar limites, consultas e critérios de escalonamento.",
+      "lesson": "Direito de decisão é a clareza sobre quem pode decidir, em quais condições e com qual responsabilidade pelo efeito da decisão. Para reduzir ambiguidades, classifique cada decisão como: decidir e informar; decidir após consulta; recomendar para aprovação; ou não decidir, apenas fornecer informação. A classificação não precisa ser permanente: pode mudar conforme risco, experiência, urgência ou impacto sobre outras áreas. Limites bem definidos não são obstáculos à autonomia; dão segurança para agir e para pedir apoio no momento certo. Evite transformar toda dúvida em aprovação obrigatória, pois isso concentra trabalho e retarda respostas. Também evite agir fora do mandato para parecer resolutivo. Quando o contexto não for claro, registre a hipótese, consulte a pessoa responsável e confirme o limite.",
+      "activity": "Em 45 minutos, liste oito decisões recorrentes da sua função e coloque cada uma em uma das quatro categorias de autonomia. Para cada item, acrescente: impacto de uma decisão ruim, pessoa ou grupo a consultar, informação mínima necessária e condição que exige escalonamento. Escolha uma classificação incerta e valide-a com a liderança ou com a pessoa que detém a decisão final.",
+      "book_prompt": "Crie uma tabela textual intitulada “Mapa de direitos de decisão”, com as colunas: decisão, autonomia, consulta necessária, limite, evidência a registrar e data de confirmação. Use-a como pauta de alinhamento e revise somente os itens que mudarem.",
+      "quiz": {
+        "question": "O que é mais adequado quando uma decisão parece estar fora dos limites conhecidos?",
+        "options": [
+          "Decidir rapidamente e informar depois, para evitar qualquer atraso.",
+          "Transferir toda a responsabilidade para a equipe.",
+          "Registrar a dúvida, reunir a informação necessária e confirmar o limite com a pessoa responsável.",
+          "Não fazer nada até que alguém perceba o problema."
+        ],
+        "answer_index": 2,
+        "explanation": "A alternativa correta combina iniciativa responsável com respeito ao mandato. Registrar a dúvida e confirmar o limite preserva a qualidade da decisão e evita tanto a extrapolação quanto a omissão."
+      }
+    },
+    {
+      "number": 4,
+      "title": "Relações com equipe, pares e liderança",
+      "outcome": "Planejar relações de trabalho que favoreçam alinhamento, cooperação e influência sem depender apenas de autoridade formal.",
+      "lesson": "O gestor atua em uma rede de relações: equipe, pares, liderança e, conforme o contexto, outras áreas ou pessoas afetadas pelo trabalho. Cada relação pede um contrato de comunicação diferente. Com a equipe, é preciso combinar direção, acompanhamento e espaço para contribuição. Com pares, é preciso negociar interdependências sem tratar toda divergência como disputa. Com a liderança, é preciso levar decisões, riscos e pedidos de apoio de forma objetiva. Influência não é manipulação nem substitui autoridade; é a capacidade de construir entendimento e coordenação por meio de contexto, escuta, acordos e consistência. Comece identificando dependências e expectativas, depois escolha rituais simples de alinhamento. Confirme preferências de comunicação, pois não existe um formato universal adequado a toda equipe.",
+      "activity": "Em 35 minutos, desenhe um mapa de relações com quatro grupos: equipe, pares, liderança e demais interlocutores relevantes. Para cada grupo, registre o que precisa receber de você, o que você precisa receber, decisões compartilhadas e uma conversa que está faltando. Escolha duas conversas e escreva uma abertura objetiva, um pedido claro e uma forma de confirmar o acordo.",
+      "book_prompt": "Mantenha um “Diário de alinhamentos” com data, interlocutores, assunto, acordo, responsável por cada próximo passo e ponto a revisar. Use linguagem descritiva, sem rotular pessoas. O registro serve para recuperar compromissos e detectar padrões de dependência ou ruído.",
+      "quiz": {
+        "question": "Qual prática favorece influência responsável entre pares?",
+        "options": [
+          "Usar a autoridade formal para encerrar qualquer divergência.",
+          "Ocultar dependências para preservar a imagem de autonomia.",
+          "Explicitar interesses e dependências, escutar o outro lado e construir um acordo verificável.",
+          "Deixar todos os alinhamentos para reuniões gerais."
+        ],
+        "answer_index": 2,
+        "explanation": "A alternativa correta trata influência como coordenação baseada em clareza, escuta e acordos. Isso permite lidar com interdependências sem impor, ocultar informações ou depender de um único fórum."
+      }
+    },
+    {
+      "number": 5,
+      "title": "Confiança, coerência e responsabilidade",
+      "outcome": "Traduzir confiança em comportamentos observáveis de coerência, transparência, acompanhamento e responsabilização.",
+      "lesson": "Confiança no papel gerencial não significa concordância permanente nem ausência de cobrança. Ela se constrói quando as pessoas conseguem prever como decisões serão tomadas, encontram coerência entre discurso e prática e recebem retorno sobre compromissos. Coerência não é tratar todas as situações de modo idêntico; é aplicar critérios compreensíveis, explicar exceções e reconhecer quando uma decisão mudou. Responsabilidade inclui assumir a própria parte, nomear impactos, reparar o que for possível e evitar procurar culpados como substituto de aprendizagem. Transparência precisa respeitar confidencialidade e limites de acesso: comunicar tudo não é o mesmo que comunicar bem. Em situações delicadas, diga o que sabe, o que ainda não sabe, o que será feito agora e quando haverá nova atualização."
+      ,"activity": "Em 30 minutos, escolha um compromisso gerencial recente e faça uma revisão em quatro perguntas: eu deixei o acordo claro? cumpri ou atualizei no prazo? expliquei mudanças e limites? assumi minha parte no resultado? Registre uma ação de reparação ou melhoria, se necessária, e faça uma comunicação breve às pessoas afetadas.",
+      "book_prompt": "Abra um registro chamado “Evidências de coerência”. A cada semana, anote um compromisso cumprido, uma expectativa explicitada, uma mudança comunicada e uma situação em que você assumiu responsabilidade. Inclua o que pretende repetir ou ajustar.",
+      "quiz": {
+        "question": "Qual comportamento combina confiança e responsabilidade?",
+        "options": [
+          "Prometer certeza mesmo quando faltam informações.",
+          "Manter uma decisão em segredo para evitar questionamentos.",
+          "Comunicar o que se sabe, reconhecer limites, cumprir acordos e corrigir desvios quando necessário.",
+          "Evitar cobrança para preservar relações agradáveis."
+        ],
+        "answer_index": 2,
+        "explanation": "A alternativa correta mostra confiança como previsibilidade, honestidade sobre limites e disposição para acompanhar e corrigir. Promessas excessivas, segredo e ausência de cobrança fragilizam a responsabilidade."
+      }
+    },
+    {
+      "number": 6,
+      "title": "Conflitos de prioridade e escalonamento",
+      "outcome": "Analisar conflitos de prioridade, negociar escolhas explícitas e escalar decisões com contexto e pedido definido.",
+      "lesson": "Conflitos de prioridade aparecem quando demandas legítimas competem por tempo, atenção, capacidade ou dependências. O papel do gestor não é eliminar toda tensão, mas tornar a escolha explícita e responsável. Comece descrevendo as demandas, os resultados pretendidos, os prazos relevantes, as dependências e os riscos de adiar cada item. Em seguida, identifique o critério que deve orientar a escolha e quais compromissos precisam ser renegociados. Escalonar não é simplesmente passar o problema adiante: é levar contexto suficiente, alternativas consideradas, recomendação provisória e uma decisão ou apoio solicitado. Se a autoridade não estiver clara, diga isso. Registre a decisão, quem a tomou, o que muda e quando será revisada. Prioridades podem mudar; o importante é comunicar a mudança e seus efeitos.",
+      "activity": "Em 50 minutos, selecione um conflito de prioridade real ou simulado. Preencha um quadro com demandas, resultado esperado, prazo, dependências, risco do adiamento, opções e recomendação. Redija uma mensagem de escalonamento com quatro partes: contexto, conflito, proposta e decisão necessária. Depois, transforme a decisão em uma comunicação para as pessoas afetadas, incluindo o que deixa de ser prioridade.",
+      "book_prompt": "Use um “Registro de decisões e escalonamentos” com: situação, opções, critério, decisão, autoridade responsável, impactos, comunicação prevista e data de revisão. Evite registrar apenas a conclusão; preserve o raciocínio que poderá ser retomado.",
+      "quiz": {
+        "question": "O que caracteriza um escalonamento de qualidade?",
+        "options": [
+          "Enviar apenas a reclamação, sem contexto ou pedido.",
+          "Esperar até que o conflito se resolva sozinho.",
+          "Apresentar contexto, conflito, alternativas ou recomendação e explicitar a decisão ou apoio solicitado.",
+          "Escalonar toda diferença de opinião, mesmo sem impacto no trabalho."
+        ],
+        "answer_index": 2,
+        "explanation": "A alternativa correta permite que a pessoa responsável decida com contexto e torna claro qual apoio é necessário. Escalonar sem preparo, tarde demais ou por qualquer diferença reduz a qualidade e a autonomia do trabalho."
+      }
+    },
+    {
+      "number": 7,
+      "title": "Contrato de atuação e plano pessoal de desenvolvimento",
+      "outcome": "Consolidar o mandato em um contrato de atuação e definir um plano pessoal de desenvolvimento com práticas observáveis.",
+      "lesson": "Um contrato de atuação é um acordo de trabalho explícito sobre como a pessoa gestora exercerá seu mandato. Ele pode reunir propósito, responsabilidades, direitos de decisão, relações prioritárias, formas de comunicação, critérios de escalonamento e comportamentos esperados de si e da equipe. Não é um documento para substituir políticas ou acordos formais; é uma ferramenta de clareza que precisa ser validada com as pessoas pertinentes. O plano pessoal de desenvolvimento transforma reflexões em prática: escolha poucas capacidades, descreva comportamentos observáveis, combine oportunidades de aplicação e defina como buscará retorno. Evite metas genéricas como “melhorar liderança”. Prefira “iniciar reuniões com decisão esperada e confirmar próximos passos”. Revise o contrato e o plano quando o contexto mudar, sem tratá-los como promessa rígida de resultado.",
+      "activity": "Em 60 minutos, produza uma primeira versão do seu contrato de atuação com seis seções: propósito, responsabilidades, decisões, relações, comunicação e escalonamento. Em seguida, escolha duas capacidades para desenvolver e escreva para cada uma: comportamento observável, situação de prática, pessoa que pode oferecer retorno, evidência a observar e data de revisão. Valide o contrato e o plano com a liderança ou com interlocutores relevantes.",
+      "book_prompt": "Mantenha um documento vivo chamado “Contrato de atuação e plano pessoal”. Registre versão, data, validações, mudanças no mandato, práticas realizadas, retornos recebidos e próximos ajustes. A cada revisão, preserve uma nota breve sobre o que aprendeu e o que ainda precisa confirmar.",
+      "quiz": {
+        "question": "Qual formulação é mais adequada para um plano pessoal de desenvolvimento?",
+        "options": [
+          "Tornar-me um gestor melhor o quanto antes.",
+          "Evitar qualquer erro nas próximas decisões.",
+          "Praticar uma conduta observável em uma situação definida, buscar retorno e revisar a prática em uma data combinada.",
+          "Fazer muitos cursos antes de aplicar qualquer mudança."
+        ],
+        "answer_index": 2,
+        "explanation": "A alternativa correta transforma desenvolvimento em prática observável, com contexto, retorno e revisão. Formulações vagas, perfeccionistas ou baseadas apenas em cursos não tornam o progresso verificável."
+      }
+    }
+  ],
+  "final_assessment": {
+    "title": "Mini-prova: contrato de atuação e decisão de mandato",
+    "challenge": "Escolha uma frente de trabalho real ou um caso genérico de equipe e produza um artefato integrado: uma ficha de mandato com responsabilidades, direitos de decisão, limites e prestação de contas; um mapa breve de relações e dependências; um registro de um conflito de prioridade com recomendação de escalonamento; e um contrato de atuação com duas práticas de desenvolvimento.",
+    "deliverable": "Entregue um documento de uma a três páginas, ou uma sequência equivalente de registros, identificando o que foi confirmado, o que permanece como hipótese e quem precisa validar cada ponto. Inclua uma decisão verificável ou uma conversa de alinhamento com próximos passos, responsáveis e data de revisão.",
+    "rubric": [
+      "Clareza do mandato: responsabilidades, autoridade, limites e prestação de contas estão diferenciados e ligados a decisões observáveis.",
+      "Qualidade da coordenação: relações, dependências, conflitos de prioridade e escalonamento aparecem com contexto, critérios e pedidos explícitos.",
+      "Aplicabilidade e aprendizagem: o contrato de atuação e o plano de desenvolvimento contêm práticas concretas, evidências a observar, validações necessárias e revisão prevista."
+    ]
+  }
+}

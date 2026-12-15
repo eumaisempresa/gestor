@@ -1,0 +1,21 @@
+{
+  "number": 5,
+  "title": "Testes, pilotos e sinais de adoção",
+  "outcome": "Planejar um teste delimitado, observar sinais de uso e aprendizagem e decidir o que fazer com os achados.",
+  "lesson": "Testar uma mudança reduz o risco de ampliar um desenho ainda frágil. Um piloto responsável tem escopo, duração, participantes, condições de segurança, pergunta de aprendizagem e critérios de revisão definidos antes de começar. O objetivo não é produzir uma demonstração perfeita, mas observar como a mudança se comporta no trabalho real. Combine sinais de adoção, como uso compreensível ou conclusão de uma etapa, com sinais de qualidade, esforço, efeitos indesejados e experiência das pessoas. Não confunda atividade registrada com benefício comprovado. Registre desvios e relatos, incluindo casos em que a proposta não funcionou. Ao final, decida se deve ajustar, repetir, ampliar com cautela ou interromper o teste. Se a interpretação depender de contexto, confirme antes de generalizar.",
+  "activity": "Em 50 minutos, desenhe um piloto de escopo limitado. Especifique pergunta, grupo participante, período, preparação, apoio, riscos, sinais de adoção, sinais de dano ou esforço e regra de revisão. Crie um formulário curto com até cinco perguntas e uma área para observações. Faça uma simulação de leitura e identifique um sinal que poderia ser interpretado de mais de uma maneira.",
+  "book_prompt": "Registre cada teste com hipótese, escopo, participantes, condições, sinais observados, relatos, desvios, decisões e limites para qualquer conclusão.",
+  "quiz": {
+    "question": "Qual desenho favorece aprendizagem responsável em um piloto?",
+    "options": [
+      "Começar em toda a organização para obter muitos dados rapidamente.",
+      "Definir pergunta, escopo, apoio, sinais de adoção e regra de revisão antes do teste.",
+      "Medir somente quantas pessoas receberam a comunicação.",
+      "Alterar o objetivo do piloto sempre que surgir uma dificuldade."
+    ],
+    "answer_index": 1,
+    "explanation": "Um desenho delimitado torna possível observar, apoiar, interpretar e revisar o teste sem transformar uma hipótese inicial em compromisso irreversível."
+  },
+  "course_id": "curso-08",
+  "course_title": "Liderança da Mudança"
+}

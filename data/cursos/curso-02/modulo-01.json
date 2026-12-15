@@ -1,0 +1,22 @@
+{
+  "number": 1,
+  "title": "Compreender direção e contexto",
+  "outcome": "Distinguir direção, contexto, restrições e hipóteses antes de transformar uma orientação em ação.",
+  "lesson": "Uma direção organizacional indica um rumo e uma intenção; ela não é, por si só, uma lista pronta de tarefas. Para compreendê-la, separe quatro elementos: o que se pretende alcançar, por que isso importa agora, quais condições limitam a escolha e o que ainda é hipótese. Leia a orientação recebida procurando verbos de mudança, pessoas ou serviços afetados e sinais de sucesso. Registre também o que não está dito e precisa de confirmação, sem preencher lacunas com suposições. O contexto pode mudar entre equipes e áreas, por isso uma mesma direção pode exigir interpretações operacionais diferentes. O papel gerencial é tornar o sentido compartilhável sem reescrever a estratégia de mercado.",
+  "activity": "Em 30 minutos, escolha uma orientação organizacional real ou um caso genérico fornecido pela liderança. Preencha quatro campos: intenção, contexto, restrições e dúvidas. Em seguida, escreva uma frase sobre o que a orientação não autoriza concluir. Valide o registro com uma pessoa envolvida e marque quais pontos foram confirmados, ajustados ou permanecem em aberto.",
+  "book_prompt": "Registre a direção recebida em até cinco linhas. Depois, mantenha uma tabela simples com: intenção, contexto observado, restrições, hipóteses e perguntas para confirmação. Atualize a data e a fonte de cada mudança.",
+  "quiz": {
+    "question": "Qual prática ajuda a compreender uma direção antes de desdobrá-la?",
+    "options": [
+      "Começar pelas tarefas mais conhecidas da equipe",
+      "Separar intenção, contexto, restrições e hipóteses",
+      "Escolher imediatamente um indicador numérico",
+      "Reescrever a orientação como uma nova estratégia de mercado"
+    ],
+    "answer_index": 1,
+    "explanation": "Separar esses elementos reduz interpretações apressadas e mostra o que precisa de confirmação. Tarefas, indicadores ou uma nova estratégia podem ser definidos depois, quando o sentido e o contexto estiverem claros."
+  },
+  "formative_assessment": "Entregue o mapa de intenção, contexto, restrições e hipóteses. A autoavaliação verifica se cada afirmação tem fonte ou está explicitamente marcada como dúvida.",
+  "course_id": "curso-02",
+  "course_title": "Direção e Prioridades"
+}

@@ -1,0 +1,21 @@
+{
+  "number": 3,
+  "title": "Direitos de decisão e limites",
+  "outcome": "Classificar decisões por nível de autonomia e explicitar limites, consultas e critérios de escalonamento.",
+  "lesson": "Direito de decisão é a clareza sobre quem pode decidir, em quais condições e com qual responsabilidade pelo efeito da decisão. Para reduzir ambiguidades, classifique cada decisão como: decidir e informar; decidir após consulta; recomendar para aprovação; ou não decidir, apenas fornecer informação. A classificação não precisa ser permanente: pode mudar conforme risco, experiência, urgência ou impacto sobre outras áreas. Limites bem definidos não são obstáculos à autonomia; dão segurança para agir e para pedir apoio no momento certo. Evite transformar toda dúvida em aprovação obrigatória, pois isso concentra trabalho e retarda respostas. Também evite agir fora do mandato para parecer resolutivo. Quando o contexto não for claro, registre a hipótese, consulte a pessoa responsável e confirme o limite.",
+  "activity": "Em 45 minutos, liste oito decisões recorrentes da sua função e coloque cada uma em uma das quatro categorias de autonomia. Para cada item, acrescente: impacto de uma decisão ruim, pessoa ou grupo a consultar, informação mínima necessária e condição que exige escalonamento. Escolha uma classificação incerta e valide-a com a liderança ou com a pessoa que detém a decisão final.",
+  "book_prompt": "Crie uma tabela textual intitulada “Mapa de direitos de decisão”, com as colunas: decisão, autonomia, consulta necessária, limite, evidência a registrar e data de confirmação. Use-a como pauta de alinhamento e revise somente os itens que mudarem.",
+  "quiz": {
+    "question": "O que é mais adequado quando uma decisão parece estar fora dos limites conhecidos?",
+    "options": [
+      "Decidir rapidamente e informar depois, para evitar qualquer atraso.",
+      "Transferir toda a responsabilidade para a equipe.",
+      "Registrar a dúvida, reunir a informação necessária e confirmar o limite com a pessoa responsável.",
+      "Não fazer nada até que alguém perceba o problema."
+    ],
+    "answer_index": 2,
+    "explanation": "A alternativa correta combina iniciativa responsável com respeito ao mandato. Registrar a dúvida e confirmar o limite preserva a qualidade da decisão e evita tanto a extrapolação quanto a omissão."
+  },
+  "course_id": "curso-01",
+  "course_title": "Papel e Mandato do Gestor"
+}

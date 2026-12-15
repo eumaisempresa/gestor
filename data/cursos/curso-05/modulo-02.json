@@ -1,0 +1,21 @@
+{
+  "number": 2,
+  "title": "Separar fatos, hipóteses e lacunas",
+  "outcome": "Organizar informações de uma decisão distinguindo evidências disponíveis, interpretações e dados ausentes.",
+  "lesson": "Depois de enquadrar a decisão, organize o que se sabe e o que ainda precisa ser verificado. Fatos são informações observáveis ou registros que podem ser consultados; hipóteses são explicações ou previsões que ainda exigem teste; lacunas são perguntas relevantes sem resposta suficiente. A distinção não serve para desvalorizar a experiência, e sim para tornar visível o grau de segurança de cada afirmação. Anote a origem e a data de cada evidência quando isso fizer diferença. Evite preencher lacunas com suposições apresentadas como certeza. Para cada lacuna, avalie se vale buscar informação, decidir com uma condição explícita ou adiar dentro do prazo possível.",
+  "activity": "Em 35 minutos, reúna cinco a dez afirmações relacionadas à decisão do módulo anterior. Classifique cada uma como fato, hipótese ou lacuna e anote a fonte, o nível de confiança e a ação necessária. Peça a outra pessoa que revise duas classificações sem receber sua justificativa inicial. Compare os pontos de divergência e marque quais itens precisam de confirmação antes da decisão.",
+  "book_prompt": "Use três seções: fatos verificáveis; hipóteses e sinais que as sustentariam; lacunas, impacto de não saber e forma de confirmação. Inclua fonte e data quando aplicável.",
+  "quiz": {
+    "question": "Qual afirmação é uma hipótese, e não um fato confirmado?",
+    "options": [
+      "O registro da reunião indica que a entrega foi remarcada",
+      "A equipe informou por escrito a data combinada",
+      "A mudança provavelmente ocorreu por falta de alinhamento",
+      "Ainda não há confirmação sobre quem fará a próxima etapa"
+    ],
+    "answer_index": 2,
+    "explanation": "“Provavelmente” indica uma explicação possível, que precisa ser examinada antes de ser tratada como fato."
+  },
+  "course_id": "curso-05",
+  "course_title": "Decisões Gerenciais e Resolução de Problemas"
+}

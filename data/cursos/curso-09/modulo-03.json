@@ -1,0 +1,21 @@
+{
+  "number": 3,
+  "title": "Identificar e priorizar riscos",
+  "outcome": "Identificar incertezas relevantes e priorizar respostas com critérios explícitos, sem criar falsa precisão.",
+  "lesson": "Risco é a possibilidade de um evento afetar objetivos, pessoas, informações, recursos ou continuidade. Identificar riscos começa por perguntar: o que pode acontecer, por que aconteceria, quem seria afetado e como perceberíamos sinais? Para priorizar, use critérios simples e declarados, como gravidade, probabilidade, urgência, exposição e capacidade de resposta. Evite tratar uma classificação como verdade exata: ela é uma convenção para orientar atenção. Diferencie risco de problema já ocorrido e de mera preocupação sem evidência suficiente. Registre também incertezas e hipóteses. A prioridade deve considerar impactos desiguais e vulnerabilidades, não apenas conveniência operacional. Em temas especializados, valide a análise com profissionais ou referências competentes.",
+  "activity": "Em 45 minutos, faça um inventário de cinco riscos de uma entrega real ou simulada. Para cada um, descreva causa, evento, impacto, sinais de alerta, pessoas afetadas, responsável pelo acompanhamento e prioridade justificada em uma frase. Revise o inventário com alguém que conheça o trabalho.",
+  "book_prompt": "Use um registro de risco com os campos: risco, causa, evento, impacto, sinais, prioridade, responsável, resposta prevista, prazo de revisão e incertezas a confirmar.",
+  "quiz": {
+    "question": "Qual abordagem é mais adequada para priorizar riscos?",
+    "options": [
+      "Escolher apenas o risco mais fácil de explicar.",
+      "Usar critérios explícitos, considerar impacto e incerteza e registrar a justificativa.",
+      "Ordenar riscos somente pela opinião da pessoa mais antiga da equipe.",
+      "Aguardar o risco se concretizar para evitar avaliações especulativas."
+    ],
+    "answer_index": 1,
+    "explanation": "Critérios explícitos tornam a priorização discutível e revisável. Considerar impacto e incerteza evita falsa precisão e ajuda a direcionar atenção para o que importa."
+  },
+  "course_id": "curso-09",
+  "course_title": "Governança, Riscos e Ética Gerencial"
+}

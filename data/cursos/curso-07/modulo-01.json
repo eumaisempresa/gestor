@@ -1,0 +1,21 @@
+{
+  "number": 1,
+  "title": "Prontidão, contexto e escolha do que delegar",
+  "outcome": "Analisar o contexto, a prontidão da pessoa ou equipe e o risco da tarefa para escolher o que delegar e qual apoio inicial oferecer.",
+  "lesson": "Delegar começa antes da conversa: envolve escolher uma responsabilidade adequada ao contexto. Considere o resultado a alcançar, a complexidade, os riscos, a experiência disponível e o interesse da pessoa ou equipe. Prontidão não é um rótulo fixo; depende da tarefa, das informações e das condições presentes. Uma pessoa pode atuar com autonomia em uma atividade e precisar de orientação em outra. Diferencie tarefa, responsabilidade e resultado: delegar não é apenas distribuir ações, mas combinar uma entrega sob responsabilidade compartilhada e visível. Quando o risco for alto ou a situação for nova, comece com escopo menor, apoio mais próximo e critérios explícitos. Confirme sempre o contexto antes de ampliar a autonomia.",
+  "activity": "Em 30 minutos, liste cinco responsabilidades reais da sua área. Para cada uma, registre resultado, complexidade, riscos, prontidão percebida e apoio necessário. Escolha uma para delegar, justifique a escolha em três frases e defina uma primeira conversa de alinhamento. Valide se a escolha é viável com as informações disponíveis.",
+  "book_prompt": "Registre no seu caderno de gestão: responsabilidade escolhida, contexto atual, prontidão relacionada a esta tarefa, riscos principais, apoio inicial e motivo para delegar agora. Reutilize o registro antes de novas delegações.",
+  "quiz": {
+    "question": "Qual análise apoia melhor uma decisão inicial sobre o que delegar?",
+    "options": [
+      "Delegar sempre a tarefa mais simples, independentemente do contexto.",
+      "Considerar resultado, risco, complexidade, prontidão específica e apoio disponível.",
+      "Delegar apenas atividades que a pessoa já executou muitas vezes.",
+      "Escolher a tarefa com maior visibilidade para demonstrar confiança."
+    ],
+    "answer_index": 1,
+    "explanation": "A alternativa correta combina as variáveis que tornam a delegação adequada ao contexto. Prontidão é específica para a responsabilidade e pode ser desenvolvida com apoio; simplicidade, experiência prévia ou visibilidade isoladas não bastam."
+  },
+  "course_id": "curso-07",
+  "course_title": "Delegação, Autonomia e Responsabilização"
+}

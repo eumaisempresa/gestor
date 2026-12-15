@@ -1,0 +1,21 @@
+{
+  "number": 7,
+  "title": "Retrospectiva e ajuste da cadência",
+  "outcome": "Aprender com a execução recente e ajustar prioridades, acordos, rituais ou interfaces sem transformar a retrospectiva em busca de culpados.",
+  "lesson": "Retrospectiva é um momento de aprendizagem sobre como o trabalho aconteceu, não uma avaliação de caráter das pessoas. Escolha um período ou entrega delimitada e examine evidências: o que foi concluído, onde houve espera, quais decisões ajudaram, quais sinais foram percebidos tarde e que acordos não funcionaram. Procure padrões no modo de organizar a execução, sem ignorar circunstâncias específicas. Converta poucos aprendizados em experimentos de ajuste: mudar uma pergunta do ritual, antecipar uma dependência, tornar um critério mais claro ou rever a frequência de acompanhamento. Cada ajuste precisa de dono, prazo de teste e sinal de avaliação. Preserve o que funcionou, mesmo que pareça simples. Se o aprendizado depender de contexto institucional, ferramenta ou regra local, registre a hipótese e confirme com as pessoas competentes antes de generalizar.",
+  "activity": "Em 45 a 60 minutos, conduza uma retrospectiva de uma entrega ou ciclo. Colete evidências sobre avanços, esperas, decisões e surpresas. Escolha no máximo três ajustes, cada um com hipótese, responsável, período de teste e sinal de avaliação. Compartilhe o registro com as pessoas envolvidas e agende a verificação do experimento na próxima cadência.",
+  "book_prompt": "Registre: período analisado; evidências; o que ajudou; onde houve espera ou surpresa; hipótese de melhoria; ajuste escolhido; dono; período de teste; sinal de avaliação; decisão após o teste.",
+  "quiz": {
+    "question": "Qual resultado torna uma retrospectiva acionável?",
+    "options": [
+      "Uma lista extensa de reclamações sobre pessoas e áreas.",
+      "A decisão de manter todos os rituais iguais para evitar mudanças.",
+      "Poucos ajustes testáveis, com responsável, período e sinal de avaliação.",
+      "Uma explicação definitiva sobre a causa de todos os problemas do ciclo."
+    ],
+    "answer_index": 2,
+    "explanation": "A alternativa correta transforma aprendizado em experimentos delimitados, permitindo observar se a mudança melhora a cadência sem prometer certeza antecipada."
+  },
+  "course_id": "curso-03",
+  "course_title": "Execução e Cadência Gerencial"
+}

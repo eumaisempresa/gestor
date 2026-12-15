@@ -1,0 +1,21 @@
+{
+  "number": 4,
+  "title": "Recursos, informação e apoio",
+  "outcome": "Assegurar que a delegação venha acompanhada de recursos, informações, acessos e apoio compatíveis com o resultado esperado.",
+  "lesson": "Não é razoável cobrar autonomia sem criar condições para exercê-la. Antes de iniciar, verifique quais informações, acessos, ferramentas, tempo, pessoas de referência e autorizações são necessários. Separe o que já está disponível do que precisa ser providenciado e combine quem fará cada ação. Apoio não significa assumir a tarefa de volta; pode incluir explicar o contexto, apresentar fontes, remover um bloqueio, conectar especialistas ou revisar uma decisão crítica. Também é importante declarar o que não está disponível e negociar uma alternativa realista. Pergunte o que a pessoa ou equipe considera necessário, em vez de presumir. Se o recurso essencial não puder ser garantido, revise o escopo, o prazo ou a própria decisão de delegar.",
+  "activity": "Em 30 minutos, faça um mapa de condições para uma delegação atual. Liste informação, acesso, ferramenta, tempo, interlocutores e autoridade necessários. Marque cada item como disponível, pendente ou incerto; defina uma ação e um responsável para os itens pendentes e renegocie o que não puder ser assegurado.",
+  "book_prompt": "Use um checklist reutilizável de apoio: contexto, dados, acessos, ferramentas, tempo, interlocutores, autorização, riscos e canal para dúvidas. Registre a data de revisão e as pendências assumidas.",
+  "quiz": {
+    "question": "Qual atitude demonstra apoio sem retirar a responsabilidade delegada?",
+    "options": [
+      "Refazer a entrega para garantir que fique exatamente como a gestão faria.",
+      "Disponibilizar informação, remover bloqueios e combinar momentos para dúvidas e decisões críticas.",
+      "Esperar a pessoa descobrir sozinha todos os recursos necessários.",
+      "Manter os acessos e informações com a gestão para preservar controle."
+    ],
+    "answer_index": 1,
+    "explanation": "A alternativa correta oferece condições e suporte mantendo a execução sob responsabilidade de quem recebeu a delegação. Refazer, esconder recursos ou abandonar a pessoa confundem controle, omissão e apoio."
+  },
+  "course_id": "curso-07",
+  "course_title": "Delegação, Autonomia e Responsabilização"
+}

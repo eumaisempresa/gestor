@@ -1,0 +1,21 @@
+{
+  "number": 4,
+  "title": "Comparar opções e consequências",
+  "outcome": "Analisar alternativas com critérios explícitos, efeitos esperados, riscos, dependências e condições de revisão.",
+  "lesson": "Comparar opções é mais do que listar preferências. Defina critérios ligados ao resultado desejado, como qualidade, tempo, esforço, impacto para pessoas afetadas, risco e reversibilidade. Descreva para cada alternativa os benefícios esperados, possíveis efeitos indesejados, dependências e sinais de que ela não está funcionando. Não trate uma matriz como verdade automática: pesos e estimativas dependem do contexto e devem ser explicados. Considere também a opção de não agir agora, quando isso for legítimo, mostrando suas consequências. Uma boa comparação deixa claro o que é conhecido, o que é estimado e qual condição poderia levar à revisão da escolha.",
+  "activity": "Em 45 minutos, selecione três opções para o problema formulado. Defina quatro critérios, explique por que cada um importa e monte uma comparação qualitativa com pontos fortes, riscos, dependências e sinais de alerta. Inclua a opção de manter a situação atual se fizer sentido. Apresente a análise a duas pessoas com perspectivas diferentes e registre quais premissas foram questionadas.",
+  "book_prompt": "Para cada opção, registre: resultado esperado; critérios atendidos; efeitos positivos; efeitos negativos; riscos; dependências; custo de não escolher; sinais de alerta; condição de revisão.",
+  "quiz": {
+    "question": "O que torna uma comparação de opções mais responsável?",
+    "options": [
+      "Escolher a opção preferida e procurar apenas argumentos favoráveis",
+      "Usar critérios explícitos e registrar consequências, riscos e dependências",
+      "Evitar a opção de não agir para acelerar a reunião",
+      "Converter toda avaliação contextual em uma pontuação definitiva"
+    ],
+    "answer_index": 1,
+    "explanation": "Critérios e consequências explícitos tornam a análise examinável e permitem discutir limites, riscos e dependências."
+  },
+  "course_id": "curso-05",
+  "course_title": "Decisões Gerenciais e Resolução de Problemas"
+}

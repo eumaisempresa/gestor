@@ -1,0 +1,159 @@
+{
+  "course_id": "curso-02",
+  "slug": "direcao-e-prioridades",
+  "title": "Direção e Prioridades",
+  "summary": "Curso para transformar uma direção organizacional já existente em resultados compreensíveis, poucas prioridades e compromissos coordenados entre áreas.",
+  "objective": "Ao final, a pessoa gestora deverá conseguir interpretar a direção recebida, traduzi-la em resultados observáveis, selecionar prioridades limitadas, desdobrá-las em compromissos, alinhar dependências, comunicar escolhas e revisar o caminho com evidências do trabalho.",
+  "modules": [
+    {
+      "number": 1,
+      "title": "Compreender direção e contexto",
+      "outcome": "Distinguir direção, contexto, restrições e hipóteses antes de transformar uma orientação em ação.",
+      "lesson": "Uma direção organizacional indica um rumo e uma intenção; ela não é, por si só, uma lista pronta de tarefas. Para compreendê-la, separe quatro elementos: o que se pretende alcançar, por que isso importa agora, quais condições limitam a escolha e o que ainda é hipótese. Leia a orientação recebida procurando verbos de mudança, pessoas ou serviços afetados e sinais de sucesso. Registre também o que não está dito e precisa de confirmação, sem preencher lacunas com suposições. O contexto pode mudar entre equipes e áreas, por isso uma mesma direção pode exigir interpretações operacionais diferentes. O papel gerencial é tornar o sentido compartilhável sem reescrever a estratégia de mercado.",
+      "activity": "Em 30 minutos, escolha uma orientação organizacional real ou um caso genérico fornecido pela liderança. Preencha quatro campos: intenção, contexto, restrições e dúvidas. Em seguida, escreva uma frase sobre o que a orientação não autoriza concluir. Valide o registro com uma pessoa envolvida e marque quais pontos foram confirmados, ajustados ou permanecem em aberto.",
+      "book_prompt": "Registre a direção recebida em até cinco linhas. Depois, mantenha uma tabela simples com: intenção, contexto observado, restrições, hipóteses e perguntas para confirmação. Atualize a data e a fonte de cada mudança.",
+      "quiz": {
+        "question": "Qual prática ajuda a compreender uma direção antes de desdobrá-la?",
+        "options": [
+          "Começar pelas tarefas mais conhecidas da equipe",
+          "Separar intenção, contexto, restrições e hipóteses",
+          "Escolher imediatamente um indicador numérico",
+          "Reescrever a orientação como uma nova estratégia de mercado"
+        ],
+        "answer_index": 1,
+        "explanation": "Separar esses elementos reduz interpretações apressadas e mostra o que precisa de confirmação. Tarefas, indicadores ou uma nova estratégia podem ser definidos depois, quando o sentido e o contexto estiverem claros."
+      },
+      "formative_assessment": "Entregue o mapa de intenção, contexto, restrições e hipóteses. A autoavaliação verifica se cada afirmação tem fonte ou está explicitamente marcada como dúvida."
+    },
+    {
+      "number": 2,
+      "title": "Traduzir intenção em resultados",
+      "outcome": "Converter uma intenção ampla em resultados observáveis, compreensíveis e compatíveis com o contexto da equipe.",
+      "lesson": "Traduzir intenção é tornar explícita a mudança esperada, sem reduzir a direção a uma atividade. Um resultado descreve uma condição que deve existir ou melhorar para alguém: uma entrega mais previsível, uma decisão mais clara ou um serviço mais acessível, por exemplo. Para formulá-lo, indique quem é afetado, o que mudará e como será possível reconhecer a mudança. Evite verbos vagos como apoiar ou acompanhar quando não houver uma condição observável associada. Também evite inventar metas ou evidências: quando a organização ainda não definiu medida, registre uma pergunta de confirmação. Um bom resultado ajuda pessoas de áreas diferentes a entenderem o mesmo propósito sem exigir que executem as mesmas tarefas.",
+      "activity": "Em 40 minutos, selecione uma intenção do módulo 1 e produza três versões de resultado. Para cada versão, escreva: público afetado, mudança esperada, evidência possível e dependências. Peça a duas pessoas de funções diferentes que expliquem o que entenderam; revise a formulação se as interpretações divergirem.",
+      "book_prompt": "Use este modelo reutilizável: ‘Para [público], queremos [mudança observável], reconhecida por [evidência disponível ou a confirmar], considerando [dependências e limites]’. Guarde também versões descartadas e o motivo da escolha.",
+      "quiz": {
+        "question": "O que caracteriza melhor um resultado bem traduzido?",
+        "options": [
+          "Uma lista extensa de tarefas da equipe",
+          "Uma condição de mudança observável para pessoas afetadas",
+          "Uma meta numérica criada sem fonte",
+          "Uma descrição genérica que serve para qualquer situação"
+        ],
+        "answer_index": 1,
+        "explanation": "O resultado descreve uma condição que deve mudar e pode ser reconhecida por evidências. Ele não é apenas tarefa, não deve conter números inventados e precisa manter relação com o contexto."
+      },
+      "formative_assessment": "Apresente um resultado traduzido para alguém de outra área. Se essa pessoa conseguir explicar quem muda, o que muda e como observar a mudança, o registro atende ao critério; caso contrário, revise-o."
+    },
+    {
+      "number": 3,
+      "title": "Selecionar poucas prioridades",
+      "outcome": "Escolher prioridades limitadas usando critérios explícitos, em vez de tratar toda demanda como igualmente urgente.",
+      "lesson": "Prioridade é uma escolha de atenção e capacidade, não apenas uma ordem em uma lista. Quando tudo é prioritário, a equipe recebe sinais conflitantes e perde clareza sobre o que proteger primeiro. Comece pelos resultados traduzidos e compare as opções com critérios explícitos, como contribuição para a direção, urgência contextual, dependências, risco de não agir e capacidade disponível. Os critérios não precisam ter pesos numéricos; o importante é que sejam compreensíveis e discutíveis. Limite o conjunto ao que pode receber atenção real no período e registre o que ficou fora. Uma prioridade precisa de dono de coordenação, horizonte de revisão e condição de mudança. Escolher pouco não elimina demandas; torna visível a ordem de decisão.",
+      "activity": "Em 45 minutos, reúna de quatro a oito possíveis prioridades ligadas aos resultados do módulo 2. Compare-as em uma matriz com três critérios escolhidos pelo grupo. Selecione um conjunto reduzido, registre duas renúncias e descreva qual sinal faria a equipe reabrir a decisão. Compartilhe a matriz com a liderança ou pares.",
+      "book_prompt": "Mantenha um registro de decisão com: opções consideradas, critérios, prioridade escolhida, itens não priorizados, capacidade pressuposta, responsável pela coordenação e data de revisão.",
+      "quiz": {
+        "question": "Qual é uma consequência de explicitar o que ficou fora das prioridades?",
+        "options": [
+          "Eliminar automaticamente todas as demandas restantes",
+          "Tornar visíveis as renúncias e reduzir sinais conflitantes",
+          "Garantir que nenhuma revisão futura seja necessária",
+          "Substituir a direção organizacional por uma lista local"
+        ],
+        "answer_index": 1,
+        "explanation": "Registrar o que ficou fora torna as escolhas compreensíveis e ajuda a administrar expectativas. Não elimina demandas, impede revisões nem substitui a direção mais ampla."
+      },
+      "formative_assessment": "Faça uma conversa de 20 minutos em que outra pessoa questione suas escolhas. Você conclui quando consegue explicar os critérios, as renúncias e o gatilho de revisão sem recorrer a ‘porque sempre fazemos assim’."
+    },
+    {
+      "number": 4,
+      "title": "Desdobrar resultados em compromissos",
+      "outcome": "Transformar prioridades em compromissos verificáveis, negociados e compatíveis com dependências reais.",
+      "lesson": "Desdobrar não significa distribuir tarefas de cima para baixo. Significa transformar um resultado prioritário em compromissos que pessoas ou equipes possam assumir, coordenar e revisar. Um compromisso claro descreve uma entrega ou decisão, um responsável pela condução, participantes necessários, condição de conclusão e data ou janela de acompanhamento. Diferencie responsabilidade de autoridade: alguém pode coordenar uma entrega e ainda depender de outra área para concluí-la. Negocie capacidade e sequência antes de anunciar prazos. Registre dependências e riscos em linguagem direta, sem criar precisão artificial. O compromisso deve permitir uma conversa de acompanhamento: o que foi feito, o que mudou, o que está bloqueado e qual decisão é necessária. Assim, o resultado continua conectado à direção.",
+      "activity": "Em 50 minutos, escolha uma prioridade e faça um quadro de compromissos com no máximo cinco itens. Para cada item, registre responsável pela condução, participantes, condição de conclusão, dependências e próxima conversa. Valide cada compromisso com quem deverá assumi-lo e marque qualquer ajuste de capacidade ou prazo.",
+      "book_prompt": "Use o cartão de compromisso: resultado relacionado; entrega ou decisão; pessoa responsável pela condução; apoios; condição de conclusão; dependências; janela de revisão; bloqueios atuais.",
+      "quiz": {
+        "question": "O que torna um compromisso útil para acompanhamento?",
+        "options": [
+          "Ter uma tarefa ampla sem responsável definido",
+          "Indicar entrega ou decisão, condução, condição de conclusão e dependências",
+          "Prometer uma data exata mesmo sem capacidade confirmada",
+          "Manter todas as dependências implícitas para evitar conflito"
+        ],
+        "answer_index": 1,
+        "explanation": "Esses elementos tornam o compromisso verificável e permitem negociar impedimentos. Precisão sem capacidade e dependências ocultas produzem falsa segurança; uma tarefa ampla não orienta acompanhamento."
+      },
+      "formative_assessment": "Peça a uma pessoa que não participou da elaboração para identificar, em cada compromisso, quem conduz, o que será considerado concluído e qual dependência pode bloquear o avanço. Ajuste os cartões com base no teste."
+    },
+    {
+      "number": 5,
+      "title": "Alinhar prioridades entre áreas",
+      "outcome": "Coordenar prioridades interdependentes, tornando conflitos, interfaces e decisões necessárias visíveis.",
+      "lesson": "Uma prioridade de uma área pode criar trabalho, espera ou risco para outra. Alinhamento não é fazer todas as áreas escolherem a mesma coisa; é construir entendimento sobre resultados compartilhados, interfaces e decisões de coordenação. Mapeie quem fornece algo, quem recebe, quais informações precisam circular e onde há conflito de capacidade ou sequência. Em uma conversa interáreas, comece pelos resultados e não pela defesa de tarefas locais. Diferencie divergência legítima de falta de informação. Quando não houver acordo, registre as alternativas, o impacto de cada uma e quem tem autoridade para decidir. Evite resolver o conflito por pressão informal ou por promessas que uma área não controla. O alinhamento fica mais forte quando há um próximo passo observável e uma data de retorno.",
+      "activity": "Em 60 minutos, reúna representantes de duas ou mais áreas ligadas a uma prioridade. Desenhe a interface em cinco colunas: resultado, entrada, saída, dependência e decisão pendente. Feche a conversa com um acordo mínimo, um ponto de escalonamento e uma data de verificação. Registre desacordos sem apagá-los.",
+      "book_prompt": "Registre cada interface com: áreas envolvidas, resultado comum, contribuição de cada uma, dependência crítica, conflito atual, decisão necessária, autoridade decisória e próximo contato.",
+      "quiz": {
+        "question": "Qual é o objetivo principal de uma conversa de alinhamento entre áreas?",
+        "options": [
+          "Fazer todas as áreas adotarem exatamente as mesmas tarefas",
+          "Tornar resultados, interfaces, dependências e decisões visíveis",
+          "Evitar registrar divergências para preservar o relacionamento",
+          "Transferir conflitos para a equipe com menor autoridade"
+        ],
+        "answer_index": 1,
+        "explanation": "Alinhamento coordena contribuições diferentes em torno de resultados e explicita decisões necessárias. Não exige tarefas idênticas e não melhora a coordenação quando divergências ficam ocultas."
+      },
+      "formative_assessment": "Realize uma reunião curta e entregue um mapa de interface com pelo menos uma dependência e uma decisão pendente. O critério é que cada área consiga confirmar sua contribuição e o próximo ponto de coordenação."
+    },
+    {
+      "number": 6,
+      "title": "Comunicar escolhas e renúncias",
+      "outcome": "Explicar prioridades, limites e renúncias com clareza, respeito e abertura para dúvidas relevantes.",
+      "lesson": "Comunicar prioridades é explicar uma escolha de atenção, não apenas divulgar uma lista. Uma mensagem útil conecta direção, resultados esperados, prioridades escolhidas, o que será adiado ou não assumido, compromissos iniciais e forma de revisão. Diga também o que permanece incerto e como as pessoas podem trazer informação nova. Renúncias merecem linguagem cuidadosa: não são julgamento sobre o valor de uma demanda, mas decisão sobre foco e capacidade no período. Adapte o nível de detalhe ao público, mantendo o sentido central. Verifique entendimento pedindo que as pessoas resumam implicações para seu trabalho, em vez de perguntar apenas se ficou claro. Comunicação responsável evita prometer o que não foi decidido e mantém espaço para correção baseada em evidências.",
+      "activity": "Em 35 minutos, escreva uma mensagem de prioridade para um canal de equipe e um roteiro de cinco minutos para uma conversa ao vivo. Inclua direção, resultados, escolhas, renúncias, compromissos, incertezas e canal para dúvidas. Teste com duas pessoas e registre quais trechos geraram interpretações diferentes.",
+      "book_prompt": "Arquive versões das comunicações com data, público, escolhas anunciadas, renúncias, dúvidas recebidas, respostas dadas e ajustes necessários. Não substitua o registro de decisão pelo texto da mensagem.",
+      "quiz": {
+        "question": "Qual elemento deve aparecer ao comunicar uma prioridade de forma responsável?",
+        "options": [
+          "Somente a lista do que será feito",
+          "Escolhas, renúncias, incertezas e como trazer novas informações",
+          "Uma promessa de que o plano não será alterado",
+          "Termos técnicos iguais para todos os públicos"
+        ],
+        "answer_index": 1,
+        "explanation": "Explicar escolhas, limites e incertezas ajuda as pessoas a agir e a trazer evidências. Planos podem precisar de revisão, e públicos diferentes podem exigir linguagem adequada."
+      },
+      "formative_assessment": "Faça uma checagem de entendimento: peça a três pessoas que descrevam o foco e uma renúncia em suas próprias palavras. Revise a mensagem se houver interpretações incompatíveis com a decisão registrada."
+    },
+    {
+      "number": 7,
+      "title": "Rever direção e prioridades com evidências",
+      "outcome": "Usar evidências do trabalho para manter, ajustar ou interromper prioridades sem confundir revisão com improviso.",
+      "lesson": "Revisar direção e prioridades é uma prática de aprendizagem, não uma admissão automática de erro. Defina previamente quais sinais serão observados: avanço de compromissos, mudanças no contexto, bloqueios recorrentes, efeitos percebidos por pessoas afetadas ou novas decisões organizacionais. Examine evidências com cuidado, distinguindo fato observado, interpretação e hipótese. Uma evidência isolada raramente explica tudo; quando o contexto depender de informação específica, confirme com a fonte adequada. Na revisão, escolha entre manter, ajustar, pausar ou encerrar uma prioridade, justificando a decisão. Atualize resultados, compromissos, interfaces e comunicação afetados. Também registre o que não mudou e por quê. A disciplina está em aprender sem abandonar o rumo a cada pressão local.",
+      "activity": "Em 60 minutos, conduza uma revisão usando um registro de acompanhamento. Para cada prioridade, liste evidências observadas, interpretação, hipótese alternativa e decisão proposta: manter, ajustar, pausar ou encerrar. Identifique uma informação que precisa ser confirmada e publique os próximos passos com responsáveis e data.",
+      "book_prompt": "Mantenha um diário de revisão com: período, prioridade, evidências, fonte, interpretação, incertezas, decisão, impactos nos compromissos e comunicação da mudança. Compare decisões sucessivas para identificar padrões.",
+      "quiz": {
+        "question": "Qual sequência favorece uma revisão baseada em evidências?",
+        "options": [
+          "Pressão local, decisão imediata e justificativa posterior",
+          "Evidência, distinção entre fato e interpretação, decisão e atualização dos registros",
+          "Opinião da pessoa mais sênior e encerramento do acompanhamento",
+          "Manutenção automática até o fim do período, sem observar o contexto"
+        ],
+        "answer_index": 1,
+        "explanation": "Separar evidência de interpretação melhora a qualidade da decisão e permite atualizar compromissos e comunicações de forma coerente. As outras opções ignoram aprendizagem ou dependem de autoridade sem análise."
+      },
+      "formative_assessment": "Facilite uma revisão com uma prioridade real ou simulada e produza um registro com fonte da evidência, hipótese alternativa e decisão. O critério é mostrar como a decisão poderia mudar se uma informação ainda pendente fosse confirmada."
+    }
+  ],
+  "final_assessment": {
+    "title": "Mini-prova: mapa integrado de direção e prioridades",
+    "challenge": "A partir de uma direção organizacional existente, ou de um caso genérico fornecido pela liderança, construa um artefato integrado que mostre o caminho da interpretação à revisão. Não crie uma nova estratégia de mercado nem invente números ou evidências.",
+    "deliverable": "Entregue um documento de uma a três páginas contendo: mapa de intenção, contexto, restrições e hipóteses; dois resultados observáveis; conjunto reduzido de prioridades com duas renúncias e critérios de escolha; cartões de compromissos e dependências; mapa de alinhamento entre áreas; mensagem de comunicação com dúvidas e incertezas; e plano de revisão com evidências, fontes e possíveis decisões de manter, ajustar, pausar ou encerrar.",
+    "rubric": [
+      "Coerência: os resultados, prioridades e compromissos permanecem ligados à direção recebida, sem extrapolar para uma estratégia nova ou para recomendações específicas de um setor.",
+      "Clareza e verificabilidade: escolhas, renúncias, responsáveis, dependências, condições de conclusão e evidências a confirmar estão explícitos e compreensíveis para outra área.",
+      "Aprendizagem e coordenação: o artefato prevê comunicação, revisão baseada em evidências, tratamento de incertezas e ajustes nas interfaces entre áreas."
+    ]
+  }
+}

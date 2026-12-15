@@ -1,0 +1,21 @@
+{
+  "number": 7,
+  "title": "Revisar a delegação e ampliar autonomia",
+  "outcome": "Revisar o acordo de delegação com base em evidências e decidir como manter, ajustar ou ampliar a autonomia com responsabilidade.",
+  "lesson": "Delegação é um acordo que pode evoluir. Ao concluir um ciclo, revise o resultado, os critérios, as decisões tomadas, os apoios usados, os pontos de acompanhamento e os desvios. Pergunte o que a pessoa ou equipe já consegue decidir com segurança, onde ainda precisa de apoio e qual novo limite pode ser testado. Ampliar autonomia não significa simplesmente retirar acompanhamento; significa aumentar o espaço de decisão de modo gradual, mantendo critérios, sinais de escalonamento e revisão. Também pode ser necessário reduzir escopo ou reforçar apoio quando o contexto mudou. Registre o aprendizado para que a próxima delegação não dependa apenas da memória. Reconheça avanços específicos e combine o próximo ciclo com expectativas realistas, sem prometer resultados automáticos.",
+  "activity": "Em 45 minutos, conduza uma revisão de uma delegação concluída. Compare resultado e critérios, identifique decisões bem-sucedidas e pontos de dependência, avalie se o acompanhamento foi proporcional e escolha uma mudança: manter, ajustar ou ampliar autonomia. Registre a decisão, a justificativa e o próximo teste observável.",
+  "book_prompt": "Mantenha uma ficha de revisão: resultado, evidências, decisões, apoios, desvios, aprendizados, autonomia demonstrada, novo limite, gatilhos de escalonamento e próximo ciclo de acompanhamento.",
+  "quiz": {
+    "question": "Qual decisão indica uma ampliação responsável de autonomia?",
+    "options": [
+      "Retirar todos os limites depois de uma entrega bem-sucedida.",
+      "Manter exatamente o mesmo controle, mesmo quando as evidências mostram maior prontidão.",
+      "Ampliar o espaço de decisão em um novo escopo, preservando critérios e gatilhos de escalonamento.",
+      "Transferir uma responsabilidade maior sem revisar recursos ou contexto."
+    ],
+    "answer_index": 2,
+    "explanation": "A alternativa correta amplia autonomia de forma gradual e verificável, mantendo referências de qualidade e segurança. Retirar limites sem análise, controlar por inércia ou aumentar escopo sem condições não constitui desenvolvimento responsável."
+  },
+  "course_id": "curso-07",
+  "course_title": "Delegação, Autonomia e Responsabilização"
+}

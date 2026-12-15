@@ -1,0 +1,299 @@
+{
+  "course_id": "curso-06",
+  "slug": "lideranca-e-autoconhecimento",
+  "title": "Liderança, Perfil e Autoconhecimento",
+  "summary": "Curso da trilha EU+ Gestor para desenvolver autoconhecimento, versatilidade de liderança, escuta, feedback, acordos e conversas de equipe com aplicação prática e cuidadosa.",
+  "objective": "Ao concluir o curso, a pessoa participante será capaz de reconhecer preferências e limites próprios sem se reduzir a rótulos, adaptar sua liderança ao contexto, conduzir escutas e conversas individuais, oferecer feedback para desenvolvimento, construir acordos relacionais, lidar com tensões e elaborar um plano verificável de crescimento como líder.",
+  "modules": [
+    {
+      "number": 1,
+      "title": "Autoconhecimento e mapa educativo de preferências",
+      "outcome": "Reconhecer tendências pessoais de liderança e escolher uma preferência de desenvolvimento sem tratar o resultado como diagnóstico ou identidade fixa.",
+      "lesson": "Autoconhecimento gerencial começa pela observação: como você decide, comunica, reage a incertezas e se relaciona com o ritmo da equipe? O mapa deste módulo usa quatro tendências educativas — Direção, Influência, Estabilidade e Critério/Conformidade — para organizar hipóteses de preferência. É uma reflexão inspirada no DISC, não um teste psicométrico, diagnóstico, previsão de desempenho ou instrumento de seleção. Nenhuma tendência é melhor que outra. Uma pessoa pode variar conforme a situação, o papel, a experiência e o estado do dia. O valor está em comparar seu resultado descritivo com exemplos reais, ouvir percepções de pessoas de confiança e escolher um comportamento para experimentar. Guarde no Book o que aprendeu sobre si e o que ainda precisa investigar.",
+      "activity": "Reserve 25 minutos para responder ao mapa de preferências do módulo 1 sem buscar a resposta ideal. Depois, anote três situações recentes: uma em que tomou a frente, uma em que priorizou vínculo e uma em que buscou estabilidade ou precisão. Para cada situação, registre qual tendência apareceu, que efeito observável produziu e que alternativa você gostaria de testar. Finalize escolhendo uma pergunta para conversar com uma pessoa de confiança, sem pedir que ela rotule você.",
+      "book_prompt": "No Book, registre: minhas preferências percebidas; situações que podem alterar meu modo de liderar; forças que quero preservar; um cuidado que quero observar; e a pergunta de desenvolvimento que levarei para a próxima conversa de equipe.",
+      "quiz": {
+        "question": "Qual é o uso mais adequado do mapa educativo de preferências?",
+        "options": [
+          "Classificar quem é ou não é líder",
+          "Prever o desempenho futuro de uma pessoa",
+          "Gerar hipóteses de reflexão e orientar experimentos comportamentais",
+          "Selecionar pessoas para uma função com base no resultado"
+        ],
+        "answer_index": 2,
+        "explanation": "A alternativa correta trata o mapa como apoio à reflexão e à aprendizagem. Ele não é psicométrico, não diagnostica, não prevê desempenho e não deve ser usado para seleção."
+      },
+      "leadership_profile_tool": {
+        "title": "Mapa educativo de preferências de liderança",
+        "intro": "Responda pensando em como você tende a agir em situações de liderança. Não há resposta certa ou errada: escolha a opção que mais se aproxima de você hoje. Este é um exercício de reflexão educativa inspirado no DISC, não um teste psicométrico, diagnóstico, previsão de desempenho ou instrumento de seleção.",
+        "scale_labels": [
+          "Direção",
+          "Influência",
+          "Estabilidade",
+          "Critério/Conformidade"
+        ],
+        "questions": [
+          {
+            "prompt": "Quando uma decisão precisa avançar, eu tendo a:",
+            "options": [
+              {"text": "Definir um caminho e um próximo passo", "style": "Direção"},
+              {"text": "Mobilizar as pessoas pela conversa", "style": "Influência"},
+              {"text": "Criar espaço para ouvir e organizar o ritmo", "style": "Estabilidade"},
+              {"text": "Verificar informações, critérios e riscos", "style": "Critério/Conformidade"}
+            ]
+          },
+          {
+            "prompt": "Em uma reunião, costumo contribuir primeiro com:",
+            "options": [
+              {"text": "Uma proposta objetiva", "style": "Direção"},
+              {"text": "Uma conexão entre pessoas e ideias", "style": "Influência"},
+              {"text": "Uma pergunta sobre como o grupo está acompanhando", "style": "Estabilidade"},
+              {"text": "Uma checagem de fatos ou combinados", "style": "Critério/Conformidade"}
+            ]
+          },
+          {
+            "prompt": "Diante de uma mudança inesperada, minha reação inicial tende a ser:",
+            "options": [
+              {"text": "Agir rapidamente para reduzir a inércia", "style": "Direção"},
+              {"text": "Explicar o sentido e envolver as pessoas", "style": "Influência"},
+              {"text": "Ajudar o grupo a processar a mudança", "style": "Estabilidade"},
+              {"text": "Entender requisitos, impactos e critérios", "style": "Critério/Conformidade"}
+            ]
+          },
+          {
+            "prompt": "Quando delego uma tarefa, valorizo especialmente:",
+            "options": [
+              {"text": "Autonomia com um resultado claro", "style": "Direção"},
+              {"text": "Entusiasmo e alinhamento da pessoa", "style": "Influência"},
+              {"text": "Apoio, previsibilidade e espaço para dúvidas", "style": "Estabilidade"},
+              {"text": "Critérios, limites e qualidade esperada", "style": "Critério/Conformidade"}
+            ]
+          },
+          {
+            "prompt": "Quando preciso influenciar uma decisão, eu:",
+            "options": [
+              {"text": "Apresento uma recomendação direta", "style": "Direção"},
+              {"text": "Uso narrativa, diálogo e energia de grupo", "style": "Influência"},
+              {"text": "Construo confiança e consenso possível", "style": "Estabilidade"},
+              {"text": "Organizo evidências e condições de decisão", "style": "Critério/Conformidade"}
+            ]
+          },
+          {
+            "prompt": "Em um conflito de prioridades, procuro primeiro:",
+            "options": [
+              {"text": "Escolher o que deve avançar agora", "style": "Direção"},
+              {"text": "Criar uma conversa que reconecte os envolvidos", "style": "Influência"},
+              {"text": "Reduzir a tensão e preservar a colaboração", "style": "Estabilidade"},
+              {"text": "Clarificar critérios e dependências", "style": "Critério/Conformidade"}
+            ]
+          },
+          {
+            "prompt": "Meu modo de acompanhar uma entrega tende a ser:",
+            "options": [
+              {"text": "Focado em marcos e avanço", "style": "Direção"},
+              {"text": "Focado em energia e comunicação", "style": "Influência"},
+              {"text": "Focado em cadência e suporte", "style": "Estabilidade"},
+              {"text": "Focado em critérios e consistência", "style": "Critério/Conformidade"}
+            ]
+          },
+          {
+            "prompt": "Quando alguém traz uma ideia nova, eu tendo a:",
+            "options": [
+              {"text": "Perguntar qual é o próximo teste", "style": "Direção"},
+              {"text": "Explorar como comunicar e mobilizar a ideia", "style": "Influência"},
+              {"text": "Perguntar quem será afetado e como apoiar", "style": "Estabilidade"},
+              {"text": "Examinar premissas e condições de qualidade", "style": "Critério/Conformidade"}
+            ]
+          },
+          {
+            "prompt": "Em uma conversa individual, sou mais propenso a:",
+            "options": [
+              {"text": "Ir direto ao ponto e combinar ação", "style": "Direção"},
+              {"text": "Criar conexão e abrir possibilidades", "style": "Influência"},
+              {"text": "Dar tempo para a pessoa elaborar", "style": "Estabilidade"},
+              {"text": "Fazer perguntas precisas e organizar fatos", "style": "Critério/Conformidade"}
+            ]
+          },
+          {
+            "prompt": "Quando percebo um problema recorrente, minha tendência é:",
+            "options": [
+              {"text": "Intervir e definir uma mudança", "style": "Direção"},
+              {"text": "Conversar para gerar compromisso", "style": "Influência"},
+              {"text": "Investigar a experiência das pessoas envolvidas", "style": "Estabilidade"},
+              {"text": "Mapear causas, padrões e critérios", "style": "Critério/Conformidade"}
+            ]
+          },
+          {
+            "prompt": "Uma liderança que me ajuda costuma oferecer:",
+            "options": [
+              {"text": "Desafio e clareza de responsabilidade", "style": "Direção"},
+              {"text": "Visão, estímulo e troca aberta", "style": "Influência"},
+              {"text": "Confiança, estabilidade e disponibilidade", "style": "Estabilidade"},
+              {"text": "Contexto, critérios e coerência", "style": "Critério/Conformidade"}
+            ]
+          },
+          {
+            "prompt": "Para crescer como líder, quero praticar mais:",
+            "options": [
+              {"text": "Decidir e priorizar com responsabilidade", "style": "Direção"},
+              {"text": "Influenciar sem depender de autoridade", "style": "Influência"},
+              {"text": "Sustentar escuta e segurança nas relações", "style": "Estabilidade"},
+              {"text": "Equilibrar análise com ação suficiente", "style": "Critério/Conformidade"}
+            ]
+          }
+        ],
+        "four_interpretations": [
+          {
+            "style": "Direção",
+            "strengths": "Pode favorecer clareza, priorização, iniciativa e mobilização para a ação.",
+            "watch_out": "Observar se velocidade, objetividade ou cobrança reduzem escuta, participação ou aprendizagem.",
+            "growth_question": "Que pergunta posso fazer antes de definir o caminho?"
+          },
+          {
+            "style": "Influência",
+            "strengths": "Pode favorecer conexão, comunicação, entusiasmo e construção de adesão.",
+            "watch_out": "Observar se energia ou persuasão ocupam espaço demais e deixam critérios ou pessoas sem voz.",
+            "growth_question": "Como transformo uma boa conversa em um acordo observável?"
+          },
+          {
+            "style": "Estabilidade",
+            "strengths": "Pode favorecer confiança, escuta, continuidade, cuidado e colaboração.",
+            "watch_out": "Observar se busca de harmonia adia decisões, limites ou conversas necessárias.",
+            "growth_question": "Que clareza posso oferecer sem perder o cuidado com o ritmo das pessoas?"
+          },
+          {
+            "style": "Critério/Conformidade",
+            "strengths": "Pode favorecer qualidade, consistência, análise, precisão e decisões responsáveis.",
+            "watch_out": "Observar se análise ou exigência de certeza retarda a ação ou dificulta experimentos.",
+            "growth_question": "Qual é o nível de precisão suficiente para avançar e aprender?"
+          }
+        ],
+        "result_note": "Some apenas suas preferências escolhidas para obter uma descrição de tendências, sem nota de bom ou mau líder. O resultado é educativo e contextual: tendências podem mudar conforme a situação, o papel e o estado do momento. Esta reflexão inspirada no DISC não é teste psicométrico, diagnóstico, previsão de desempenho nem instrumento de seleção. Não essencialize a pessoa pelo resultado; compare-o com experiências observáveis, converse com cuidado e guarde sua reflexão no Book."
+      }
+    },
+    {
+      "number": 2,
+      "title": "Adaptar o estilo ao contexto",
+      "outcome": "Escolher conscientemente como combinar direção, apoio, participação e autonomia conforme a tarefa e a prontidão contextual da equipe.",
+      "lesson": "Liderar com versatilidade não significa mudar de personalidade para agradar nem aplicar uma fórmula a cada pessoa. Significa ler o contexto e ajustar comportamentos: em uma situação, a equipe pode precisar de direção e critérios; em outra, de escuta, autonomia ou apoio para aprender. Antes de agir, observe a clareza da tarefa, o risco envolvido, o tempo disponível, a experiência das pessoas e o grau de alinhamento. Explique por que você está adotando determinado modo e combine quando revisar. Adaptar não é controlar tudo: é tornar explícitos os apoios e limites necessários para que o trabalho avance. Evite concluir que alguém é sempre “independente” ou “dependente”; a mesma pessoa pode precisar de diferentes condições em tarefas diferentes.",
+      "activity": "Escolha uma entrega real da equipe e desenhe uma matriz simples com quatro campos: tarefa, contexto atual, liderança necessária agora e sinal de revisão. Descreva se o próximo passo pede mais direção, participação, apoio ou autonomia, e por quê. Compartilhe a hipótese com a pessoa responsável pela entrega, pergunte o que ela precisa e ajuste o acordo. Marque uma data ou condição objetiva para revisar o nível de suporte.",
+      "book_prompt": "Registre no Book uma situação em que adaptei meu estilo: sinais que observei, comportamento que escolhi, como expliquei a escolha, resposta da equipe e o que mudarei na próxima revisão.",
+      "quiz": {
+        "question": "Qual pergunta ajuda mais a adaptar o estilo de liderança ao contexto?",
+        "options": [
+          "Qual estilo é sempre o melhor para qualquer pessoa?",
+          "Que combinação de clareza, apoio e autonomia esta tarefa exige agora?",
+          "Como faço para que todas as pessoas trabalhem do mesmo jeito?",
+          "Qual rótulo descreve definitivamente esta pessoa?"
+        ],
+        "answer_index": 1,
+        "explanation": "A resposta correta considera tarefa, momento e necessidades concretas. Ela evita fórmulas fixas e rótulos, permitindo revisar o apoio conforme o contexto muda."
+      }
+    },
+    {
+      "number": 3,
+      "title": "Escuta e conversas individuais",
+      "outcome": "Conduzir conversas individuais com presença, perguntas úteis, síntese e próximos passos respeitosos.",
+      "lesson": "Uma conversa individual de qualidade não é monólogo da liderança nem interrogatório. É um espaço com propósito, tempo e atenção suficientes para compreender a experiência da outra pessoa e construir um próximo passo. Comece explicando o objetivo e perguntando o que seria útil abordar. Escute sem preparar a resposta, use perguntas abertas, faça sínteses provisórias e diferencie fato, interpretação, impacto e necessidade. Não prometa sigilo absoluto se houver responsabilidades institucionais envolvidas; explique os limites aplicáveis e confirme o que pode ser compartilhado. Ao final, recapitule o que foi entendido, combine ações e verifique se a pessoa se sente compreendida. Escuta não exige concordar com tudo: exige demonstrar que a perspectiva foi considerada antes de decidir.",
+      "activity": "Faça uma conversa individual de 30 minutos com uma pessoa da equipe, com autorização e propósito claro. Use esta sequência: abertura e objetivo; pergunta ampla; duas perguntas de aprofundamento; síntese do que ouviu; pergunta sobre necessidade; acordo de próximo passo; fechamento. Depois, peça uma avaliação breve sobre o que ajudou e o que poderia melhorar. Registre apenas o necessário e respeite os limites de confidencialidade.",
+      "book_prompt": "No Book, escreva: qual era o propósito da conversa; o que ouvi sem concluir depressa; que pergunta abriu compreensão; que acordo foi feito; e qual comportamento de escuta vou repetir.",
+      "quiz": {
+        "question": "O que caracteriza uma escuta gerencial responsável?",
+        "options": [
+          "Interromper para corrigir a interpretação da pessoa",
+          "Fazer muitas perguntas até obter uma resposta conveniente",
+          "Ouvir, sintetizar, verificar entendimento e combinar próximos passos",
+          "Prometer confidencialidade total em qualquer situação"
+        ],
+        "answer_index": 2,
+        "explanation": "Escutar envolve presença, síntese e verificação, além de encaminhamento claro. Promessas de sigilo precisam respeitar limites e responsabilidades do contexto."
+      }
+    },
+    {
+      "number": 4,
+      "title": "Feedback para desenvolvimento",
+      "outcome": "Oferecer feedback específico, equilibrado e orientado a desenvolvimento, com espaço para resposta e acordo de experimentação.",
+      "lesson": "Feedback para desenvolvimento descreve algo observável e abre uma conversa sobre impacto e próximo passo. Em vez de rotular a pessoa como desorganizada ou descomprometida, descreva a situação, o comportamento percebido e o efeito produzido. Explique por que isso importa para a entrega ou para a relação, pergunte como a pessoa viu o episódio e construa uma alternativa praticável. Feedback positivo também deve ser específico: nomeie a ação que vale preservar e seu efeito. Dê retorno próximo do fato quando possível, em ambiente adequado e sem expor a pessoa desnecessariamente. Um feedback não é sentença final; é uma hipótese que pode ser corrigida pela escuta. Combine como observar a mudança e quando retomar o assunto.",
+      "activity": "Prepare um feedback usando quatro frases: situação, comportamento observável, impacto e convite ao próximo passo. Faça a conversa em até 20 minutos, começando por pedir espaço para compartilhar uma observação. Depois de falar, fique em silêncio suficiente para ouvir. Registre o acordo em termos de comportamento observável e marque uma revisão. Se a pessoa trouxer informação nova, ajuste sua leitura e reconheça isso explicitamente.",
+      "book_prompt": "Registre no Book um feedback que ofereci ou recebi: fato observado, impacto, perspectiva da outra pessoa, próximo comportamento combinado e data ou sinal de revisão.",
+      "quiz": {
+        "question": "Qual formulação é mais adequada para um feedback de desenvolvimento?",
+        "options": [
+          "Você é desorganizado e precisa mudar",
+          "Sempre faço tudo melhor que você",
+          "Na reunião de hoje, a pauta mudou sem aviso; isso dificultou a preparação. Como podemos sinalizar mudanças antes da próxima?",
+          "Todo mundo percebe que você não se importa"
+        ],
+        "answer_index": 2,
+        "explanation": "A formulação correta descreve situação e impacto sem rotular, e convida a construir um próximo comportamento observável."
+      }
+    },
+    {
+      "number": 5,
+      "title": "Acordos e segurança relacional",
+      "outcome": "Construir acordos explícitos que apoiem confiança, participação, responsabilidade e possibilidade de discordância respeitosa.",
+      "lesson": "Segurança relacional não significa ausência de cobrança, conflito ou desconforto. Significa que as pessoas conseguem fazer perguntas, admitir dúvidas, apontar riscos e discordar sem serem humilhadas ou punidas por isso. A liderança contribui ao separar pessoa e problema, acolher sinais difíceis, cumprir combinados e corrigir desvios com respeito. Acordos de equipe tornam essa intenção observável: como decidimos, como damos voz a quem ainda não falou, como sinalizamos riscos, como tratamos erros e como retomamos compromissos. Não basta criar um documento; é preciso revisar o acordo quando a rotina mostrar lacunas. Considere diferenças de comunicação, acessibilidade e poder na equipe. Se houver riscos de assédio, discriminação ou violência, siga os canais e orientações responsáveis do contexto.",
+      "activity": "Facilite uma conversa de 40 minutos para criar ou revisar de três a cinco acordos relacionais. Pergunte: o que ajuda a participação, o que dificulta a discordância, como sinalizamos riscos e como repararemos um combinado quebrado? Transforme respostas em frases observáveis, valide o entendimento do grupo e defina uma data de revisão. Observe uma reunião posterior e marque evidências de um acordo praticado e uma lacuna.",
+      "book_prompt": "No Book, registre os acordos escolhidos pela equipe, o comportamento que demonstrará cada um, um sinal de segurança relacional e uma situação em que a liderança precisará intervir para proteger o acordo.",
+      "quiz": {
+        "question": "Qual prática fortalece a segurança relacional sem eliminar a responsabilidade?",
+        "options": [
+          "Evitar qualquer discordância para manter harmonia",
+          "Permitir que apenas pessoas experientes apontem riscos",
+          "Definir como discordar, ouvir sinais e retomar combinados com respeito",
+          "Substituir acordos claros por confiança implícita"
+        ],
+        "answer_index": 2,
+        "explanation": "Segurança relacional combina voz, respeito e responsabilidade. Acordos observáveis ajudam a tornar esse padrão praticável e revisável."
+      }
+    },
+    {
+      "number": 6,
+      "title": "Tensões e conversas difíceis",
+      "outcome": "Preparar e conduzir conversas difíceis distinguindo fatos, impactos, necessidades, limites e decisões possíveis.",
+      "lesson": "Conversas difíceis ficam mais manejáveis quando a liderança não tenta resolver tudo de uma vez. Prepare o propósito, os fatos que consegue sustentar, o impacto observado, o que precisa ser preservado e o limite que não pode ser ignorado. Fale com clareza e curiosidade: descreva sua leitura como uma perspectiva, pergunte como a outra pessoa percebeu e procure pontos de convergência. Evite atribuir intenção sem evidência, ameaçar, expor ou transformar um episódio em julgamento de caráter. Se a tensão envolver segurança, discriminação, assédio, risco grave ou conflito de responsabilidades, interrompa a tentativa informal quando necessário e acione os canais adequados; confirme o procedimento aplicável ao contexto. Encerrar uma conversa não exige concordância total: exige clareza sobre decisão, responsabilidade e próximo ponto de contato.",
+      "activity": "Escolha uma tensão real de baixo risco e prepare uma página com: propósito, fatos, impacto, hipótese a verificar, limite, pedido e alternativas. Conduza a conversa em 30 minutos usando uma abertura não acusatória. Ao final, escreva a decisão ou o desacordo, o responsável por cada ação e o momento de revisão. Se a situação for sensível ou envolver risco, não a conduza sozinho: busque orientação apropriada.",
+      "book_prompt": "Registre no Book uma conversa difícil: o que eu sabia e o que eu estava supondo; que limite precisava ser nomeado; como ouvi a outra perspectiva; qual decisão ou encaminhamento foi possível; e o que farei para reparar ou acompanhar.",
+      "quiz": {
+        "question": "Qual é um bom primeiro passo para preparar uma conversa difícil?",
+        "options": [
+          "Definir previamente a culpa da outra pessoa",
+          "Reunir fatos observáveis, propósito, impacto e limite relevante",
+          "Enviar uma mensagem pública para evitar desconforto presencial",
+          "Esperar que a tensão desapareça sem conversar"
+        ],
+        "answer_index": 1,
+        "explanation": "Preparar fatos, propósito, impacto e limites reduz julgamentos e aumenta a chance de uma conversa clara. Situações de risco podem exigir canais e orientação específicos."
+      }
+    },
+    {
+      "number": 7,
+      "title": "Plano de crescimento como líder",
+      "outcome": "Transformar aprendizados do curso em um plano de crescimento com comportamento-alvo, experimentos, evidências e revisão.",
+      "lesson": "Crescimento de liderança acontece quando reflexão vira prática observável e revisão honesta. Escolha uma capacidade que faça sentido para seu papel atual, não uma lista extensa de qualidades abstratas. Descreva o comportamento que você quer praticar, em que situações ele aparecerá, que apoio precisa e que sinais indicarão avanço. Um experimento pode ser pequeno: fazer uma pergunta antes de decidir, adaptar o nível de direção, oferecer feedback específico ou revisar um acordo. Combine como recolher evidências sem transformar pessoas em avaliadoras permanentes: notas de reunião, acordos cumpridos, retorno voluntário e sua própria observação podem ajudar. Revise o plano, reconheça avanços, ajuste a hipótese e escolha o próximo ciclo. O plano orienta aprendizagem; não promete resultado automático.",
+      "activity": "Monte um plano de 30 dias com uma capacidade prioritária, dois comportamentos observáveis, três situações de prática, um apoio necessário, uma evidência de aprendizagem e uma data de revisão. Compartilhe o plano com uma pessoa de confiança e peça uma pergunta de acompanhamento, não uma nota. Ao final do período, compare intenção e prática, registre o que mudou e decida se mantém, ajusta ou substitui o experimento.",
+      "book_prompt": "No Book, consolide: minha capacidade prioritária; comportamentos observáveis; contexto de prática; apoios e limites; evidências reunidas; feedback recebido; aprendizados; e decisão para o próximo ciclo.",
+      "quiz": {
+        "question": "O que torna um plano de crescimento gerencial verificável?",
+        "options": [
+          "Uma lista ampla de traços desejáveis",
+          "Uma promessa de nunca cometer erros",
+          "Comportamentos observáveis, situações de prática, evidências e revisão",
+          "Uma avaliação definitiva feita por uma única pessoa"
+        ],
+        "answer_index": 2,
+        "explanation": "Um plano verificável liga capacidade a comportamentos, contexto, evidências e revisão. Isso apoia aprendizagem sem reduzir liderança a uma nota ou promessa."
+      }
+    }
+  ],
+  "final_assessment": {
+    "title": "Mini-prova: roteiro de liderança aplicado",
+    "challenge": "Escolha uma situação real de liderança de baixo risco que envolva adaptação de estilo, conversa individual, feedback, acordo ou tensão. Elabore e, quando apropriado, conduza um roteiro que mostre sua leitura do contexto, a abertura da conversa, perguntas de escuta, feedback ou limite, acordo de próximos passos e plano de acompanhamento. Inclua uma reflexão breve sobre sua tendência de preferência e como você a adaptou. Não exponha dados pessoais ou informações confidenciais; se a situação exigir canal especializado, descreva a decisão de encaminhar em vez de simular uma intervenção.",
+    "deliverable": "Um artefato de uma a duas páginas no Book contendo: contexto e objetivo; fatos e hipóteses separados; estilo de liderança escolhido e justificativa; roteiro ou registro da conversa; acordo observável; evidência ou sinal de acompanhamento; e revisão pessoal sobre o que manter, ajustar e praticar em 30 dias.",
+    "rubric": [
+      "Clareza e contextualização: distingue fatos de interpretações, explicita o objetivo, reconhece limites e adapta a liderança à situação sem usar rótulos fixos.",
+      "Qualidade relacional e prática: demonstra escuta, linguagem respeitosa, feedback ou limite específico, acordo observável e encaminhamento responsável quando necessário.",
+      "Aprendizagem verificável: apresenta evidência ou sinal de acompanhamento, identifica um aprendizado do próprio estilo e define uma prática de crescimento com revisão."
+    ]
+  }
+}

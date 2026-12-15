@@ -1,0 +1,21 @@
+{
+  "number": 2,
+  "title": "Papéis, alçadas e rastreabilidade",
+  "outcome": "Delimitar papéis, níveis de decisão e registros mínimos para que ações possam ser compreendidas e acompanhadas.",
+  "lesson": "Papéis e alçadas reduzem ambiguidades. Papel indica contribuição ou responsabilidade; alçada indica o que uma pessoa pode decidir, aprovar, executar ou recomendar. Uma matriz simples pode separar quem realiza, quem decide, quem deve ser consultado e quem precisa ser informado. Rastreabilidade é a capacidade de reconstruir o caminho de uma decisão: contexto, alternativas consideradas, responsável, data, aprovação e próximos passos. O registro não precisa ser longo; precisa ser suficiente para explicar o que ocorreu e permitir continuidade. Evite atribuir responsabilidade a quem não tinha autoridade ou informação para agir. Se uma alçada depender de política interna, contrato ou regra externa, confirme a fonte vigente antes de decidir.",
+  "activity": "Em 40 minutos, desenhe uma matriz de papéis para uma entrega da equipe com quatro funções: execução, decisão, consulta e informação. Marque duas situações que exigem escalonamento. Teste a matriz com um caso hipotético e ajuste qualquer sobreposição ou lacuna encontrada.",
+  "book_prompt": "Mantenha um registro de decisão reutilizável com: data, questão, contexto, responsável pela decisão, consultados, alçada utilizada, decisão, justificativa, comunicação e data de revisão.",
+  "quiz": {
+    "question": "O que torna um registro gerencial rastreável?",
+    "options": [
+      "Apenas o nome de quem executou a tarefa.",
+      "Uma descrição extensa de todas as conversas informais.",
+      "Contexto, decisão, autoridade utilizada, data, participantes relevantes e próximos passos.",
+      "Somente a aprovação final, sem registrar alternativas ou responsáveis."
+    ],
+    "answer_index": 2,
+    "explanation": "A rastreabilidade depende de elementos que permitam entender por que, como, quando e por quem uma decisão foi tomada, sem exigir transcrição de tudo."
+  },
+  "course_id": "curso-09",
+  "course_title": "Governança, Riscos e Ética Gerencial"
+}

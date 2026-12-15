@@ -1,0 +1,21 @@
+{
+  "number": 2,
+  "title": "Compromissos, donos e prazos",
+  "outcome": "Construir compromissos claros, com responsabilidade assumida, prazo compreendido e condições mínimas de entrega.",
+  "lesson": "Compromisso não é apenas uma tarefa atribuída. É uma combinação explícita de entrega, pessoa responsável, prazo e condições relevantes. O dono coordena o avanço e sinaliza riscos; isso não significa que realizará tudo sozinho. Ao formular um compromisso, use verbos observáveis e confirme o que será considerado entregue. Diferencie prazo desejado, prazo necessário e data de revisão, quando fizer sentido. Confirme também se a pessoa tem autoridade, informação e apoio suficientes para assumir o compromisso. Se não tiver, o ponto não é pressionar silenciosamente, mas ajustar escopo, suporte ou prazo. A clareza deve ser construída em conversa, não presumida a partir de uma mensagem ou de uma reunião. Registre acordos e alterações para que a equipe não dependa da memória de uma única pessoa.",
+  "activity": "Em 30 a 40 minutos, selecione cinco entregas em andamento. Para cada uma, escreva: entrega verificável, dono, prazo, condição necessária e data de revisão. Converse com pelo menos duas pessoas responsáveis para confirmar entendimento e capacidade de assumir. Ajuste um compromisso que esteja vago e registre qual mudança foi feita. Ao final, identifique uma entrega sem dono claro e proponha uma decisão para resolver a lacuna.",
+  "book_prompt": "Use este modelo: compromisso; resultado verificável; dono; colaboradores; prazo combinado; condição necessária; data de revisão; sinal de risco; decisão ou apoio solicitado.",
+  "quiz": {
+    "question": "O que caracteriza um compromisso gerencial bem definido?",
+    "options": [
+      "Uma tarefa atribuída genericamente ao grupo, sem responsável individual.",
+      "Uma entrega verificável, com dono, prazo compreendido e condições relevantes explicitadas.",
+      "Uma promessa de esforço, mesmo que o resultado não esteja descrito.",
+      "Um prazo fixo comunicado pela gestão, sem conversa sobre capacidade ou escopo."
+    ],
+    "answer_index": 1,
+    "explanation": "Um compromisso útil torna a entrega reconhecível, atribui coordenação a uma pessoa e permite discutir prazo e condições de forma responsável."
+  },
+  "course_id": "curso-03",
+  "course_title": "Execução e Cadência Gerencial"
+}

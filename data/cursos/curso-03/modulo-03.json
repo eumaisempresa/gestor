@@ -1,0 +1,21 @@
+{
+  "number": 3,
+  "title": "Dependências e interfaces",
+  "outcome": "Identificar dependências entre pessoas, equipes ou áreas e combinar interfaces que reduzam surpresas e esperas silenciosas.",
+  "lesson": "Uma dependência existe quando o avanço de uma entrega depende de informação, decisão, recurso ou entrega de outra pessoa ou área. Torná-la visível não é criar burocracia: é permitir que a coordenação aconteça antes do bloqueio. Para cada dependência, identifique quem precisa de quê, de quem, até quando e como saberá que recebeu algo utilizável. Diferencie dependência necessária de preferência de trabalho. Em interfaces recorrentes, combine um formato simples de solicitação, um canal e um ponto de confirmação. Evite atribuir culpa quando uma interface falha; investigue o acordo que faltou ou ficou desatualizado. Alguns fluxos dependem de regras, sistemas ou autoridades específicas do contexto. Nesses casos, confirme as condições com as pessoas responsáveis, sem presumir que um modelo genérico se aplica integralmente.",
+  "activity": "Em 40 a 60 minutos, escolha uma entrega que atravesse pelo menos duas pessoas, equipes ou áreas. Desenhe a sequência de dependências em uma página. Para cada interface, registre entrada esperada, responsável por fornecer, prazo ou janela, canal e forma de confirmação. Valide o desenho com uma pessoa de cada lado da interface e ajuste um acordo que esteja implícito.",
+  "book_prompt": "Registre: entrega principal; dependência; quem fornece; quem recebe; entrada esperada; data ou janela; canal; confirmação de recebimento; risco se houver atraso; acordo a revisar.",
+  "quiz": {
+    "question": "Qual é a pergunta mais útil para explicitar uma dependência?",
+    "options": [
+      "Quem será responsabilizado se tudo atrasar?",
+      "Qual pessoa pode fazer todas as etapas sozinha?",
+      "Quem precisa de quê, de quem, até quando e como confirmará o recebimento?",
+      "Qual ferramenta deve ser adotada por todas as áreas imediatamente?"
+    ],
+    "answer_index": 2,
+    "explanation": "A alternativa correta transforma a dependência em uma interface concreta, com necessidade, origem, prazo e confirmação, reduzindo ambiguidades."
+  },
+  "course_id": "curso-03",
+  "course_title": "Execução e Cadência Gerencial"
+}

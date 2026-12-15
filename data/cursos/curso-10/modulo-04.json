@@ -1,0 +1,21 @@
+{
+  "number": 4,
+  "title": "Organizar execução e responsáveis",
+  "outcome": "Converter prioridades em um arranjo de execução com entregas, responsáveis, interfaces, decisões e cadência de trabalho.",
+  "lesson": "Execução gerencial depende de clareza sobre o próximo movimento e sobre quem pode agir. Para cada prioridade, descreva entregas ou marcos observáveis, responsável pela coordenação, pessoas que contribuem, dependências, decisões necessárias e sequência aproximada. Responsável não significa fazer tudo; significa garantir que o trabalho avance, que as interfaces sejam tratadas e que os impedimentos apareçam. Uma distribuição saudável combina autonomia com pontos de alinhamento. Evite planos que sejam apenas listas de tarefas: conecte cada entrega ao resultado e indique como será reconhecida. Quando papéis se sobrepõem, explicite a fronteira de decisão. Quando algo depender de outra equipe ou instância, registre a solicitação e a data de revisão, sem presumir que a dependência será atendida.",
+  "activity": "Em 40 a 60 minutos, crie um quadro de execução para as prioridades selecionadas. Para cada uma, preencha resultado associado, três a cinco entregas, responsável, colaboradores, dependências, decisão pendente e próximo marco. Faça uma conversa curta com as pessoas envolvidas para validar papéis e identificar sobrecargas. Como avaliação formativa, peça que cada responsável explique seu próximo passo e a condição que precisa para avançar; registre correções no quadro.",
+  "book_prompt": "Use um log de execução com prioridade, entrega, responsável, colaboradores, dependência, decisão, marco, status e próximo passo. Anote mudanças de responsabilidade e o motivo.",
+  "quiz": {
+    "question": "Qual é a função principal de um responsável por uma prioridade?",
+    "options": [
+      "Executar sozinho todas as tarefas relacionadas.",
+      "Garantir avanço, tratar interfaces e tornar impedimentos visíveis.",
+      "Aprovar qualquer decisão de todas as áreas envolvidas.",
+      "Substituir a autonomia das demais pessoas para reduzir divergências."
+    ],
+    "answer_index": 1,
+    "explanation": "O responsável coordena o avanço e assegura que dependências, decisões e impedimentos sejam tratados. Isso não significa concentrar toda a execução nem eliminar a autonomia de quem contribui."
+  },
+  "course_id": "curso-10",
+  "course_title": "Resultados Sustentáveis e Integração Gerencial"
+}

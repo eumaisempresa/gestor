@@ -1,0 +1,21 @@
+{
+  "number": 4,
+  "title": "Controles e evidências",
+  "outcome": "Desenhar controles proporcionais e evidências úteis para prevenir, detectar ou corrigir desvios.",
+  "lesson": "Controle é uma ação, verificação ou condição que reduz a chance ou o impacto de um desvio. Um controle preventivo atua antes; um detectivo identifica o que ocorreu; um corretivo ajuda a recuperar ou aprender. Bons controles têm finalidade clara, responsável, momento, critério e evidência proporcional. Mais controle não significa automaticamente mais segurança: excesso pode esconder prioridades, atrasar decisões e incentivar registros sem uso. A evidência deve permitir verificar que o controle ocorreu, sem coletar dados desnecessários. Teste se o controle é realmente executável no fluxo de trabalho e se há tratamento para exceções. O desenho final pode depender de políticas internas, requisitos setoriais ou orientação especializada.",
+  "activity": "Em 35 minutos, selecione um risco priorizado e proponha um controle preventivo, um detectivo ou um corretivo. Defina responsável, frequência, critério de sucesso, evidência mínima e ação para exceção. Faça uma simulação curta e remova qualquer etapa que não mude uma decisão.",
+  "book_prompt": "Documente cada controle em uma ficha: risco tratado, finalidade, tipo, responsável, momento, critério, evidência, exceção, ação corretiva e data de revisão.",
+  "quiz": {
+    "question": "Qual é uma característica de um controle bem desenhado?",
+    "options": [
+      "Ele tem finalidade, responsável, critério e evidência proporcionais ao risco.",
+      "Ele exige aprovação de várias pessoas em qualquer situação.",
+      "Ele coleta o máximo de informações para servir a qualquer uso futuro.",
+      "Ele funciona apenas quando não existem exceções no trabalho."
+    ],
+    "answer_index": 0,
+    "explanation": "Um controle útil conecta diretamente risco e ação, define quem faz o quê e produz evidência suficiente, mantendo proporcionalidade e tratamento para exceções."
+  },
+  "course_id": "curso-09",
+  "course_title": "Governança, Riscos e Ética Gerencial"
+}

@@ -1,0 +1,21 @@
+{
+  "number": 1,
+  "title": "Motivo e contexto da mudança",
+  "outcome": "Descrever o motivo da mudança, o contexto que a condiciona e o resultado pretendido sem confundir urgência com clareza.",
+  "lesson": "Liderar uma mudança começa por torná-la compreensível. Antes de anunciar ações, descreva o que está acontecendo, por que merece atenção agora, o que se pretende melhorar e o que ainda é incerto. Diferencie fato observado, interpretação e hipótese; essa separação reduz exageros e abre espaço para aprendizagem. Considere o contexto da equipe, da área e das pessoas afetadas, incluindo restrições, dependências, capacidades disponíveis e mudanças já em curso. Um bom enquadramento não promete que tudo será previsível nem apresenta uma solução como inevitável. Ele oferece direção suficiente para agir e perguntas suficientes para investigar. Se o motivo depender de dados ou de uma decisão externa, registre a fonte e confirme o contexto antes de avançar.",
+  "activity": "Em 30 minutos, preencha uma ficha com seis campos: situação atual, motivo para agir, resultado desejado, o que não muda, incertezas e dependências. Depois, peça a uma pessoa da equipe que leia a ficha e marque trechos que parecem fato, hipótese ou opinião. Revise o texto e registre uma pergunta que ainda precisa ser respondida.",
+  "book_prompt": "Registre a mudança em uma página reutilizável: data, contexto, motivo, resultado pretendido, limites, fatos conhecidos, hipóteses, incertezas, dependências e próxima pergunta de investigação.",
+  "quiz": {
+    "question": "Qual formulação enquadra melhor uma mudança ainda incerta?",
+    "options": [
+      "Apresentar a solução como obrigatória para evitar questionamentos.",
+      "Descrever o contexto, o motivo, o resultado pretendido e as incertezas que serão investigadas.",
+      "Esperar todas as informações possíveis antes de conversar com as pessoas afetadas.",
+      "Usar apenas uma meta numérica, sem explicar o problema que a motivou."
+    ],
+    "answer_index": 1,
+    "explanation": "Essa formulação combina direção e honestidade: esclarece por que agir e preserva espaço para aprender e ajustar o caminho."
+  },
+  "course_id": "curso-08",
+  "course_title": "Liderança da Mudança"
+}

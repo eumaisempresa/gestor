@@ -1,0 +1,21 @@
+{
+  "number": 2,
+  "title": "Adaptar o estilo ao contexto",
+  "outcome": "Escolher conscientemente como combinar direção, apoio, participação e autonomia conforme a tarefa e a prontidão contextual da equipe.",
+  "lesson": "Liderar com versatilidade não significa mudar de personalidade para agradar nem aplicar uma fórmula a cada pessoa. Significa ler o contexto e ajustar comportamentos: em uma situação, a equipe pode precisar de direção e critérios; em outra, de escuta, autonomia ou apoio para aprender. Antes de agir, observe a clareza da tarefa, o risco envolvido, o tempo disponível, a experiência das pessoas e o grau de alinhamento. Explique por que você está adotando determinado modo e combine quando revisar. Adaptar não é controlar tudo: é tornar explícitos os apoios e limites necessários para que o trabalho avance. Evite concluir que alguém é sempre “independente” ou “dependente”; a mesma pessoa pode precisar de diferentes condições em tarefas diferentes.",
+  "activity": "Escolha uma entrega real da equipe e desenhe uma matriz simples com quatro campos: tarefa, contexto atual, liderança necessária agora e sinal de revisão. Descreva se o próximo passo pede mais direção, participação, apoio ou autonomia, e por quê. Compartilhe a hipótese com a pessoa responsável pela entrega, pergunte o que ela precisa e ajuste o acordo. Marque uma data ou condição objetiva para revisar o nível de suporte.",
+  "book_prompt": "Registre no Book uma situação em que adaptei meu estilo: sinais que observei, comportamento que escolhi, como expliquei a escolha, resposta da equipe e o que mudarei na próxima revisão.",
+  "quiz": {
+    "question": "Qual pergunta ajuda mais a adaptar o estilo de liderança ao contexto?",
+    "options": [
+      "Qual estilo é sempre o melhor para qualquer pessoa?",
+      "Que combinação de clareza, apoio e autonomia esta tarefa exige agora?",
+      "Como faço para que todas as pessoas trabalhem do mesmo jeito?",
+      "Qual rótulo descreve definitivamente esta pessoa?"
+    ],
+    "answer_index": 1,
+    "explanation": "A resposta correta considera tarefa, momento e necessidades concretas. Ela evita fórmulas fixas e rótulos, permitindo revisar o apoio conforme o contexto muda."
+  },
+  "course_id": "curso-06",
+  "course_title": "Liderança, Perfil e Autoconhecimento"
+}

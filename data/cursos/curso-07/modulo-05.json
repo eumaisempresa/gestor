@@ -1,0 +1,21 @@
+{
+  "number": 5,
+  "title": "Pontos de acompanhamento proporcionais",
+  "outcome": "Planejar acompanhamentos proporcionais ao risco, à novidade e à prontidão, usando evidências do trabalho para apoiar sem microgerenciar.",
+  "lesson": "Acompanhamento é uma forma de apoio e aprendizagem, não uma inspeção contínua. Defina pontos de contato antes de começar, considerando risco, novidade, interdependências e prontidão para aquela responsabilidade. O acompanhamento pode ocorrer por marco de entrega, conversa breve, revisão de evidência ou sinal previamente combinado. Cada ponto deve responder a uma pergunta útil: o resultado continua viável? surgiu algum bloqueio? alguma decisão precisa ser tomada? Evite pedir atualizações sem finalidade ou alterar o combinado a cada contato. Se o trabalho estiver estável e os critérios forem atendidos, reduza a frequência. Se aparecer risco relevante, aumente o apoio temporariamente e registre a razão. Diferencie acompanhamento de vigilância: o foco é preservar condições, qualidade e capacidade de decisão.",
+  "activity": "Em 25 minutos, desenhe um plano de acompanhamento para uma delegação: marcos, evidências esperadas, perguntas de cada encontro, canal e frequência. Justifique por que o plano é proporcional ao risco e indique o que faria para reduzir ou aumentar o acompanhamento.",
+  "book_prompt": "Registre para cada delegação: risco e novidade, marcos, evidências, perguntas de apoio, frequência, gatilhos de ajuste e data para revisar se o acompanhamento ainda é proporcional.",
+  "quiz": {
+    "question": "Como escolher a frequência de acompanhamento?",
+    "options": [
+      "Usar a mesma frequência para todas as pessoas e responsabilidades.",
+      "Acompanhar apenas no prazo final, para não interferir.",
+      "Definir a frequência considerando risco, novidade, interdependências e prontidão, ajustando conforme evidências.",
+      "Solicitar atualizações diárias até que a entrega termine."
+    ],
+    "answer_index": 2,
+    "explanation": "A frequência proporcional considera as condições da delegação e pode mudar com o que for observado. Uma regra fixa, o abandono até o final ou a atualização diária para todos não distinguem apoio de microgestão."
+  },
+  "course_id": "curso-07",
+  "course_title": "Delegação, Autonomia e Responsabilização"
+}

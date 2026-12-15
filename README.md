@@ -1,0 +1,52 @@
+# EU+ Gestor — versão para revisão
+
+Portal de aprendizagem para desenvolver competências de **direção, execução, desempenho e resultados no papel gerencial**. Esta é uma versão para revisão, sem conexão com backend.
+
+## Proposta da trilha
+
+O catálogo proposto tem dez cursos, com sete módulos cada. Cada módulo reúne microaula, exercício aplicável, pergunta formativa e campo para o Book do curso. Cada curso fecha com uma mini-prova aplicada e três critérios de autoavaliação. O Book preenchível de cada curso pode ser impresso/salvo em PDF; a página **Meu volume** consolida os dez Books.
+
+A trilha é distinta de **EU+ Negócio**, voltada à gestão, produtividade, estratégia e otimização de negócios já em operação, e de **EU+ Empreender**, voltada à criação, estruturação e validação de projetos. EU+ Gestor se concentra no trabalho do gestor: dar direção, alinhar prioridades, conduzir a execução, acompanhar desempenho e responder por resultados.
+
+O Curso 6 inclui uma autoavaliação educativa de preferências de liderança inspirada no DISC. Ela serve para reflexão e desenvolvimento; não é teste psicométrico validado, diagnóstico, previsão de desempenho ou instrumento de seleção.
+
+## Progresso e certificado
+
+O progresso, as respostas dos Books e as avaliações são salvos localmente neste navegador, em uma chave própria (`euplus.gestor.progress.v1`). Não há cadastro nem sincronização nesta versão. É possível baixar um backup JSON ou apagar os dados locais.
+
+O certificado de cada curso só fica disponível depois dos sete testes formativos, das sete atividades do Book e da mini-prova; no curso de liderança, também é necessário concluir a autoavaliação de perfil. Os certificados são gerados localmente para registro pessoal e não têm verificação externa.
+
+## Abrir localmente
+
+Na pasta do projeto, inicie um servidor HTTP:
+
+```bash
+python3 -m http.server 8000
+```
+
+Abra `http://localhost:8000`. Como o portal carrega arquivos JSON com `fetch`, não abra `index.html` diretamente como `file://`.
+
+## Estrutura e edição
+
+- `index.html`, `styles.css`, `app.js`, `progress.js`: interface, navegação, progresso local e regras de conclusão.
+- `data/cursos-completos/*.json`: dez fontes editoriais canônicas dos cursos.
+- `data/cursos.json`: manifesto gerado.
+- `data/cursos/curso-XX/modulo-YY.json`: módulos consumidos pelo portal.
+- `scripts/build_curriculum.py`: valida as fontes e recompila o manifesto e os 70 módulos.
+- `tests/`: integridade curricular, interface e regra de certificação.
+- `referencias/contexto-euplus.md`: escopo e princípios editoriais.
+
+Edite as fontes em `data/cursos-completos/` e rode `python3 scripts/build_curriculum.py` antes de testar.
+
+## Validar
+
+```bash
+python3 scripts/build_curriculum.py
+python3 -m unittest discover -s tests -v
+node --test tests/test_progress.js
+node --check app.js
+```
+
+## Estado da revisão
+
+A arquitetura do portal segue o padrão já usado nas outras trilhas EU+. A seleção dos dez cursos é uma proposta inicial de trabalho para revisão do usuário.

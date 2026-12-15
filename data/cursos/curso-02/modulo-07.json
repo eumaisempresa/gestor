@@ -1,0 +1,22 @@
+{
+  "number": 7,
+  "title": "Rever direção e prioridades com evidências",
+  "outcome": "Usar evidências do trabalho para manter, ajustar ou interromper prioridades sem confundir revisão com improviso.",
+  "lesson": "Revisar direção e prioridades é uma prática de aprendizagem, não uma admissão automática de erro. Defina previamente quais sinais serão observados: avanço de compromissos, mudanças no contexto, bloqueios recorrentes, efeitos percebidos por pessoas afetadas ou novas decisões organizacionais. Examine evidências com cuidado, distinguindo fato observado, interpretação e hipótese. Uma evidência isolada raramente explica tudo; quando o contexto depender de informação específica, confirme com a fonte adequada. Na revisão, escolha entre manter, ajustar, pausar ou encerrar uma prioridade, justificando a decisão. Atualize resultados, compromissos, interfaces e comunicação afetados. Também registre o que não mudou e por quê. A disciplina está em aprender sem abandonar o rumo a cada pressão local.",
+  "activity": "Em 60 minutos, conduza uma revisão usando um registro de acompanhamento. Para cada prioridade, liste evidências observadas, interpretação, hipótese alternativa e decisão proposta: manter, ajustar, pausar ou encerrar. Identifique uma informação que precisa ser confirmada e publique os próximos passos com responsáveis e data.",
+  "book_prompt": "Mantenha um diário de revisão com: período, prioridade, evidências, fonte, interpretação, incertezas, decisão, impactos nos compromissos e comunicação da mudança. Compare decisões sucessivas para identificar padrões.",
+  "quiz": {
+    "question": "Qual sequência favorece uma revisão baseada em evidências?",
+    "options": [
+      "Pressão local, decisão imediata e justificativa posterior",
+      "Evidência, distinção entre fato e interpretação, decisão e atualização dos registros",
+      "Opinião da pessoa mais sênior e encerramento do acompanhamento",
+      "Manutenção automática até o fim do período, sem observar o contexto"
+    ],
+    "answer_index": 1,
+    "explanation": "Separar evidência de interpretação melhora a qualidade da decisão e permite atualizar compromissos e comunicações de forma coerente. As outras opções ignoram aprendizagem ou dependem de autoridade sem análise."
+  },
+  "formative_assessment": "Facilite uma revisão com uma prioridade real ou simulada e produza um registro com fonte da evidência, hipótese alternativa e decisão. O critério é mostrar como a decisão poderia mudar se uma informação ainda pendente fosse confirmada.",
+  "course_id": "curso-02",
+  "course_title": "Direção e Prioridades"
+}

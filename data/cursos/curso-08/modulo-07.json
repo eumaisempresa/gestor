@@ -1,0 +1,21 @@
+{
+  "number": 7,
+  "title": "Sustentar, consolidar ou interromper",
+  "outcome": "Tomar uma decisão responsável sobre continuidade, consolidação, ajuste ou interrupção e organizar a próxima etapa.",
+  "lesson": "Uma mudança não termina quando o piloto acaba ou quando uma comunicação é enviada. É preciso decidir se a prática será sustentada, consolidada, ajustada ou interrompida. Use os registros acumulados: propósito, impactos, participação, sinais de adoção, qualidade, efeitos indesejados, suporte e capacidade disponível. Compare o que foi aprendido com os critérios definidos, sem forçar uma conclusão favorável. Sustentar exige responsabilidades, rotinas de acompanhamento, aprendizagem de pessoas novas e espaço para corrigir desvios. Consolidar pode significar incorporar uma prática a um processo, esclarecer responsabilidades ou retirar um apoio temporário, sempre confirmando as condições. Interromper também é uma decisão de gestão: comunique o motivo, cuide das consequências e preserve o que foi aprendido. Registre a decisão, sua autoridade, os riscos residuais e a data de revisão.",
+  "activity": "Em 60 minutos, prepare uma decisão de continuidade para a mudança trabalhada no curso. Reúna evidências e relatos, compare-os com três critérios previamente definidos, escolha sustentar, consolidar, ajustar ou interromper e justifique a escolha. Escreva um plano de 30 dias com responsáveis, suporte, sinais de acompanhamento, comunicação e condição que faria revisar a decisão.",
+  "book_prompt": "Crie um registro de decisão: propósito, evidências, vozes consideradas, critérios, decisão, autoridade, riscos residuais, responsabilidades, comunicação, data de revisão e aprendizagem preservada.",
+  "quiz": {
+    "question": "O que torna responsável uma decisão de interromper uma mudança?",
+    "options": [
+      "Tratá-la como fracasso pessoal e ocultar os aprendizados.",
+      "Encerrá-la sem comunicar quem será afetado.",
+      "Baseá-la em critérios e evidências, cuidar das consequências, comunicar o motivo e preservar o que foi aprendido.",
+      "Manter a mudança indefinidamente para evitar a aparência de recuo."
+    ],
+    "answer_index": 2,
+    "explanation": "Interromper pode ser a decisão mais cuidadosa quando os critérios não são atendidos; responsabilidade inclui transparência, cuidado e aprendizagem."
+  },
+  "course_id": "curso-08",
+  "course_title": "Liderança da Mudança"
+}

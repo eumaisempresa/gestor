@@ -1,0 +1,21 @@
+{
+  "number": 4,
+  "title": "Relações com equipe, pares e liderança",
+  "outcome": "Planejar relações de trabalho que favoreçam alinhamento, cooperação e influência sem depender apenas de autoridade formal.",
+  "lesson": "O gestor atua em uma rede de relações: equipe, pares, liderança e, conforme o contexto, outras áreas ou pessoas afetadas pelo trabalho. Cada relação pede um contrato de comunicação diferente. Com a equipe, é preciso combinar direção, acompanhamento e espaço para contribuição. Com pares, é preciso negociar interdependências sem tratar toda divergência como disputa. Com a liderança, é preciso levar decisões, riscos e pedidos de apoio de forma objetiva. Influência não é manipulação nem substitui autoridade; é a capacidade de construir entendimento e coordenação por meio de contexto, escuta, acordos e consistência. Comece identificando dependências e expectativas, depois escolha rituais simples de alinhamento. Confirme preferências de comunicação, pois não existe um formato universal adequado a toda equipe.",
+  "activity": "Em 35 minutos, desenhe um mapa de relações com quatro grupos: equipe, pares, liderança e demais interlocutores relevantes. Para cada grupo, registre o que precisa receber de você, o que você precisa receber, decisões compartilhadas e uma conversa que está faltando. Escolha duas conversas e escreva uma abertura objetiva, um pedido claro e uma forma de confirmar o acordo.",
+  "book_prompt": "Mantenha um “Diário de alinhamentos” com data, interlocutores, assunto, acordo, responsável por cada próximo passo e ponto a revisar. Use linguagem descritiva, sem rotular pessoas. O registro serve para recuperar compromissos e detectar padrões de dependência ou ruído.",
+  "quiz": {
+    "question": "Qual prática favorece influência responsável entre pares?",
+    "options": [
+      "Usar a autoridade formal para encerrar qualquer divergência.",
+      "Ocultar dependências para preservar a imagem de autonomia.",
+      "Explicitar interesses e dependências, escutar o outro lado e construir um acordo verificável.",
+      "Deixar todos os alinhamentos para reuniões gerais."
+    ],
+    "answer_index": 2,
+    "explanation": "A alternativa correta trata influência como coordenação baseada em clareza, escuta e acordos. Isso permite lidar com interdependências sem impor, ocultar informações ou depender de um único fórum."
+  },
+  "course_id": "curso-01",
+  "course_title": "Papel e Mandato do Gestor"
+}

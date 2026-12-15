@@ -1,0 +1,21 @@
+{
+  "number": 3,
+  "title": "Linha de base, metas e limites",
+  "outcome": "Estabelecer referências e expectativas interpretáveis, deixando incertezas, condições e limites de decisão explícitos.",
+  "lesson": "Linha de base é uma referência para entender de onde se parte; não é um julgamento sobre a qualidade do trabalho. Ela pode ser um período anterior, uma situação comparável, uma descrição qualitativa ou uma distribuição de observações, desde que sua origem e suas limitações estejam claras. Meta é uma expectativa orientadora, não uma garantia. Deve indicar horizonte, escopo, condições relevantes e como será acompanhada. Limites ajudam a decidir quando observar, investigar, ajustar ou escalar uma questão. Evite metas sem relação com capacidade, contexto ou qualidade. Quando não houver dados confiáveis, registre a incerteza e combine uma etapa de aprendizagem antes de fixar um número. Transparência sobre o que a referência não mostra protege decisões mais responsáveis.",
+  "activity": "Em 30 a 45 minutos, selecione uma medida do módulo anterior e escreva sua ficha de referência: ponto de partida, período ou fonte, o que ficou fora, meta provisória, prazo, condições necessárias e três limites de atenção. Peça a uma colega ou colega para identificar uma interpretação que a ficha não permite fazer. Revise a ficha incorporando essa ressalva. O produto verificável é uma página que diferencia linha de base, meta, limite e incerteza.",
+  "book_prompt": "Registre, para cada medida prioritária, a linha de base e sua origem, a meta e seu horizonte, condições assumidas, limites de atenção, incertezas conhecidas e a data de revisão da referência.",
+  "quiz": {
+    "question": "O que caracteriza uma boa linha de base?",
+    "options": [
+      "Uma meta ambiciosa definida sem olhar dados ou contexto.",
+      "Um ranking entre pessoas com diferentes condições de trabalho.",
+      "Uma referência descrita com origem, período e limitações conhecidas.",
+      "Um limite que determina automaticamente uma punição."
+    ],
+    "answer_index": 2,
+    "explanation": "A linha de base serve para contextualizar a evolução e precisa ser interpretável. Ela não é meta, ranking nem gatilho automático de sanção."
+  },
+  "course_id": "curso-04",
+  "course_title": "Desempenho e Resultados"
+}

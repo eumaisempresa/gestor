@@ -1,0 +1,152 @@
+{
+  "course_id": "curso-03",
+  "slug": "execucao-e-cadencia",
+  "title": "Execução e Cadência Gerencial",
+  "summary": "Um curso prático para transformar prioridades gerenciais em compromissos visíveis, acompanháveis e ajustáveis, com clareza de responsabilidades, dependências, rituais e decisões de execução.",
+  "objective": "Ao concluir o curso, a pessoa gestora será capaz de organizar a execução de compromissos de uma equipe ou área, explicitar donos e prazos, tornar dependências visíveis, conduzir acompanhamentos úteis, remover impedimentos, renegociar com responsabilidade e ajustar a cadência a partir de aprendizados do trabalho real.",
+  "modules": [
+    {
+      "number": 1,
+      "title": "Transformar prioridades em trabalho visível",
+      "outcome": "Converter prioridades gerais em um conjunto limitado de frentes de trabalho observáveis, com resultado esperado, próximo passo e critério de conclusão.",
+      "lesson": "Uma prioridade só orienta a execução quando pode ser reconhecida no trabalho cotidiano. Comece registrando o resultado que precisa ser alcançado, sem confundi-lo com uma lista extensa de tarefas. Depois, delimite as frentes de trabalho que contribuem para esse resultado e descreva o próximo passo observável de cada uma. Um bom registro permite responder: o que está sendo feito, por que importa, qual evidência indicará avanço e o que ainda está indefinido? Evite transformar toda intenção em urgência. Se houver mais frentes do que a equipe consegue sustentar, explicite o que ficará para depois. A forma de visualizar pode variar — quadro, lista ou documento —, mas deve ser simples, acessível e atualizada por quem executa.",
+      "activity": "Em 30 a 45 minutos, escolha uma prioridade real da sua equipe ou área. Registre o resultado esperado, até quatro frentes de trabalho, o próximo passo de cada frente e um critério de conclusão. Marque também uma frente que não será iniciada agora e explique a escolha. Peça a uma pessoa envolvida que leia o registro e aponte uma ambiguidade. Revise o material e deixe a versão final acessível à equipe.",
+      "book_prompt": "Registre: prioridade; resultado esperado; frentes de trabalho; próximo passo de cada frente; critério de conclusão; o que foi explicitamente deixado para depois; dúvidas que ainda dependem de contexto.",
+      "quiz": {
+        "question": "Qual registro melhor transforma uma prioridade em trabalho visível?",
+        "options": [
+          "Uma frase motivacional sobre a importância da prioridade.",
+          "Uma lista de todas as tarefas possíveis, sem ordem ou critério de conclusão.",
+          "Resultado esperado, frentes de trabalho, próximo passo e evidência de conclusão.",
+          "Um prazo final definido antes de esclarecer o que precisa ser entregue."
+        ],
+        "answer_index": 2,
+        "explanation": "A alternativa correta conecta a prioridade a elementos observáveis, permitindo que a equipe reconheça avanço, conclusão e pontos ainda indefinidos."
+      }
+    },
+    {
+      "number": 2,
+      "title": "Compromissos, donos e prazos",
+      "outcome": "Construir compromissos claros, com responsabilidade assumida, prazo compreendido e condições mínimas de entrega.",
+      "lesson": "Compromisso não é apenas uma tarefa atribuída. É uma combinação explícita de entrega, pessoa responsável, prazo e condições relevantes. O dono coordena o avanço e sinaliza riscos; isso não significa que realizará tudo sozinho. Ao formular um compromisso, use verbos observáveis e confirme o que será considerado entregue. Diferencie prazo desejado, prazo necessário e data de revisão, quando fizer sentido. Confirme também se a pessoa tem autoridade, informação e apoio suficientes para assumir o compromisso. Se não tiver, o ponto não é pressionar silenciosamente, mas ajustar escopo, suporte ou prazo. A clareza deve ser construída em conversa, não presumida a partir de uma mensagem ou de uma reunião. Registre acordos e alterações para que a equipe não dependa da memória de uma única pessoa.",
+      "activity": "Em 30 a 40 minutos, selecione cinco entregas em andamento. Para cada uma, escreva: entrega verificável, dono, prazo, condição necessária e data de revisão. Converse com pelo menos duas pessoas responsáveis para confirmar entendimento e capacidade de assumir. Ajuste um compromisso que esteja vago e registre qual mudança foi feita. Ao final, identifique uma entrega sem dono claro e proponha uma decisão para resolver a lacuna.",
+      "book_prompt": "Use este modelo: compromisso; resultado verificável; dono; colaboradores; prazo combinado; condição necessária; data de revisão; sinal de risco; decisão ou apoio solicitado.",
+      "quiz": {
+        "question": "O que caracteriza um compromisso gerencial bem definido?",
+        "options": [
+          "Uma tarefa atribuída genericamente ao grupo, sem responsável individual.",
+          "Uma entrega verificável, com dono, prazo compreendido e condições relevantes explicitadas.",
+          "Uma promessa de esforço, mesmo que o resultado não esteja descrito.",
+          "Um prazo fixo comunicado pela gestão, sem conversa sobre capacidade ou escopo."
+        ],
+        "answer_index": 1,
+        "explanation": "Um compromisso útil torna a entrega reconhecível, atribui coordenação a uma pessoa e permite discutir prazo e condições de forma responsável."
+      }
+    },
+    {
+      "number": 3,
+      "title": "Dependências e interfaces",
+      "outcome": "Identificar dependências entre pessoas, equipes ou áreas e combinar interfaces que reduzam surpresas e esperas silenciosas.",
+      "lesson": "Uma dependência existe quando o avanço de uma entrega depende de informação, decisão, recurso ou entrega de outra pessoa ou área. Torná-la visível não é criar burocracia: é permitir que a coordenação aconteça antes do bloqueio. Para cada dependência, identifique quem precisa de quê, de quem, até quando e como saberá que recebeu algo utilizável. Diferencie dependência necessária de preferência de trabalho. Em interfaces recorrentes, combine um formato simples de solicitação, um canal e um ponto de confirmação. Evite atribuir culpa quando uma interface falha; investigue o acordo que faltou ou ficou desatualizado. Alguns fluxos dependem de regras, sistemas ou autoridades específicas do contexto. Nesses casos, confirme as condições com as pessoas responsáveis, sem presumir que um modelo genérico se aplica integralmente.",
+      "activity": "Em 40 a 60 minutos, escolha uma entrega que atravesse pelo menos duas pessoas, equipes ou áreas. Desenhe a sequência de dependências em uma página. Para cada interface, registre entrada esperada, responsável por fornecer, prazo ou janela, canal e forma de confirmação. Valide o desenho com uma pessoa de cada lado da interface e ajuste um acordo que esteja implícito.",
+      "book_prompt": "Registre: entrega principal; dependência; quem fornece; quem recebe; entrada esperada; data ou janela; canal; confirmação de recebimento; risco se houver atraso; acordo a revisar.",
+      "quiz": {
+        "question": "Qual é a pergunta mais útil para explicitar uma dependência?",
+        "options": [
+          "Quem será responsabilizado se tudo atrasar?",
+          "Qual pessoa pode fazer todas as etapas sozinha?",
+          "Quem precisa de quê, de quem, até quando e como confirmará o recebimento?",
+          "Qual ferramenta deve ser adotada por todas as áreas imediatamente?"
+        ],
+        "answer_index": 2,
+        "explanation": "A alternativa correta transforma a dependência em uma interface concreta, com necessidade, origem, prazo e confirmação, reduzindo ambiguidades."
+      }
+    },
+    {
+      "number": 4,
+      "title": "Rituais de acompanhamento",
+      "outcome": "Definir uma cadência de acompanhamento proporcional ao trabalho, orientada por evidências, riscos e decisões necessárias.",
+      "lesson": "Cadência é o ritmo combinado para olhar o trabalho, não uma coleção automática de reuniões. Um ritual de acompanhamento deve ter propósito, participantes necessários, informação mínima e saída esperada. Escolha a frequência conforme a volatilidade e as dependências do trabalho, não por hábito. Antes do encontro, atualize o estado dos compromissos; durante, concentre a conversa em avanços relevantes, riscos, decisões e apoios. Assuntos que exigem análise longa podem gerar uma conversa específica, em vez de ocupar todo o ritual. O acompanhamento também pode ocorrer de forma assíncrona quando a informação é suficiente e a interação não acrescenta valor. Observe se o ritual ajuda a antecipar problemas ou apenas coleta relatos. Ajuste o formato quando ele deixar de apoiar a execução.",
+      "activity": "Em 30 a 45 minutos, desenhe uma cadência de duas semanas para uma frente de trabalho. Defina ritual, propósito, participantes, frequência, preparação, perguntas de acompanhamento e saída esperada. Inclua uma alternativa assíncrona para pelo menos uma atualização. Teste o desenho com a equipe em um ciclo e registre o que ajudou, o que foi excesso e o que ficou sem resposta.",
+      "book_prompt": "Registre: frente acompanhada; propósito do ritual; frequência; participantes essenciais; informação preparada; perguntas; decisões esperadas; canal assíncrono possível; sinais de que a cadência precisa ser ajustada.",
+      "quiz": {
+        "question": "Qual é uma característica de um ritual de acompanhamento útil?",
+        "options": [
+          "Reunir todas as pessoas da organização, independentemente do assunto.",
+          "Usar o mesmo roteiro e a mesma frequência para qualquer tipo de trabalho.",
+          "Orientar a conversa por evidências, riscos, decisões e apoios necessários.",
+          "Solicitar relatos detalhados de cada atividade, mesmo sem relação com decisões."
+        ],
+        "answer_index": 2,
+        "explanation": "Um ritual útil protege o tempo e a atenção ao concentrar o acompanhamento no que muda a execução: evidências, riscos, decisões e apoio."
+      }
+    },
+    {
+      "number": 5,
+      "title": "Remover impedimentos e renegociar",
+      "outcome": "Tratar impedimentos com responsabilidade e renegociar compromissos de modo explícito quando as condições mudarem.",
+      "lesson": "Impedimento é uma condição que impede ou limita o avanço, como uma decisão ausente, uma dependência atrasada, uma informação indisponível ou uma capacidade alterada. O papel gerencial não é absorver todos os problemas, mas ajudar a torná-los tratáveis. Primeiro, descreva o impacto no compromisso; depois, identifique a decisão, o apoio ou a mudança necessária. Diferencie remover, contornar e aceitar temporariamente um impedimento. Quando o acordo original deixou de ser viável, renegocie antes do vencimento sempre que possível. Explique o que mudou, apresente opções e registre a nova combinação: escopo, prazo, dono, dependências e consequência conhecida. Renegociar não é abandonar o resultado; é preservar a transparência e a qualidade da decisão diante das condições reais. Se a autoridade estiver fora da equipe, encaminhe a questão com contexto suficiente.",
+      "activity": "Em 40 minutos, escolha um compromisso em risco. Escreva o impedimento, seu impacto, a decisão ou apoio necessário e duas opções de tratamento. Converse com o dono e, se necessário, com quem tem autoridade para decidir. Faça uma renegociação explícita ou registre por que o compromisso será mantido. Atualize o registro e comunique a mudança às interfaces afetadas.",
+      "book_prompt": "Registre: compromisso em risco; impedimento; impacto; evidência; opções; decisão necessária; pessoa ou instância decisora; novo acordo; interfaces comunicadas; próximo ponto de verificação.",
+      "quiz": {
+        "question": "Qual atitude é mais adequada quando um compromisso deixa de ser viável nas condições originais?",
+        "options": [
+          "Esperar o prazo passar para explicar o que aconteceu.",
+          "Manter o compromisso em silêncio e pedir esforço adicional indefinidamente.",
+          "Explicitar a mudança, apresentar opções e renegociar escopo, prazo ou apoio.",
+          "Retirar o compromisso do registro para evitar preocupação da equipe."
+        ],
+        "answer_index": 2,
+        "explanation": "A renegociação transparente permite decidir com informação atualizada e preserva a coordenação com as pessoas afetadas."
+      }
+    },
+    {
+      "number": 6,
+      "title": "Reuniões gerenciais úteis",
+      "outcome": "Planejar e conduzir reuniões que produzam entendimento, decisões e próximos passos, sem substituir o trabalho assíncrono.",
+      "lesson": "Uma reunião gerencial é útil quando a interação entre pessoas produz algo que uma atualização isolada não produziria. Antes de convocar, esclareça a finalidade: decidir, alinhar uma interface, tratar um risco ou aprender com uma situação. Convide apenas quem precisa contribuir ou ser afetado pela decisão, compartilhando contexto previamente. Durante o encontro, separe fatos observados, interpretações e escolhas possíveis. Evite transformar cada participante em relator de atividades. Ao final, confirme decisões, responsáveis, prazos e pontos que ficaram pendentes. Registre também discordâncias relevantes quando elas alterarem a execução. Se o tema não exigir conversa, use um canal assíncrono. Reuniões inclusivas deixam espaço para diferentes formas de participação, não confundem rapidez com interrupção e permitem que dúvidas sejam feitas sem constrangimento. O formato deve servir ao objetivo, não ao hábito.",
+      "activity": "Em 30 a 45 minutos, revise uma reunião recorrente. Escreva seu propósito em uma frase, elimine um item que poderia ser assíncrono, envie uma pauta com contexto e defina três saídas esperadas. Conduza a próxima edição registrando decisões, responsáveis e prazos. Depois, peça uma avaliação breve: o que ajudou a decidir, o que poderia ser retirado e qual questão ficou sem tratamento.",
+      "book_prompt": "Registre: objetivo da reunião; decisão ou alinhamento esperado; participantes essenciais; contexto enviado; pauta; decisões; responsáveis; prazos; pendências; item que pode migrar para o assíncrono.",
+      "quiz": {
+        "question": "Quando uma reunião gerencial é especialmente justificável?",
+        "options": [
+          "Quando existe qualquer atualização, mesmo que ninguém precise interagir.",
+          "Quando a conversa precisa produzir decisão, alinhamento ou tratamento de risco.",
+          "Quando a pauta ainda não está clara, para descobri-la durante o encontro.",
+          "Quando todas as pessoas devem relatar suas atividades em detalhes."
+        ],
+        "answer_index": 1,
+        "explanation": "A reunião se justifica quando a interação agrega valor para decidir, alinhar ou tratar um risco; atualizações simples podem ser assíncronas."
+      }
+    },
+    {
+      "number": 7,
+      "title": "Retrospectiva e ajuste da cadência",
+      "outcome": "Aprender com a execução recente e ajustar prioridades, acordos, rituais ou interfaces sem transformar a retrospectiva em busca de culpados.",
+      "lesson": "Retrospectiva é um momento de aprendizagem sobre como o trabalho aconteceu, não uma avaliação de caráter das pessoas. Escolha um período ou entrega delimitada e examine evidências: o que foi concluído, onde houve espera, quais decisões ajudaram, quais sinais foram percebidos tarde e que acordos não funcionaram. Procure padrões no modo de organizar a execução, sem ignorar circunstâncias específicas. Converta poucos aprendizados em experimentos de ajuste: mudar uma pergunta do ritual, antecipar uma dependência, tornar um critério mais claro ou rever a frequência de acompanhamento. Cada ajuste precisa de dono, prazo de teste e sinal de avaliação. Preserve o que funcionou, mesmo que pareça simples. Se o aprendizado depender de contexto institucional, ferramenta ou regra local, registre a hipótese e confirme com as pessoas competentes antes de generalizar.",
+      "activity": "Em 45 a 60 minutos, conduza uma retrospectiva de uma entrega ou ciclo. Colete evidências sobre avanços, esperas, decisões e surpresas. Escolha no máximo três ajustes, cada um com hipótese, responsável, período de teste e sinal de avaliação. Compartilhe o registro com as pessoas envolvidas e agende a verificação do experimento na próxima cadência.",
+      "book_prompt": "Registre: período analisado; evidências; o que ajudou; onde houve espera ou surpresa; hipótese de melhoria; ajuste escolhido; dono; período de teste; sinal de avaliação; decisão após o teste.",
+      "quiz": {
+        "question": "Qual resultado torna uma retrospectiva acionável?",
+        "options": [
+          "Uma lista extensa de reclamações sobre pessoas e áreas.",
+          "A decisão de manter todos os rituais iguais para evitar mudanças.",
+          "Poucos ajustes testáveis, com responsável, período e sinal de avaliação.",
+          "Uma explicação definitiva sobre a causa de todos os problemas do ciclo."
+        ],
+        "answer_index": 2,
+        "explanation": "A alternativa correta transforma aprendizado em experimentos delimitados, permitindo observar se a mudança melhora a cadência sem prometer certeza antecipada."
+      }
+    }
+  ],
+  "final_assessment": {
+    "title": "Mini-prova: desenhar e testar uma cadência gerencial",
+    "challenge": "Escolha uma prioridade real de uma equipe ou área e construa um plano de execução para um ciclo curto. O plano deve tornar visível o resultado e as frentes de trabalho, registrar compromissos com donos e prazos, explicitar ao menos uma dependência, propor rituais e canais de acompanhamento, prever tratamento de um impedimento ou regra de renegociação, definir uma reunião gerencial útil e incluir uma retrospectiva com ajustes testáveis.",
+    "deliverable": "Entregue um artefato de uma a três páginas, em formato de quadro, tabela ou documento, contendo: prioridade e resultado esperado; frentes de trabalho; compromissos, donos e prazos; dependências e interfaces; cadência e reuniões; procedimento para impedimentos e renegociação; roteiro da retrospectiva; três sinais que serão observados durante o ciclo.",
+    "rubric": [
+      "Clareza e verificabilidade: o artefato permite reconhecer o resultado, os próximos passos, os donos, os prazos e os critérios de conclusão sem depender de explicações informais.",
+      "Coordenação responsável: dependências, riscos, impedimentos, decisões e renegociações estão explícitos, com interfaces e apoios compatíveis com o contexto informado.",
+      "Cadência que aprende: os rituais e reuniões têm propósito e saídas claras, e a retrospectiva propõe ajustes testáveis com responsáveis e sinais de avaliação."
+    ]
+  }
+}

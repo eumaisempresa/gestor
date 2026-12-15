@@ -1,0 +1,21 @@
+{
+  "number": 7,
+  "title": "Resposta, escalonamento e continuidade",
+  "outcome": "Responder a desvios e incidentes com critérios, escalar decisões adequadamente e preservar a continuidade do trabalho.",
+  "lesson": "Resposta gerencial começa por proteger pessoas, informações e serviços essenciais, estabilizando a situação antes de buscar explicações completas. Um plano simples define sinais de acionamento, responsáveis, autoridade temporária, comunicação, alternativas e critérios para encerrar ou revisar a resposta. Escalonar não é abandonar a responsabilidade: é levar a decisão ao nível com competência, recursos ou autoridade adequados, mantendo fatos e próximos passos claros. Depois, separe correção imediata de aprendizagem: registre o que aconteceu, o que funcionou, lacunas e mudanças necessárias. Continuidade também envolve substituição, acesso a informações essenciais e comunicação de indisponibilidade. A resposta deve seguir políticas aplicáveis e orientação especializada quando houver risco grave ou requisito específico.",
+  "activity": "Em 60 minutos, conduza uma simulação de interrupção de uma entrega importante. Defina os primeiros passos, responsável pelo comando, critérios de escalonamento, mensagem para afetados, alternativa de continuidade, registro de decisões e reunião de aprendizagem. Ao final, liste duas melhorias priorizadas.",
+  "book_prompt": "Mantenha um plano de resposta com sinais, prioridades, contatos funcionais, alçadas, mensagens, alternativas, registros, critérios de encerramento e revisão pós-incidente.",
+  "quiz": {
+    "question": "Qual sequência melhor orienta uma resposta gerencial a um incidente relevante?",
+    "options": [
+      "Procurar culpados, publicar detalhes e só depois proteger o serviço.",
+      "Estabilizar, proteger pessoas e informações, escalar conforme critérios, comunicar e aprender.",
+      "Esperar certeza completa antes de tomar qualquer medida.",
+      "Delegar tudo sem registrar decisões para reduzir exposição."
+    ],
+    "answer_index": 1,
+    "explanation": "A sequência prioriza proteção e continuidade, usa escalonamento responsável, comunica o necessário e transforma a experiência em melhoria sem antecipar culpa."
+  },
+  "course_id": "curso-09",
+  "course_title": "Governança, Riscos e Ética Gerencial"
+}

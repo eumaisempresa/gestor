@@ -1,0 +1,21 @@
+{
+  "number": 4,
+  "title": "Rituais de acompanhamento",
+  "outcome": "Definir uma cadência de acompanhamento proporcional ao trabalho, orientada por evidências, riscos e decisões necessárias.",
+  "lesson": "Cadência é o ritmo combinado para olhar o trabalho, não uma coleção automática de reuniões. Um ritual de acompanhamento deve ter propósito, participantes necessários, informação mínima e saída esperada. Escolha a frequência conforme a volatilidade e as dependências do trabalho, não por hábito. Antes do encontro, atualize o estado dos compromissos; durante, concentre a conversa em avanços relevantes, riscos, decisões e apoios. Assuntos que exigem análise longa podem gerar uma conversa específica, em vez de ocupar todo o ritual. O acompanhamento também pode ocorrer de forma assíncrona quando a informação é suficiente e a interação não acrescenta valor. Observe se o ritual ajuda a antecipar problemas ou apenas coleta relatos. Ajuste o formato quando ele deixar de apoiar a execução.",
+  "activity": "Em 30 a 45 minutos, desenhe uma cadência de duas semanas para uma frente de trabalho. Defina ritual, propósito, participantes, frequência, preparação, perguntas de acompanhamento e saída esperada. Inclua uma alternativa assíncrona para pelo menos uma atualização. Teste o desenho com a equipe em um ciclo e registre o que ajudou, o que foi excesso e o que ficou sem resposta.",
+  "book_prompt": "Registre: frente acompanhada; propósito do ritual; frequência; participantes essenciais; informação preparada; perguntas; decisões esperadas; canal assíncrono possível; sinais de que a cadência precisa ser ajustada.",
+  "quiz": {
+    "question": "Qual é uma característica de um ritual de acompanhamento útil?",
+    "options": [
+      "Reunir todas as pessoas da organização, independentemente do assunto.",
+      "Usar o mesmo roteiro e a mesma frequência para qualquer tipo de trabalho.",
+      "Orientar a conversa por evidências, riscos, decisões e apoios necessários.",
+      "Solicitar relatos detalhados de cada atividade, mesmo sem relação com decisões."
+    ],
+    "answer_index": 2,
+    "explanation": "Um ritual útil protege o tempo e a atenção ao concentrar o acompanhamento no que muda a execução: evidências, riscos, decisões e apoio."
+  },
+  "course_id": "curso-03",
+  "course_title": "Execução e Cadência Gerencial"
+}

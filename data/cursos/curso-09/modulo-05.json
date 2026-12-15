@@ -1,0 +1,21 @@
+{
+  "number": 5,
+  "title": "Dilemas éticos e conflitos de interesse",
+  "outcome": "Analisar dilemas éticos e conflitos de interesse com transparência, critérios e proteção contra retaliação ou favorecimento.",
+  "lesson": "Dilema ético surge quando valores, deveres ou interesses relevantes entram em tensão. Conflito de interesse não prova má conduta, mas pode comprometer ou aparentar comprometer a imparcialidade. Antes de agir, descreva os fatos sem acusações, identifique pessoas afetadas, deveres envolvidos, alternativas e consequências previsíveis. Pergunte se a decisão resistiria a uma explicação transparente, se trata pessoas em situação comparável de modo coerente e se existe influência indevida. Declare conflitos, afaste-se quando apropriado e busque orientação pelos canais confiáveis. Não prometa sigilo absoluto nem faça investigação para a qual não tenha competência. Registre o encaminhamento e proteja a dignidade das pessoas, evitando fofoca, retaliação e conclusões antecipadas.",
+  "activity": "Em 50 minutos, analise um caso hipotético em que uma pessoa gestora precisa escolher entre duas alternativas com interesses conflitantes. Registre fatos conhecidos, lacunas, afetados, valores em tensão, opções, salvaguardas, decisão provisória e canal de consulta. Peça a revisão de uma pessoa sem envolvimento no caso.",
+  "book_prompt": "Use um diário de decisão ética: fatos confirmados, suposições, conflito declarado, pessoas afetadas, alternativas, critérios, consulta realizada, salvaguardas e revisão posterior.",
+  "quiz": {
+    "question": "Diante de um possível conflito de interesse, qual é a resposta mais responsável?",
+    "options": [
+      "Ocultar o vínculo para evitar questionamentos sobre a decisão.",
+      "Decidir rapidamente e explicar apenas se alguém reclamar.",
+      "Declarar o conflito, avaliar afastamento ou salvaguardas e consultar o canal adequado.",
+      "Acusar publicamente a pessoa envolvida para demonstrar tolerância zero."
+    ],
+    "answer_index": 2,
+    "explanation": "A declaração e o encaminhamento transparente permitem avaliar imparcialidade e proteção. Salvaguardas ou afastamento devem considerar o contexto e a orientação aplicável."
+  },
+  "course_id": "curso-09",
+  "course_title": "Governança, Riscos e Ética Gerencial"
+}

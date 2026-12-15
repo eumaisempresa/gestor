@@ -1,0 +1,21 @@
+{
+  "number": 7,
+  "title": "Revisar decisões e aprender com resultados",
+  "outcome": "Acompanhar efeitos, comparar resultados com expectativas e transformar aprendizados em ajustes futuros.",
+  "lesson": "Uma decisão gerencial não termina quando é anunciada. Defina como acompanhar a execução, quais sinais observar, quando revisar e quem fará a verificação. Compare o resultado observado com o resultado esperado, sem confundir um desfecho desfavorável com incompetência automática. Pergunte quais premissas se confirmaram, quais não se confirmaram, que efeitos não previstos surgiram e o que estava sob controle. A revisão deve produzir uma ação: manter, ajustar, interromper, ampliar com cautela ou aprender para uma decisão futura. Registre o aprendizado junto da decisão original, para que outras pessoas não precisem reconstruir o raciocínio do zero.",
+  "activity": "Em 45 minutos, finalize um plano de revisão para a decisão dos módulos anteriores. Defina resultado esperado, sinais de acompanhamento, fonte de informação, responsável, data de revisão e possíveis respostas. Depois, simule um resultado diferente do esperado e escreva uma breve retrospectiva com uma premissa confirmada, uma não confirmada e um ajuste concreto.",
+  "book_prompt": "Registre: decisão original; expectativas; sinais; dados a observar; responsável; data; resultado observado; premissas confirmadas; surpresas; decisão de manter, ajustar ou interromper; aprendizado reutilizável.",
+  "quiz": {
+    "question": "Qual é uma finalidade adequada da revisão de uma decisão?",
+    "options": [
+      "Encontrar uma pessoa para culpar pelo resultado",
+      "Provar que a decisão original estava sempre correta",
+      "Comparar expectativas e resultados, ajustar o curso e registrar aprendizados",
+      "Evitar novas decisões até que toda incerteza desapareça"
+    ],
+    "answer_index": 2,
+    "explanation": "A revisão transforma resultados e surpresas em ajustes e aprendizado, sem reduzir a análise à culpa ou à defesa da escolha original."
+  },
+  "course_id": "curso-05",
+  "course_title": "Decisões Gerenciais e Resolução de Problemas"
+}

@@ -1,0 +1,21 @@
+{
+  "number": 5,
+  "title": "Definir direitos e responsáveis pela decisão",
+  "outcome": "Distribuir com clareza quem decide, quem recomenda, quem contribui, quem executa e quem precisa ser informado.",
+  "lesson": "Uma decisão pode falhar mesmo com boa análise quando ninguém sabe quem tem autoridade ou responsabilidade. Identifique a pessoa ou instância que decide, quem recomenda, quem oferece informação, quem executa e quem precisa ser consultado ou informado. Diferencie participação de poder de decisão: ouvir alguém não significa transferir a decisão, e decidir não elimina a responsabilidade de explicar o caminho. Combine também o prazo, o nível de autonomia, os limites para escalonamento e como conflitos serão tratados. Se a autoridade não estiver clara, não presuma; confirme com a governança aplicável ao contexto.",
+  "activity": "Em 30 minutos, aplique a uma decisão uma tabela de papéis: decide, recomenda, contribui, executa e é informado. Escreva uma frase de autoridade e outra de responsabilidade para cada papel. Faça uma conversa curta com as pessoas envolvidas, identifique duas ambiguidades e registre como serão resolvidas ou escaladas.",
+  "book_prompt": "Registre: decisão; autoridade final; recomendação; contribuições necessárias; execução; pessoas a informar; prazo; limites de autonomia; regra de escalonamento; confirmação de entendimento.",
+  "quiz": {
+    "question": "Por que é importante diferenciar quem contribui de quem decide?",
+    "options": [
+      "Para impedir que qualquer pessoa ofereça informação",
+      "Para tornar explícitos autoridade, participação e responsabilidade pelo resultado",
+      "Para concentrar todas as tarefas na pessoa gestora",
+      "Para substituir a comunicação por uma tabela"
+    ],
+    "answer_index": 1,
+    "explanation": "A distinção evita expectativas conflitantes e deixa claro como a contribuição se relaciona com a autoridade final."
+  },
+  "course_id": "curso-05",
+  "course_title": "Decisões Gerenciais e Resolução de Problemas"
+}

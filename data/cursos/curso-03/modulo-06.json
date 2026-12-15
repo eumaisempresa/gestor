@@ -1,0 +1,21 @@
+{
+  "number": 6,
+  "title": "Reuniões gerenciais úteis",
+  "outcome": "Planejar e conduzir reuniões que produzam entendimento, decisões e próximos passos, sem substituir o trabalho assíncrono.",
+  "lesson": "Uma reunião gerencial é útil quando a interação entre pessoas produz algo que uma atualização isolada não produziria. Antes de convocar, esclareça a finalidade: decidir, alinhar uma interface, tratar um risco ou aprender com uma situação. Convide apenas quem precisa contribuir ou ser afetado pela decisão, compartilhando contexto previamente. Durante o encontro, separe fatos observados, interpretações e escolhas possíveis. Evite transformar cada participante em relator de atividades. Ao final, confirme decisões, responsáveis, prazos e pontos que ficaram pendentes. Registre também discordâncias relevantes quando elas alterarem a execução. Se o tema não exigir conversa, use um canal assíncrono. Reuniões inclusivas deixam espaço para diferentes formas de participação, não confundem rapidez com interrupção e permitem que dúvidas sejam feitas sem constrangimento. O formato deve servir ao objetivo, não ao hábito.",
+  "activity": "Em 30 a 45 minutos, revise uma reunião recorrente. Escreva seu propósito em uma frase, elimine um item que poderia ser assíncrono, envie uma pauta com contexto e defina três saídas esperadas. Conduza a próxima edição registrando decisões, responsáveis e prazos. Depois, peça uma avaliação breve: o que ajudou a decidir, o que poderia ser retirado e qual questão ficou sem tratamento.",
+  "book_prompt": "Registre: objetivo da reunião; decisão ou alinhamento esperado; participantes essenciais; contexto enviado; pauta; decisões; responsáveis; prazos; pendências; item que pode migrar para o assíncrono.",
+  "quiz": {
+    "question": "Quando uma reunião gerencial é especialmente justificável?",
+    "options": [
+      "Quando existe qualquer atualização, mesmo que ninguém precise interagir.",
+      "Quando a conversa precisa produzir decisão, alinhamento ou tratamento de risco.",
+      "Quando a pauta ainda não está clara, para descobri-la durante o encontro.",
+      "Quando todas as pessoas devem relatar suas atividades em detalhes."
+    ],
+    "answer_index": 1,
+    "explanation": "A reunião se justifica quando a interação agrega valor para decidir, alinhar ou tratar um risco; atualizações simples podem ser assíncronas."
+  },
+  "course_id": "curso-03",
+  "course_title": "Execução e Cadência Gerencial"
+}

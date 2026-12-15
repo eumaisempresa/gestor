@@ -1,0 +1,21 @@
+{
+  "number": 4,
+  "title": "Sinais antecedentes e resultados observados",
+  "outcome": "Distinguir sinais que antecipam possíveis mudanças de resultados já observados, combinando ambos sem tratá-los como prova isolada.",
+  "lesson": "Sinais antecedentes são observações que podem indicar uma mudança futura, como adesão a uma prática, pendências acumuladas, solicitações de apoio ou estabilidade de um fluxo. Resultados observados mostram o que já aconteceu, como uma entrega concluída, uma mudança percebida ou uma consequência registrada. O antecedente pode variar sem produzir o resultado esperado; o resultado pode mudar por causas externas. Por isso, use os dois em conjunto e declare o intervalo entre sinal e resultado. Observe tendências, exceções e diferenças entre grupos ou contextos, respeitando a qualidade dos dados. Um sinal deve acionar uma pergunta ou experimento de acompanhamento, não uma conclusão automática. A interpretação melhora quando quem vive o trabalho explica o que o indicador não captura.",
+  "activity": "Em 30 a 50 minutos, escolha uma iniciativa e identifique dois sinais antecedentes e dois resultados observados. Para cada item, descreva o intervalo esperado, a fonte, a decisão que pode apoiar e uma explicação alternativa. Monte uma tabela simples e conduza uma conversa de 15 minutos com alguém da execução para revisar se os sinais são observáveis e não apenas opiniões. O produto é a tabela revisada com pelo menos uma pergunta de acompanhamento por sinal.",
+  "book_prompt": "Mantenha um registro com sinal antecedente, resultado observado relacionado, intervalo esperado, fonte, tendência, explicações alternativas, perguntas para a equipe e decisão de acompanhamento.",
+  "quiz": {
+    "question": "Como um sinal antecedente deve ser usado?",
+    "options": [
+      "Como prova suficiente de que o resultado futuro ocorrerá.",
+      "Como uma pista para investigar e acompanhar, em conjunto com resultados e contexto.",
+      "Como substituto permanente de qualquer resultado observado.",
+      "Como base para comparar indivíduos sem considerar condições."
+    ],
+    "answer_index": 1,
+    "explanation": "Um sinal antecedente é uma pista, não uma garantia. A leitura responsável combina acompanhamento, resultado observado e contexto antes de decidir."
+  },
+  "course_id": "curso-04",
+  "course_title": "Desempenho e Resultados"
+}

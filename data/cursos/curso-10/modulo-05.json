@@ -1,0 +1,21 @@
+{
+  "number": 5,
+  "title": "Criar acompanhamento e indicadores",
+  "outcome": "Estabelecer uma cadência de acompanhamento com indicadores úteis para aprender, decidir e corrigir o plano durante os 90 dias.",
+  "lesson": "Acompanhamento não é fiscalização permanente; é um mecanismo para saber se o plano continua coerente e para decidir cedo. Combine sinais de execução, resultado e contexto. Um indicador deve ter nome compreensível, definição, fonte ou forma de observação, periodicidade, responsável pela atualização e uso previsto. Nem tudo precisa virar número: evidências qualitativas, decisões tomadas, relatos estruturados e verificação de entregas também podem ser adequados. Evite medir apenas o que é fácil ou criar tantos sinais que ninguém os utiliza. Para cada indicador, defina o que faria a equipe investigar, manter a direção ou ajustar a prioridade. Se não houver dado confiável, registre a limitação e escolha uma forma simples de construir evidência sem inventar precisão.",
+  "activity": "Em 30 a 45 minutos, escolha de quatro a seis sinais para o plano: pelo menos um de resultado, um de execução e um de contexto ou risco. Para cada sinal, registre definição, fonte, frequência, responsável, interpretação possível e ação diante de mudança. Faça uma simulação de reunião de acompanhamento usando informações disponíveis, inclusive lacunas. Como avaliação formativa, confirme se cada sinal poderia levar a uma decisão; elimine os que não orientarem nenhuma ação.",
+  "book_prompt": "Mantenha um painel de ciclo com sinal, definição, fonte, data, leitura, decisão, responsável e próxima verificação. Registre também limites de confiabilidade e mudanças na interpretação.",
+  "quiz": {
+    "question": "Qual característica torna um indicador útil para a gestão do ciclo?",
+    "options": [
+      "Ser complexo o bastante para parecer abrangente.",
+      "Ser usado apenas no encerramento para avaliar culpabilidade.",
+      "Ter definição, fonte, frequência, responsável e relação com uma decisão.",
+      "Ser sempre numérico e comparável com qualquer outro contexto."
+    ],
+    "answer_index": 2,
+    "explanation": "Um indicador apoia a gestão quando sua leitura é compreensível, possível de atualizar e ligada a uma decisão. Nem todo indicador precisa ser numérico, e a comparação depende do contexto."
+  },
+  "course_id": "curso-10",
+  "course_title": "Resultados Sustentáveis e Integração Gerencial"
+}

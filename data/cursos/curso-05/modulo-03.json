@@ -1,0 +1,21 @@
+{
+  "number": 3,
+  "title": "Formular o problema sem pular à solução",
+  "outcome": "Escrever um problema acionável, observável e livre de solução embutida.",
+  "lesson": "Um problema bem formulado descreve uma diferença relevante entre a situação atual e a desejada, sem culpar pessoas nem prescrever uma resposta. Inclua quem é afetado, em qual contexto a diferença aparece e por que ela importa para o trabalho. Evite frases como “precisamos de uma nova ferramenta” quando a necessidade real ainda não foi examinada. Pergunte que resultado está comprometido e que sinais permitem reconhecer o problema. Uma formulação útil é específica o bastante para orientar a investigação, mas aberta o bastante para permitir alternativas. Se houver várias causas possíveis, trate-as como hipóteses a testar, não como diagnóstico encerrado.",
+  "activity": "Em 40 minutos, transforme uma queixa genérica em três versões de problema. Para cada versão, escreva situação atual, situação desejada, afetados, evidências, impacto e hipóteses de causa. Retire palavras que já indiquem uma solução. Compartilhe a melhor versão e peça que alguém identifique se ela contém culpa, causa não verificada ou solução disfarçada; revise com base no retorno.",
+  "book_prompt": "Complete: atualmente...; desejamos...; a diferença importa porque...; são afetadas...; sabemos disso por...; ainda precisamos entender...; uma formulação sem solução embutida é....",
+  "quiz": {
+    "question": "Qual formulação evita pular diretamente para uma solução?",
+    "options": [
+      "Comprar uma plataforma para resolver todos os atrasos",
+      "Treinar a equipe imediatamente para eliminar a dificuldade",
+      "A comunicação entre as etapas não está consistente, gerando retrabalho observado em situações específicas",
+      "Trocar a pessoa responsável pela atividade"
+    ],
+    "answer_index": 2,
+    "explanation": "A alternativa descreve uma diferença observável e seu impacto sem determinar antecipadamente qual solução será usada."
+  },
+  "course_id": "curso-05",
+  "course_title": "Decisões Gerenciais e Resolução de Problemas"
+}

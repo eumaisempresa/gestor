@@ -1,0 +1,21 @@
+{
+  "number": 1,
+  "title": "Diagnóstico gerencial integrado",
+  "outcome": "Mapear a situação atual de uma equipe, área ou iniciativa, conectando direção, execução, pessoas, desempenho e riscos sem confundir fatos, percepções e hipóteses.",
+  "lesson": "Um diagnóstico gerencial integrado começa pela situação concreta: o que está sob responsabilidade da equipe, o que precisa acontecer e o que hoje facilita ou dificulta o trabalho. Observe cinco dimensões: direção, execução, pessoas, desempenho e riscos. Registre fatos disponíveis, percepções de quem participa e hipóteses que ainda precisam de confirmação. Evite procurar um culpado ou começar por uma solução. O diagnóstico deve revelar relações: uma prioridade pouco clara pode afetar decisões; uma dependência não tratada pode comprometer prazos; um indicador mal definido pode esconder esforço sem resultado. O objetivo não é produzir um relatório extenso, mas uma leitura compartilhada que ajude a escolher o próximo ciclo de gestão.",
+  "activity": "Em 30 a 45 minutos, escolha uma equipe, área ou iniciativa existente. Preencha uma matriz com as cinco dimensões: registre até três fatos observáveis, até duas percepções e até duas hipóteses por dimensão. Marque cada item como confirmado, a confirmar ou desconhecido. Ao final, escreva três conexões entre dimensões e uma pergunta que precisa ser respondida antes de definir prioridades. Como avaliação formativa, verifique se cada afirmação foi classificada e se as conexões explicam uma relação de gestão, não apenas uma lista de problemas.",
+  "book_prompt": "Registre no diário gerencial: contexto analisado, cinco dimensões, fatos, percepções, hipóteses, conexões encontradas, perguntas em aberto e a decisão que o diagnóstico deverá apoiar.",
+  "quiz": {
+    "question": "Qual prática torna um diagnóstico gerencial mais útil para iniciar um plano de 90 dias?",
+    "options": [
+      "Listar todas as dificuldades percebidas e escolher a mais grave sem confirmar informações.",
+      "Separar fatos, percepções e hipóteses e relacioná-los às dimensões de gestão.",
+      "Começar pela solução mais conhecida e adaptar o diagnóstico a ela.",
+      "Usar somente indicadores numéricos para evitar interpretações diferentes."
+    ],
+    "answer_index": 1,
+    "explanation": "Separar fatos, percepções e hipóteses melhora a qualidade da leitura e mostra o que ainda precisa ser confirmado. Relacionar as dimensões evita tratar um problema isolado como se explicasse todo o sistema gerencial."
+  },
+  "course_id": "curso-10",
+  "course_title": "Resultados Sustentáveis e Integração Gerencial"
+}

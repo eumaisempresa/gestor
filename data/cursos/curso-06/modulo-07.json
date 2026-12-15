@@ -1,0 +1,21 @@
+{
+  "number": 7,
+  "title": "Plano de crescimento como líder",
+  "outcome": "Transformar aprendizados do curso em um plano de crescimento com comportamento-alvo, experimentos, evidências e revisão.",
+  "lesson": "Crescimento de liderança acontece quando reflexão vira prática observável e revisão honesta. Escolha uma capacidade que faça sentido para seu papel atual, não uma lista extensa de qualidades abstratas. Descreva o comportamento que você quer praticar, em que situações ele aparecerá, que apoio precisa e que sinais indicarão avanço. Um experimento pode ser pequeno: fazer uma pergunta antes de decidir, adaptar o nível de direção, oferecer feedback específico ou revisar um acordo. Combine como recolher evidências sem transformar pessoas em avaliadoras permanentes: notas de reunião, acordos cumpridos, retorno voluntário e sua própria observação podem ajudar. Revise o plano, reconheça avanços, ajuste a hipótese e escolha o próximo ciclo. O plano orienta aprendizagem; não promete resultado automático.",
+  "activity": "Monte um plano de 30 dias com uma capacidade prioritária, dois comportamentos observáveis, três situações de prática, um apoio necessário, uma evidência de aprendizagem e uma data de revisão. Compartilhe o plano com uma pessoa de confiança e peça uma pergunta de acompanhamento, não uma nota. Ao final do período, compare intenção e prática, registre o que mudou e decida se mantém, ajusta ou substitui o experimento.",
+  "book_prompt": "No Book, consolide: minha capacidade prioritária; comportamentos observáveis; contexto de prática; apoios e limites; evidências reunidas; feedback recebido; aprendizados; e decisão para o próximo ciclo.",
+  "quiz": {
+    "question": "O que torna um plano de crescimento gerencial verificável?",
+    "options": [
+      "Uma lista ampla de traços desejáveis",
+      "Uma promessa de nunca cometer erros",
+      "Comportamentos observáveis, situações de prática, evidências e revisão",
+      "Uma avaliação definitiva feita por uma única pessoa"
+    ],
+    "answer_index": 2,
+    "explanation": "Um plano verificável liga capacidade a comportamentos, contexto, evidências e revisão. Isso apoia aprendizagem sem reduzir liderança a uma nota ou promessa."
+  },
+  "course_id": "curso-06",
+  "course_title": "Liderança, Perfil e Autoconhecimento"
+}

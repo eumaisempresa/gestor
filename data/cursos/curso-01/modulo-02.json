@@ -1,0 +1,21 @@
+{
+  "number": 2,
+  "title": "Mandato, autoridade e prestação de contas",
+  "outcome": "Descrever o mandato recebido, as fontes de autoridade e as responsabilidades de prestação de contas sem confundir posição, influência e poder pessoal.",
+  "lesson": "Mandato é o conjunto de resultados, decisões e responsabilidades que a organização espera que uma pessoa conduza. Autoridade é a permissão, formal ou acordada, para agir dentro de determinados limites. Prestação de contas é tornar decisões, andamento, riscos e resultados legíveis para quem precisa acompanhar ou decidir. Esses elementos se relacionam, mas não são iguais: alguém pode ter conhecimento e influência sem ter autoridade formal; também pode ter autoridade para decidir, mas precisar consultar outras pessoas. Um mandato claro responde: pelo quê sou responsável, sobre o que posso decidir, a quem devo informar e quando devo pedir apoio? Como estruturas variam, confirme essas respostas com a liderança e registre exemplos concretos, evitando interpretar silêncio como autorização.",
+  "activity": "Em 40 minutos, elabore uma ficha de mandato para uma frente real de trabalho. Preencha: propósito, resultados esperados, decisões sob sua responsabilidade, decisões que exigem consulta, pessoas a quem você presta contas, informações que deve comunicar e sinais que indicam necessidade de escalonamento. Marque com “confirmar” qualquer item baseado em suposição e transforme os três principais em perguntas para sua liderança.",
+  "book_prompt": "Mantenha um registro reutilizável chamado “Ficha de mandato”. Revise-o quando houver mudança de escopo, liderança, equipe, prioridade ou risco. Para cada atualização, anote a data, o que mudou, quem confirmou e qual impacto prático isso tem nas suas decisões.",
+  "quiz": {
+    "question": "Qual afirmação diferencia melhor mandato, autoridade e prestação de contas?",
+    "options": [
+      "Mandato é o título; autoridade é a personalidade; prestação de contas é a opinião da equipe.",
+      "Mandato define o que se espera conduzir; autoridade delimita o que pode ser decidido; prestação de contas torna o trabalho e as decisões acompanháveis.",
+      "Autoridade e mandato são sempre idênticos, independentemente do contexto.",
+      "Prestação de contas só ocorre quando um resultado dá errado."
+    ],
+    "answer_index": 1,
+    "explanation": "A alternativa correta separa expectativa de responsabilidade, permissão para decidir e transparência sobre o trabalho. Os três conceitos podem se apoiar, mas não são sinônimos e precisam ser confirmados no contexto específico."
+  },
+  "course_id": "curso-01",
+  "course_title": "Papel e Mandato do Gestor"
+}

@@ -1,0 +1,312 @@
+{
+  "number": 1,
+  "title": "Autoconhecimento e mapa educativo de preferências",
+  "outcome": "Reconhecer tendências pessoais de liderança e escolher uma preferência de desenvolvimento sem tratar o resultado como diagnóstico ou identidade fixa.",
+  "lesson": "Autoconhecimento gerencial começa pela observação: como você decide, comunica, reage a incertezas e se relaciona com o ritmo da equipe? O mapa deste módulo usa quatro tendências educativas — Direção, Influência, Estabilidade e Critério/Conformidade — para organizar hipóteses de preferência. É uma reflexão inspirada no DISC, não um teste psicométrico, diagnóstico, previsão de desempenho ou instrumento de seleção. Nenhuma tendência é melhor que outra. Uma pessoa pode variar conforme a situação, o papel, a experiência e o estado do dia. O valor está em comparar seu resultado descritivo com exemplos reais, ouvir percepções de pessoas de confiança e escolher um comportamento para experimentar. Guarde no Book o que aprendeu sobre si e o que ainda precisa investigar.",
+  "activity": "Reserve 25 minutos para responder ao mapa de preferências do módulo 1 sem buscar a resposta ideal. Depois, anote três situações recentes: uma em que tomou a frente, uma em que priorizou vínculo e uma em que buscou estabilidade ou precisão. Para cada situação, registre qual tendência apareceu, que efeito observável produziu e que alternativa você gostaria de testar. Finalize escolhendo uma pergunta para conversar com uma pessoa de confiança, sem pedir que ela rotule você.",
+  "book_prompt": "No Book, registre: minhas preferências percebidas; situações que podem alterar meu modo de liderar; forças que quero preservar; um cuidado que quero observar; e a pergunta de desenvolvimento que levarei para a próxima conversa de equipe.",
+  "quiz": {
+    "question": "Qual é o uso mais adequado do mapa educativo de preferências?",
+    "options": [
+      "Classificar quem é ou não é líder",
+      "Prever o desempenho futuro de uma pessoa",
+      "Gerar hipóteses de reflexão e orientar experimentos comportamentais",
+      "Selecionar pessoas para uma função com base no resultado"
+    ],
+    "answer_index": 2,
+    "explanation": "A alternativa correta trata o mapa como apoio à reflexão e à aprendizagem. Ele não é psicométrico, não diagnostica, não prevê desempenho e não deve ser usado para seleção."
+  },
+  "leadership_profile_tool": {
+    "title": "Mapa educativo de preferências de liderança",
+    "intro": "Responda pensando em como você tende a agir em situações de liderança. Não há resposta certa ou errada: escolha a opção que mais se aproxima de você hoje. Este é um exercício de reflexão educativa inspirado no DISC, não um teste psicométrico, diagnóstico, previsão de desempenho ou instrumento de seleção.",
+    "scale_labels": [
+      "Direção",
+      "Influência",
+      "Estabilidade",
+      "Critério/Conformidade"
+    ],
+    "questions": [
+      {
+        "prompt": "Quando uma decisão precisa avançar, eu tendo a:",
+        "options": [
+          {
+            "text": "Definir um caminho e um próximo passo",
+            "style": "Direção"
+          },
+          {
+            "text": "Mobilizar as pessoas pela conversa",
+            "style": "Influência"
+          },
+          {
+            "text": "Criar espaço para ouvir e organizar o ritmo",
+            "style": "Estabilidade"
+          },
+          {
+            "text": "Verificar informações, critérios e riscos",
+            "style": "Critério/Conformidade"
+          }
+        ]
+      },
+      {
+        "prompt": "Em uma reunião, costumo contribuir primeiro com:",
+        "options": [
+          {
+            "text": "Uma proposta objetiva",
+            "style": "Direção"
+          },
+          {
+            "text": "Uma conexão entre pessoas e ideias",
+            "style": "Influência"
+          },
+          {
+            "text": "Uma pergunta sobre como o grupo está acompanhando",
+            "style": "Estabilidade"
+          },
+          {
+            "text": "Uma checagem de fatos ou combinados",
+            "style": "Critério/Conformidade"
+          }
+        ]
+      },
+      {
+        "prompt": "Diante de uma mudança inesperada, minha reação inicial tende a ser:",
+        "options": [
+          {
+            "text": "Agir rapidamente para reduzir a inércia",
+            "style": "Direção"
+          },
+          {
+            "text": "Explicar o sentido e envolver as pessoas",
+            "style": "Influência"
+          },
+          {
+            "text": "Ajudar o grupo a processar a mudança",
+            "style": "Estabilidade"
+          },
+          {
+            "text": "Entender requisitos, impactos e critérios",
+            "style": "Critério/Conformidade"
+          }
+        ]
+      },
+      {
+        "prompt": "Quando delego uma tarefa, valorizo especialmente:",
+        "options": [
+          {
+            "text": "Autonomia com um resultado claro",
+            "style": "Direção"
+          },
+          {
+            "text": "Entusiasmo e alinhamento da pessoa",
+            "style": "Influência"
+          },
+          {
+            "text": "Apoio, previsibilidade e espaço para dúvidas",
+            "style": "Estabilidade"
+          },
+          {
+            "text": "Critérios, limites e qualidade esperada",
+            "style": "Critério/Conformidade"
+          }
+        ]
+      },
+      {
+        "prompt": "Quando preciso influenciar uma decisão, eu:",
+        "options": [
+          {
+            "text": "Apresento uma recomendação direta",
+            "style": "Direção"
+          },
+          {
+            "text": "Uso narrativa, diálogo e energia de grupo",
+            "style": "Influência"
+          },
+          {
+            "text": "Construo confiança e consenso possível",
+            "style": "Estabilidade"
+          },
+          {
+            "text": "Organizo evidências e condições de decisão",
+            "style": "Critério/Conformidade"
+          }
+        ]
+      },
+      {
+        "prompt": "Em um conflito de prioridades, procuro primeiro:",
+        "options": [
+          {
+            "text": "Escolher o que deve avançar agora",
+            "style": "Direção"
+          },
+          {
+            "text": "Criar uma conversa que reconecte os envolvidos",
+            "style": "Influência"
+          },
+          {
+            "text": "Reduzir a tensão e preservar a colaboração",
+            "style": "Estabilidade"
+          },
+          {
+            "text": "Clarificar critérios e dependências",
+            "style": "Critério/Conformidade"
+          }
+        ]
+      },
+      {
+        "prompt": "Meu modo de acompanhar uma entrega tende a ser:",
+        "options": [
+          {
+            "text": "Focado em marcos e avanço",
+            "style": "Direção"
+          },
+          {
+            "text": "Focado em energia e comunicação",
+            "style": "Influência"
+          },
+          {
+            "text": "Focado em cadência e suporte",
+            "style": "Estabilidade"
+          },
+          {
+            "text": "Focado em critérios e consistência",
+            "style": "Critério/Conformidade"
+          }
+        ]
+      },
+      {
+        "prompt": "Quando alguém traz uma ideia nova, eu tendo a:",
+        "options": [
+          {
+            "text": "Perguntar qual é o próximo teste",
+            "style": "Direção"
+          },
+          {
+            "text": "Explorar como comunicar e mobilizar a ideia",
+            "style": "Influência"
+          },
+          {
+            "text": "Perguntar quem será afetado e como apoiar",
+            "style": "Estabilidade"
+          },
+          {
+            "text": "Examinar premissas e condições de qualidade",
+            "style": "Critério/Conformidade"
+          }
+        ]
+      },
+      {
+        "prompt": "Em uma conversa individual, sou mais propenso a:",
+        "options": [
+          {
+            "text": "Ir direto ao ponto e combinar ação",
+            "style": "Direção"
+          },
+          {
+            "text": "Criar conexão e abrir possibilidades",
+            "style": "Influência"
+          },
+          {
+            "text": "Dar tempo para a pessoa elaborar",
+            "style": "Estabilidade"
+          },
+          {
+            "text": "Fazer perguntas precisas e organizar fatos",
+            "style": "Critério/Conformidade"
+          }
+        ]
+      },
+      {
+        "prompt": "Quando percebo um problema recorrente, minha tendência é:",
+        "options": [
+          {
+            "text": "Intervir e definir uma mudança",
+            "style": "Direção"
+          },
+          {
+            "text": "Conversar para gerar compromisso",
+            "style": "Influência"
+          },
+          {
+            "text": "Investigar a experiência das pessoas envolvidas",
+            "style": "Estabilidade"
+          },
+          {
+            "text": "Mapear causas, padrões e critérios",
+            "style": "Critério/Conformidade"
+          }
+        ]
+      },
+      {
+        "prompt": "Uma liderança que me ajuda costuma oferecer:",
+        "options": [
+          {
+            "text": "Desafio e clareza de responsabilidade",
+            "style": "Direção"
+          },
+          {
+            "text": "Visão, estímulo e troca aberta",
+            "style": "Influência"
+          },
+          {
+            "text": "Confiança, estabilidade e disponibilidade",
+            "style": "Estabilidade"
+          },
+          {
+            "text": "Contexto, critérios e coerência",
+            "style": "Critério/Conformidade"
+          }
+        ]
+      },
+      {
+        "prompt": "Para crescer como líder, quero praticar mais:",
+        "options": [
+          {
+            "text": "Decidir e priorizar com responsabilidade",
+            "style": "Direção"
+          },
+          {
+            "text": "Influenciar sem depender de autoridade",
+            "style": "Influência"
+          },
+          {
+            "text": "Sustentar escuta e segurança nas relações",
+            "style": "Estabilidade"
+          },
+          {
+            "text": "Equilibrar análise com ação suficiente",
+            "style": "Critério/Conformidade"
+          }
+        ]
+      }
+    ],
+    "four_interpretations": [
+      {
+        "style": "Direção",
+        "strengths": "Pode favorecer clareza, priorização, iniciativa e mobilização para a ação.",
+        "watch_out": "Observar se velocidade, objetividade ou cobrança reduzem escuta, participação ou aprendizagem.",
+        "growth_question": "Que pergunta posso fazer antes de definir o caminho?"
+      },
+      {
+        "style": "Influência",
+        "strengths": "Pode favorecer conexão, comunicação, entusiasmo e construção de adesão.",
+        "watch_out": "Observar se energia ou persuasão ocupam espaço demais e deixam critérios ou pessoas sem voz.",
+        "growth_question": "Como transformo uma boa conversa em um acordo observável?"
+      },
+      {
+        "style": "Estabilidade",
+        "strengths": "Pode favorecer confiança, escuta, continuidade, cuidado e colaboração.",
+        "watch_out": "Observar se busca de harmonia adia decisões, limites ou conversas necessárias.",
+        "growth_question": "Que clareza posso oferecer sem perder o cuidado com o ritmo das pessoas?"
+      },
+      {
+        "style": "Critério/Conformidade",
+        "strengths": "Pode favorecer qualidade, consistência, análise, precisão e decisões responsáveis.",
+        "watch_out": "Observar se análise ou exigência de certeza retarda a ação ou dificulta experimentos.",
+        "growth_question": "Qual é o nível de precisão suficiente para avançar e aprender?"
+      }
+    ],
+    "result_note": "Some apenas suas preferências escolhidas para obter uma descrição de tendências, sem nota de bom ou mau líder. O resultado é educativo e contextual: tendências podem mudar conforme a situação, o papel e o estado do momento. Esta reflexão inspirada no DISC não é teste psicométrico, diagnóstico, previsão de desempenho nem instrumento de seleção. Não essencialize a pessoa pelo resultado; compare-o com experiências observáveis, converse com cuidado e guarde sua reflexão no Book."
+  },
+  "course_id": "curso-06",
+  "course_title": "Liderança, Perfil e Autoconhecimento"
+}

@@ -1,0 +1,22 @@
+{
+  "number": 2,
+  "title": "Traduzir intenção em resultados",
+  "outcome": "Converter uma intenção ampla em resultados observáveis, compreensíveis e compatíveis com o contexto da equipe.",
+  "lesson": "Traduzir intenção é tornar explícita a mudança esperada, sem reduzir a direção a uma atividade. Um resultado descreve uma condição que deve existir ou melhorar para alguém: uma entrega mais previsível, uma decisão mais clara ou um serviço mais acessível, por exemplo. Para formulá-lo, indique quem é afetado, o que mudará e como será possível reconhecer a mudança. Evite verbos vagos como apoiar ou acompanhar quando não houver uma condição observável associada. Também evite inventar metas ou evidências: quando a organização ainda não definiu medida, registre uma pergunta de confirmação. Um bom resultado ajuda pessoas de áreas diferentes a entenderem o mesmo propósito sem exigir que executem as mesmas tarefas.",
+  "activity": "Em 40 minutos, selecione uma intenção do módulo 1 e produza três versões de resultado. Para cada versão, escreva: público afetado, mudança esperada, evidência possível e dependências. Peça a duas pessoas de funções diferentes que expliquem o que entenderam; revise a formulação se as interpretações divergirem.",
+  "book_prompt": "Use este modelo reutilizável: ‘Para [público], queremos [mudança observável], reconhecida por [evidência disponível ou a confirmar], considerando [dependências e limites]’. Guarde também versões descartadas e o motivo da escolha.",
+  "quiz": {
+    "question": "O que caracteriza melhor um resultado bem traduzido?",
+    "options": [
+      "Uma lista extensa de tarefas da equipe",
+      "Uma condição de mudança observável para pessoas afetadas",
+      "Uma meta numérica criada sem fonte",
+      "Uma descrição genérica que serve para qualquer situação"
+    ],
+    "answer_index": 1,
+    "explanation": "O resultado descreve uma condição que deve mudar e pode ser reconhecida por evidências. Ele não é apenas tarefa, não deve conter números inventados e precisa manter relação com o contexto."
+  },
+  "formative_assessment": "Apresente um resultado traduzido para alguém de outra área. Se essa pessoa conseguir explicar quem muda, o que muda e como observar a mudança, o registro atende ao critério; caso contrário, revise-o.",
+  "course_id": "curso-02",
+  "course_title": "Direção e Prioridades"
+}

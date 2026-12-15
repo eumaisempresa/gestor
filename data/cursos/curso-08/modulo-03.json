@@ -1,0 +1,21 @@
+{
+  "number": 3,
+  "title": "Atores, influência e participação",
+  "outcome": "Definir quem precisa ser informado, ouvido, envolvido ou responsável em cada decisão da mudança.",
+  "lesson": "Participação não é convidar todas as pessoas para todas as decisões. É tornar explícito quem será afetado, quem tem conhecimento relevante, quem pode bloquear ou viabilizar uma etapa e quem responde por uma decisão. Mapeie atores por relação com a mudança, influência, interesse, proximidade do trabalho e necessidade de suporte. Depois, defina formas proporcionais de participação: informar, consultar, cocriar, testar, decidir ou apoiar. Diga o que está aberto à contribuição e o que já foi definido, explicando por quê. Isso evita a aparência de escuta simbólica. Inclua vozes menos visíveis e considere acessibilidade, horários e segurança para discordar. Participação responsável também registra como as contribuições foram consideradas e onde a decisão final permanece.",
+  "activity": "Em 45 minutos, faça um mapa de atores com pelo menos seis perfis. Para cada um, registre interesse, influência, conhecimento, possível preocupação, forma de participação e responsável pelo contato. Escolha uma decisão e escreva uma pergunta de consulta que possa realmente alterar o desenho. Termine definindo como você devolverá às pessoas o que foi incorporado ou não.",
+  "book_prompt": "Atualize um registro de participação: ator ou grupo, relação com a mudança, necessidade de informação, canal acessível, contribuição recebida, decisão relacionada, retorno dado e próximo contato.",
+  "quiz": {
+    "question": "O que caracteriza uma participação bem definida?",
+    "options": [
+      "Prometer que toda sugestão será adotada.",
+      "Convidar pessoas sem dizer qual decisão está em aberto.",
+      "Informar o papel de cada grupo, o espaço real de influência e como haverá retorno.",
+      "Limitar a participação a quem concorda com a mudança."
+    ],
+    "answer_index": 2,
+    "explanation": "Clareza sobre papéis, limites e retorno evita falsas expectativas e permite que a contribuição seja feita no momento e no nível adequados."
+  },
+  "course_id": "curso-08",
+  "course_title": "Liderança da Mudança"
+}

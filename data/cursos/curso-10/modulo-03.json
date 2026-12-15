@@ -1,0 +1,21 @@
+{
+  "number": 3,
+  "title": "Selecionar prioridades e limites",
+  "outcome": "Escolher poucas prioridades coerentes com o resultado e declarar limites, critérios de escolha e renúncias necessárias.",
+  "lesson": "Priorizar é escolher onde a atenção gerencial será concentrada e também declarar o que não será feito agora. Um bom conjunto de prioridades deriva do resultado e considera valor, urgência, dependências, capacidade disponível e riscos de não agir. Não é preciso criar uma fórmula universal; é preciso tornar os critérios explícitos e aplicá-los de modo consistente. Diferencie prioridade de preferência: uma prioridade tem conexão com o mandato e recebe proteção de tempo, decisões ou recursos. Limites evitam que o plano se expanda silenciosamente. Eles podem envolver escopo, prazo, nível de serviço, decisões reservadas ou condições para inclusão de novas demandas. Toda escolha deve permanecer revisável quando surgirem informações relevantes.",
+  "activity": "Em 30 a 50 minutos, liste de seis a dez demandas atuais e avalie cada uma com quatro perguntas: contribui para o resultado, é necessária neste ciclo, depende de outra decisão e qual é o risco de adiá-la? Selecione até três prioridades, registre duas não prioridades e escreva os critérios usados. Como avaliação formativa, teste cada prioridade perguntando qual decisão, entrega ou mudança ela protege; retire ou reformule as que não tiverem resposta clara.",
+  "book_prompt": "Registre a carteira do ciclo: prioridades, não prioridades, critérios, limites, dependências, capacidade assumida e gatilhos que poderiam justificar uma revisão.",
+  "quiz": {
+    "question": "O que caracteriza uma prioridade gerencial bem definida?",
+    "options": [
+      "É a demanda mais recente, independentemente do mandato.",
+      "É tudo aquilo que a equipe gostaria de realizar no período.",
+      "Tem vínculo com o resultado, critérios explícitos e proteção contra expansão contínua.",
+      "É uma lista fixa que não pode ser revisada em nenhuma circunstância."
+    ],
+    "answer_index": 2,
+    "explanation": "Uma prioridade precisa estar ligada ao resultado, ser escolhida com critérios compreensíveis e ter limites. Ela pode ser revisada com base em informações relevantes, sem perder a disciplina do ciclo."
+  },
+  "course_id": "curso-10",
+  "course_title": "Resultados Sustentáveis e Integração Gerencial"
+}

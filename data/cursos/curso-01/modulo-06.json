@@ -1,0 +1,21 @@
+{
+  "number": 6,
+  "title": "Conflitos de prioridade e escalonamento",
+  "outcome": "Analisar conflitos de prioridade, negociar escolhas explícitas e escalar decisões com contexto e pedido definido.",
+  "lesson": "Conflitos de prioridade aparecem quando demandas legítimas competem por tempo, atenção, capacidade ou dependências. O papel do gestor não é eliminar toda tensão, mas tornar a escolha explícita e responsável. Comece descrevendo as demandas, os resultados pretendidos, os prazos relevantes, as dependências e os riscos de adiar cada item. Em seguida, identifique o critério que deve orientar a escolha e quais compromissos precisam ser renegociados. Escalonar não é simplesmente passar o problema adiante: é levar contexto suficiente, alternativas consideradas, recomendação provisória e uma decisão ou apoio solicitado. Se a autoridade não estiver clara, diga isso. Registre a decisão, quem a tomou, o que muda e quando será revisada. Prioridades podem mudar; o importante é comunicar a mudança e seus efeitos.",
+  "activity": "Em 50 minutos, selecione um conflito de prioridade real ou simulado. Preencha um quadro com demandas, resultado esperado, prazo, dependências, risco do adiamento, opções e recomendação. Redija uma mensagem de escalonamento com quatro partes: contexto, conflito, proposta e decisão necessária. Depois, transforme a decisão em uma comunicação para as pessoas afetadas, incluindo o que deixa de ser prioridade.",
+  "book_prompt": "Use um “Registro de decisões e escalonamentos” com: situação, opções, critério, decisão, autoridade responsável, impactos, comunicação prevista e data de revisão. Evite registrar apenas a conclusão; preserve o raciocínio que poderá ser retomado.",
+  "quiz": {
+    "question": "O que caracteriza um escalonamento de qualidade?",
+    "options": [
+      "Enviar apenas a reclamação, sem contexto ou pedido.",
+      "Esperar até que o conflito se resolva sozinho.",
+      "Apresentar contexto, conflito, alternativas ou recomendação e explicitar a decisão ou apoio solicitado.",
+      "Escalonar toda diferença de opinião, mesmo sem impacto no trabalho."
+    ],
+    "answer_index": 2,
+    "explanation": "A alternativa correta permite que a pessoa responsável decida com contexto e torna claro qual apoio é necessário. Escalonar sem preparo, tarde demais ou por qualquer diferença reduz a qualidade e a autonomia do trabalho."
+  },
+  "course_id": "curso-01",
+  "course_title": "Papel e Mandato do Gestor"
+}

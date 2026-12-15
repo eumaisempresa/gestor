@@ -1,0 +1,21 @@
+{
+  "number": 6,
+  "title": "Dados, confidencialidade e uso responsável de tecnologia",
+  "outcome": "Tomar decisões gerenciais mais responsáveis sobre acesso, compartilhamento, retenção e uso de tecnologias.",
+  "lesson": "Dados de trabalho devem ser tratados conforme finalidade, necessidade, acesso autorizado e contexto. Antes de coletar ou compartilhar, pergunte: isso é necessário, quem precisa saber, por quanto tempo, como será protegido e qual dano pode ocorrer? Confidencialidade não significa esconder tudo; significa limitar acesso e uso ao propósito legítimo. Ao usar automação ou inteligência artificial, mantenha supervisão humana, verifique resultados, proteja informações sensíveis e informe limitações relevantes. Não insira dados restritos em ferramentas sem autorização. Registre decisões importantes e ofereça um caminho para contestação ou correção. Requisitos específicos podem variar por organização, setor e localidade; confirme políticas vigentes e busque orientação especializada quando necessário.",
+  "activity": "Em 40 minutos, faça um mapa de um fluxo de informação da equipe: origem, finalidade, acesso, compartilhamento, armazenamento, retenção e descarte. Identifique um acesso excessivo e uma dependência tecnológica. Proponha uma salvaguarda e defina quem deve confirmar sua adequação.",
+  "book_prompt": "Registre uma decisão de uso responsável de dados ou tecnologia com finalidade, necessidade, pessoas autorizadas, riscos, salvaguardas, limitações, revisão e canal para correção.",
+  "quiz": {
+    "question": "Qual prática é mais responsável ao usar uma ferramenta tecnológica para apoiar uma decisão gerencial?",
+    "options": [
+      "Aceitar o resultado automaticamente porque a ferramenta é imparcial.",
+      "Inserir todas as informações disponíveis para aumentar a precisão.",
+      "Manter supervisão humana, limitar dados, verificar resultados e considerar contestação.",
+      "Evitar qualquer registro para preservar flexibilidade e velocidade."
+    ],
+    "answer_index": 2,
+    "explanation": "Supervisão, minimização de dados, verificação e contestabilidade reduzem dependência indevida e tornam o uso tecnológico mais responsável e transparente."
+  },
+  "course_id": "curso-09",
+  "course_title": "Governança, Riscos e Ética Gerencial"
+}

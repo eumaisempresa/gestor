@@ -1,0 +1,21 @@
+{
+  "number": 1,
+  "title": "Enquadrar a decisão",
+  "outcome": "Delimitar uma decisão gerencial, seu propósito, prazo, contexto e critérios de qualidade.",
+  "lesson": "Uma decisão gerencial começa antes da escolha: começa quando se define o que precisa ser decidido. Enquadre a situação descrevendo o resultado pretendido, a decisão necessária, quem será afetado, o prazo e as restrições conhecidas. Diferencie uma decisão reversível de uma decisão difícil de desfazer e indique o nível de urgência sem dramatizar. Também explicite o que ficará fora do escopo, para evitar que a conversa se torne uma lista indefinida de problemas. Um bom enquadramento não antecipa a solução; ele cria um ponto comum de análise. Se o contexto depender de regras, recursos ou informações locais, registre a necessidade de confirmação antes de avançar.",
+  "activity": "Em 30 minutos, escolha uma decisão real ou simulada de sua equipe. Preencha um quadro com: decisão a tomar, resultado desejado, afetados, prazo, restrições, grau de reversibilidade, o que está fora do escopo e perguntas ainda abertas. Leia o quadro para uma pessoa colega e peça que ela diga, em uma frase, o que entendeu que será decidido. Ajuste o enquadramento quando a interpretação divergir.",
+  "book_prompt": "Registre uma decisão usando o modelo: situação; decisão necessária; resultado desejado; pessoas e áreas afetadas; prazo; restrições; reversibilidade; fora do escopo; perguntas abertas; próxima conversa.",
+  "quiz": {
+    "question": "Qual ação ajuda primeiro a enquadrar uma decisão?",
+    "options": [
+      "Escolher imediatamente a alternativa mais conhecida",
+      "Definir o que será decidido, com propósito, prazo e limites",
+      "Solicitar opiniões sem informar o tema da decisão",
+      "Registrar apenas a preferência da pessoa gestora"
+    ],
+    "answer_index": 1,
+    "explanation": "Definir objeto, propósito, prazo e limites cria uma base comum sem antecipar a solução."
+  },
+  "course_id": "curso-05",
+  "course_title": "Decisões Gerenciais e Resolução de Problemas"
+}

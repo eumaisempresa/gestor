@@ -1,0 +1,21 @@
+{
+  "number": 1,
+  "title": "Transição para o papel gerencial e identidade profissional",
+  "outcome": "Reconhecer as mudanças de responsabilidade na passagem para a gestão e formular uma identidade profissional coerente com o novo papel.",
+  "lesson": "Tornar-se gestor não é apenas receber um novo título. A mudança envolve responder pelo trabalho coletivo, criar condições para que outras pessoas realizem seu trabalho e tomar decisões que afetam prioridades, qualidade e relações. A identidade profissional precisa incluir essa responsabilidade sem apagar conhecimentos e valores construídos anteriormente. É comum haver tensão entre continuar sendo a pessoa especialista e passar a atuar como referência de direção, contexto e desenvolvimento. Uma transição cuidadosa começa distinguindo tarefas que agora precisam ser delegadas, decisões que precisam ser assumidas e comportamentos que precisam ser aprendidos. O papel será interpretado de modos diferentes conforme a organização, a equipe e o contexto; por isso, expectativas devem ser conversadas e confirmadas, não presumidas.",
+  "activity": "Em 30 minutos, faça um mapa de transição com três colunas: “eu fazia”, “agora preciso responder por” e “preciso aprender ou negociar”. Preencha ao menos cinco itens em cada coluna. Depois, escolha duas mudanças prioritárias e escreva uma frase observável para cada uma, começando por “No meu papel, as pessoas poderão perceber que eu...”. Compartilhe o mapa com uma pessoa de confiança ou use-o para preparar uma conversa com a liderança.",
+  "book_prompt": "Registre uma página com o título “Minha transição para a gestão”. Inclua: responsabilidades que assumo, hábitos que deixo de centralizar, valores que quero preservar, comportamentos que quero praticar e uma pergunta que preciso levar à liderança. Atualize o registro após cada conversa relevante.",
+  "quiz": {
+    "question": "Qual atitude melhor caracteriza uma transição consciente para o papel gerencial?",
+    "options": [
+      "Manter todas as tarefas anteriores para provar competência.",
+      "Esperar que a equipe descubra sozinha o que mudou.",
+      "Explicitar novas responsabilidades, negociar expectativas e desenvolver comportamentos adequados ao papel.",
+      "Evitar decisões até dominar completamente todos os assuntos técnicos."
+    ],
+    "answer_index": 2,
+    "explanation": "A alternativa correta reconhece que a transição combina responsabilidade, alinhamento de expectativas e aprendizagem. Manter tudo, esperar que os outros adivinhem ou adiar decisões tende a preservar a ambiguidade e não responde ao papel coletivo do gestor."
+  },
+  "course_id": "curso-01",
+  "course_title": "Papel e Mandato do Gestor"
+}

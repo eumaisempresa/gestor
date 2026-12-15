@@ -1,0 +1,22 @@
+{
+  "number": 3,
+  "title": "Selecionar poucas prioridades",
+  "outcome": "Escolher prioridades limitadas usando critérios explícitos, em vez de tratar toda demanda como igualmente urgente.",
+  "lesson": "Prioridade é uma escolha de atenção e capacidade, não apenas uma ordem em uma lista. Quando tudo é prioritário, a equipe recebe sinais conflitantes e perde clareza sobre o que proteger primeiro. Comece pelos resultados traduzidos e compare as opções com critérios explícitos, como contribuição para a direção, urgência contextual, dependências, risco de não agir e capacidade disponível. Os critérios não precisam ter pesos numéricos; o importante é que sejam compreensíveis e discutíveis. Limite o conjunto ao que pode receber atenção real no período e registre o que ficou fora. Uma prioridade precisa de dono de coordenação, horizonte de revisão e condição de mudança. Escolher pouco não elimina demandas; torna visível a ordem de decisão.",
+  "activity": "Em 45 minutos, reúna de quatro a oito possíveis prioridades ligadas aos resultados do módulo 2. Compare-as em uma matriz com três critérios escolhidos pelo grupo. Selecione um conjunto reduzido, registre duas renúncias e descreva qual sinal faria a equipe reabrir a decisão. Compartilhe a matriz com a liderança ou pares.",
+  "book_prompt": "Mantenha um registro de decisão com: opções consideradas, critérios, prioridade escolhida, itens não priorizados, capacidade pressuposta, responsável pela coordenação e data de revisão.",
+  "quiz": {
+    "question": "Qual é uma consequência de explicitar o que ficou fora das prioridades?",
+    "options": [
+      "Eliminar automaticamente todas as demandas restantes",
+      "Tornar visíveis as renúncias e reduzir sinais conflitantes",
+      "Garantir que nenhuma revisão futura seja necessária",
+      "Substituir a direção organizacional por uma lista local"
+    ],
+    "answer_index": 1,
+    "explanation": "Registrar o que ficou fora torna as escolhas compreensíveis e ajuda a administrar expectativas. Não elimina demandas, impede revisões nem substitui a direção mais ampla."
+  },
+  "formative_assessment": "Faça uma conversa de 20 minutos em que outra pessoa questione suas escolhas. Você conclui quando consegue explicar os critérios, as renúncias e o gatilho de revisão sem recorrer a ‘porque sempre fazemos assim’.",
+  "course_id": "curso-02",
+  "course_title": "Direção e Prioridades"
+}

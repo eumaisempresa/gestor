@@ -1,0 +1,21 @@
+{
+  "number": 6,
+  "title": "Registrar, comunicar e escalar",
+  "outcome": "Documentar decisões de modo rastreável, comunicar o necessário e escalar impedimentos na hora adequada.",
+  "lesson": "Registrar uma decisão transforma uma conversa em referência de trabalho. Anote a decisão tomada, o problema considerado, as evidências relevantes, as opções avaliadas, a justificativa, responsáveis, prazo, próximos passos e condições de revisão. Comunique de forma proporcional: cada público precisa saber o que muda, por que muda, quando e onde buscar orientação. Evite expor informações que não sejam necessárias. Escalar não é abandonar a responsabilidade; é levar ao nível adequado um impedimento, conflito de autoridade, risco ou dependência que ultrapassa a autonomia combinada. Ao escalar, leve contexto, alternativas consideradas, recomendação e decisão necessária.",
+  "activity": "Em 40 minutos, produza uma nota de decisão de uma página sobre o caso trabalhado. Escreva também duas mensagens: uma para as pessoas executoras e outra para uma instância de apoio ou decisão. Simule um impedimento e indique se ele deve ser resolvido no nível atual ou escalado, justificando com a regra de autonomia registrada.",
+  "book_prompt": "Use o registro: decisão; data; contexto; evidências; opções; justificativa; autoridade; responsáveis; comunicação; próximos passos; impedimentos; escalonamento; data de revisão.",
+  "quiz": {
+    "question": "O que deve acompanhar um escalonamento bem preparado?",
+    "options": [
+      "Apenas a afirmação de que a equipe não conseguiu resolver",
+      "Contexto, impedimento, alternativas consideradas e decisão necessária",
+      "Uma mensagem genérica enviada a todas as áreas",
+      "A transferência integral da responsabilidade para a instância superior"
+    ],
+    "answer_index": 1,
+    "explanation": "Esses elementos permitem que a instância adequada entenda o caso e decida ou desbloqueie o que excede a autonomia local."
+  },
+  "course_id": "curso-05",
+  "course_title": "Decisões Gerenciais e Resolução de Problemas"
+}

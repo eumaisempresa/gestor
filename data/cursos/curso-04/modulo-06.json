@@ -1,0 +1,21 @@
+{
+  "number": 6,
+  "title": "Agir diante de desvios",
+  "outcome": "Investigar desvios com proporcionalidade e escolher respostas ajustadas ao tipo de problema, sem saltar diretamente para culpabilização.",
+  "lesson": "Desvio é a diferença relevante entre o observado e uma referência, mas não explica sozinho por que ocorreu nem qual resposta cabe. Primeiro confirme definição, período, fonte e qualidade do dado. Depois descreva a magnitude e quem ou o que foi afetado, ouvindo a experiência de quem executa. Investigue hipóteses: mudança de demanda, capacidade, processo, dependência, prioridade, registro ou condição externa. Escolha uma resposta proporcional: corrigir uma informação, remover um obstáculo, ajustar uma prática, redistribuir apoio, testar uma alternativa ou revisar a expectativa. Defina o que será observado depois e quando. A responsabilização justa distingue falha de sistema, decisão consciente, erro de aprendizagem e comportamento que exige intervenção específica. Não transforme todo desvio em julgamento pessoal.",
+  "activity": "Em 30 a 60 minutos, use um desvio real ou um cenário genérico e preencha um roteiro: fato observado, referência, qualidade do dado, impacto, hipóteses, pessoas a ouvir, resposta provisória, risco da resposta, sinal de acompanhamento e data de revisão. Faça uma conversa curta com alguém próximo do trabalho para testar duas hipóteses. O produto é um plano de ação com uma decisão reversível ou uma justificativa para investigação adicional.",
+  "book_prompt": "Registre cada desvio com fato, referência, impacto, qualidade do dado, hipóteses, vozes consultadas, decisão, responsável, prazo, indicador de acompanhamento e revisão da decisão.",
+  "quiz": {
+    "question": "Qual sequência é mais adequada diante de um desvio?",
+    "options": [
+      "Punir, depois verificar se o dado estava correto.",
+      "Confirmar o dado, investigar contexto e hipóteses, escolher resposta proporcional e acompanhar.",
+      "Ignorar o desvio para evitar qualquer desconforto.",
+      "Trocar a medida imediatamente por outra mais favorável."
+    ],
+    "answer_index": 1,
+    "explanation": "A sequência correta protege a qualidade da decisão: valida o fato, considera contexto, escolhe uma resposta proporcional e verifica seus efeitos."
+  },
+  "course_id": "curso-04",
+  "course_title": "Desempenho e Resultados"
+}

@@ -1,0 +1,21 @@
+{
+  "number": 4,
+  "title": "Narrativa e comunicação honesta",
+  "outcome": "Construir uma comunicação coerente que explique propósito, impactos, escolhas, incertezas e próximos passos sem manipulação.",
+  "lesson": "Uma narrativa de mudança conecta motivo, direção e experiência cotidiana. Ela deve responder: o que está mudando, por que agora, para quem, o que se espera aprender, o que não está decidido e como as pessoas poderão participar ou pedir ajuda. Use linguagem direta e reconheça custos, riscos e limites, em vez de vender entusiasmo obrigatório. Comunicação é uma sequência, não um evento: prepare a mensagem inicial, espaços de perguntas, atualizações sobre o que foi aprendido e devolutivas sobre decisões. Alinhe fala, prática e canais; contradições rapidamente corroem confiança. Adapte formato e acessibilidade ao público, sem alterar o sentido. Quando uma informação não puder ser confirmada, diga isso e informe quando ou como será revisada.",
+  "activity": "Em 35 minutos, redija uma mensagem de uma página para uma equipe afetada. Inclua motivo, mudança concreta, impactos conhecidos, incertezas, participação, suporte e próximos passos. Faça uma revisão procurando promessas absolutas, termos vagos e omissões relevantes. Peça a uma pessoa leitora que escreva três perguntas que a mensagem ainda não responde; incorpore respostas ou registre-as como pendências.",
+  "book_prompt": "Guarde versões datadas da narrativa: público, mensagem principal, fatos confirmados, incertezas declaradas, perguntas recebidas, respostas, canal e data da próxima atualização.",
+  "quiz": {
+    "question": "Qual é uma prática de comunicação honesta durante uma mudança?",
+    "options": [
+      "Omitir riscos para preservar o engajamento.",
+      "Comunicar apenas quando todas as decisões estiverem encerradas.",
+      "Explicar o que se sabe, o que ainda não se sabe, como participar e quando haverá atualização.",
+      "Usar a mesma mensagem sem adaptação para públicos com necessidades diferentes."
+    ],
+    "answer_index": 2,
+    "explanation": "A honestidade combina informação verificável, limites e próximos passos; ela sustenta confiança sem fingir que a mudança é totalmente previsível."
+  },
+  "course_id": "curso-08",
+  "course_title": "Liderança da Mudança"
+}
