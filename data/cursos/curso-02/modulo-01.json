@@ -8,15 +8,19 @@
   "quiz": {
     "question": "Qual prática ajuda a compreender uma direção antes de desdobrá-la?",
     "options": [
-      "Começar pelas tarefas mais conhecidas da equipe",
+      "Começar pelas tarefas já conhecidas da equipe",
       "Separar intenção, contexto, restrições e hipóteses",
-      "Escolher imediatamente um indicador numérico",
-      "Reescrever a orientação como uma nova estratégia de mercado"
+      "Definir de imediato um indicador numérico",
+      "Reescrever a orientação como estratégia de mercado"
     ],
     "answer_index": 1,
     "explanation": "Separar esses elementos reduz interpretações apressadas e mostra o que precisa de confirmação. Tarefas, indicadores ou uma nova estratégia podem ser definidos depois, quando o sentido e o contexto estiverem claros."
   },
   "formative_assessment": "Entregue o mapa de intenção, contexto, restrições e hipóteses. A autoavaliação verifica se cada afirmação tem fonte ou está explicitamente marcada como dúvida.",
+  "activity_minutes": {
+    "min": 30,
+    "max": 30
+  },
   "course_id": "curso-02",
   "course_title": "Direção e Prioridades"
 }

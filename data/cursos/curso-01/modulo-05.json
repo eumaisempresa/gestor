@@ -8,13 +8,25 @@
   "quiz": {
     "question": "Qual comportamento combina confiança e responsabilidade?",
     "options": [
-      "Prometer certeza mesmo quando faltam informações.",
-      "Manter uma decisão em segredo para evitar questionamentos.",
-      "Comunicar o que se sabe, reconhecer limites, cumprir acordos e corrigir desvios quando necessário.",
-      "Evitar cobrança para preservar relações agradáveis."
+      "Prometer segurança e estabilidade mesmo quando ainda faltam dados importantes.",
+      "Manter decisões reservadas para evitar questionamentos, críticas e discordâncias.",
+      "Comunicar o que se sabe, reconhecer limites, cumprir acordos e corrigir desvios.",
+      "Reduzir a cobrança para preservar relações sempre cordiais e sem desconforto."
     ],
     "answer_index": 2,
     "explanation": "A alternativa correta mostra confiança como previsibilidade, honestidade sobre limites e disposição para acompanhar e corrigir. Promessas excessivas, segredo e ausência de cobrança fragilizam a responsabilidade."
+  },
+  "official_sources": [
+    {
+      "institution": "Controladoria-Geral da União (CGU)",
+      "relevance": "Página oficial que relaciona integridade à boa governança, condutas, valores, princípios, transparência, ética e fortalecimento da confiança institucional; oferece contexto para o módulo sobre coerência, transparência e responsabilidade.",
+      "title": "Integridade Pública",
+      "url": "https://www.gov.br/cgu/pt-br/assuntos/integridade-publica"
+    }
+  ],
+  "activity_minutes": {
+    "min": 30,
+    "max": 30
   },
   "course_id": "curso-01",
   "course_title": "Papel e Mandato do Gestor"

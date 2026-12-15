@@ -8,13 +8,17 @@
   "quiz": {
     "question": "Qual formulação é mais adequada para um feedback de desenvolvimento?",
     "options": [
-      "Você é desorganizado e precisa mudar",
-      "Sempre faço tudo melhor que você",
-      "Na reunião de hoje, a pauta mudou sem aviso; isso dificultou a preparação. Como podemos sinalizar mudanças antes da próxima?",
-      "Todo mundo percebe que você não se importa"
+      "Rotular a pessoa e exigir mudança imediata no comportamento",
+      "Comparar desempenhos e afirmar que você faz tudo melhor",
+      "Descrever o fato e o impacto, e combinar um próximo passo",
+      "Atribuir desinteresse geral e cobrar uma reação diferente"
     ],
     "answer_index": 2,
     "explanation": "A formulação correta descreve situação e impacto sem rotular, e convida a construir um próximo comportamento observável."
+  },
+  "activity_minutes": {
+    "min": 20,
+    "max": 20
   },
   "course_id": "curso-06",
   "course_title": "Liderança, Perfil e Autoconhecimento"

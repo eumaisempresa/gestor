@@ -8,13 +8,31 @@
   "quiz": {
     "question": "Qual prática é mais responsável ao usar uma ferramenta tecnológica para apoiar uma decisão gerencial?",
     "options": [
-      "Aceitar o resultado automaticamente porque a ferramenta é imparcial.",
-      "Inserir todas as informações disponíveis para aumentar a precisão.",
-      "Manter supervisão humana, limitar dados, verificar resultados e considerar contestação.",
-      "Evitar qualquer registro para preservar flexibilidade e velocidade."
+      "Aceitar o resultado automaticamente, presumindo que a ferramenta seja imparcial.",
+      "Inserir todas as informações disponíveis para tentar aumentar a precisão do resultado.",
+      "Manter supervisão humana, limitar dados, verificar resultados e permitir contestação.",
+      "Evitar qualquer registro para preservar flexibilidade e velocidade da decisão."
     ],
     "answer_index": 2,
     "explanation": "Supervisão, minimização de dados, verificação e contestabilidade reduzem dependência indevida e tornam o uso tecnológico mais responsável e transparente."
+  },
+  "official_sources": [
+    {
+      "institution": "Autoridade Nacional de Proteção de Dados (ANPD)",
+      "relevance": "É a página oficial de acesso ao guia da ANPD sobre tratamento de dados pessoais pelo poder público, pertinente a finalidade, necessidade, segurança e compartilhamento.",
+      "title": "Guia orientativo Tratamento de dados pessoais pelo Poder Público",
+      "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia_orientativo_tratamento_de_dados_pessoais_pelo_poder_publico"
+    },
+    {
+      "institution": "Secretaria de Governo Digital do Ministério da Gestão e da Inovação em Serviços Públicos",
+      "relevance": "Apresenta adoção ética de IA no serviço público e ferramentas de governança, avaliação de riscos éticos, transparência e proteção de direitos.",
+      "title": "Inteligência Artificial",
+      "url": "https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/inteligencia-artificial"
+    }
+  ],
+  "activity_minutes": {
+    "min": 40,
+    "max": 40
   },
   "course_id": "curso-09",
   "course_title": "Governança, Riscos e Ética Gerencial"

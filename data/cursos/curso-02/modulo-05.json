@@ -8,15 +8,27 @@
   "quiz": {
     "question": "Qual é o objetivo principal de uma conversa de alinhamento entre áreas?",
     "options": [
-      "Fazer todas as áreas adotarem exatamente as mesmas tarefas",
-      "Tornar resultados, interfaces, dependências e decisões visíveis",
-      "Evitar registrar divergências para preservar o relacionamento",
-      "Transferir conflitos para a equipe com menor autoridade"
+      "Fazer todas as áreas adotarem tarefas idênticas",
+      "Evidenciar resultados, interfaces, dependências e decisões",
+      "Ocultar divergências para preservar relações entre áreas",
+      "Passar conflitos à área com menor autoridade"
     ],
     "answer_index": 1,
     "explanation": "Alinhamento coordena contribuições diferentes em torno de resultados e explicita decisões necessárias. Não exige tarefas idênticas e não melhora a coordenação quando divergências ficam ocultas."
   },
   "formative_assessment": "Realize uma reunião curta e entregue um mapa de interface com pelo menos uma dependência e uma decisão pendente. O critério é que cada área consiga confirmar sua contribuição e o próximo ponto de coordenação.",
+  "official_sources": [
+    {
+      "institution": "Casa Civil da Presidência da República",
+      "relevance": "O guia oficial aborda coordenação, delimitação de competências, transparência, prestação de contas e aplicação contextualizada de princípios, aspectos diretamente relacionados ao alinhamento e às decisões entre áreas.",
+      "title": "Guia da Política de Governança Pública",
+      "url": "https://www.gov.br/casacivil/pt-br/assuntos/governanca/comite-interministerial-de-governanca/arquivos/guia-da-politica-de-governanca-publica_versao-defeso.pdf"
+    }
+  ],
+  "activity_minutes": {
+    "min": 60,
+    "max": 60
+  },
   "course_id": "curso-02",
   "course_title": "Direção e Prioridades"
 }

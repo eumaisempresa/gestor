@@ -8,13 +8,25 @@
   "quiz": {
     "question": "Qual é uma característica de um ritual de acompanhamento útil?",
     "options": [
-      "Reunir todas as pessoas da organização, independentemente do assunto.",
-      "Usar o mesmo roteiro e a mesma frequência para qualquer tipo de trabalho.",
-      "Orientar a conversa por evidências, riscos, decisões e apoios necessários.",
-      "Solicitar relatos detalhados de cada atividade, mesmo sem relação com decisões."
+      "Convocar participantes amplos e seguir um roteiro fixo, independentemente do trabalho.",
+      "Aplicar a mesma frequência e pauta, mesmo quando riscos e dependências variam.",
+      "Usar evidências para orientar conversa sobre riscos, decisões e apoios necessários.",
+      "Recolher relatos detalhados de atividades, ainda que não sustentem nenhuma decisão."
     ],
     "answer_index": 2,
     "explanation": "Um ritual útil protege o tempo e a atenção ao concentrar o acompanhamento no que muda a execução: evidências, riscos, decisões e apoio."
+  },
+  "official_sources": [
+    {
+      "institution": "Controladoria-Geral da União (CGU)",
+      "relevance": "A página oficial apresenta gestão de riscos sistemática e o uso do mapeamento de riscos para apoiar decisões e melhoria contínua, em conexão com o acompanhamento orientado por riscos do módulo.",
+      "title": "Gestão de Riscos",
+      "url": "https://www.gov.br/cgu/pt-br/acesso-a-informacao/governanca/gestao-de-riscos"
+    }
+  ],
+  "activity_minutes": {
+    "min": 30,
+    "max": 45
   },
   "course_id": "curso-03",
   "course_title": "Execução e Cadência Gerencial"

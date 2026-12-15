@@ -8,13 +8,25 @@
   "quiz": {
     "question": "Qual formulação enquadra melhor uma mudança ainda incerta?",
     "options": [
-      "Apresentar a solução como obrigatória para evitar questionamentos.",
-      "Descrever o contexto, o motivo, o resultado pretendido e as incertezas que serão investigadas.",
-      "Esperar todas as informações possíveis antes de conversar com as pessoas afetadas.",
-      "Usar apenas uma meta numérica, sem explicar o problema que a motivou."
+      "Apresentar a solução como necessária e evitar perguntas sobre o contexto.",
+      "Descrever o contexto, o motivo, o resultado pretendido e as incertezas a investigar.",
+      "Adiar a conversa até reunir informações suficientes e eliminar as incertezas.",
+      "Resumir a mudança a uma meta numérica, sem explicar o problema de origem."
     ],
     "answer_index": 1,
     "explanation": "Essa formulação combina direção e honestidade: esclarece por que agir e preserva espaço para aprender e ajustar o caminho."
+  },
+  "official_sources": [
+    {
+      "institution": "Ministério do Trabalho e Emprego (MTE)",
+      "relevance": "Página oficial que relaciona gestão de riscos à gestão estratégica, à tomada de decisão, à transparência e ao monitoramento de possíveis desvios; é útil para o enquadramento de contexto, incertezas e riscos da mudança.",
+      "title": "Gestão de Riscos",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/acoes-e-programas/governanca/gestao-de-riscos"
+    }
+  ],
+  "activity_minutes": {
+    "min": 30,
+    "max": 30
   },
   "course_id": "curso-08",
   "course_title": "Liderança da Mudança"

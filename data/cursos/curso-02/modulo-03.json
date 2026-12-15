@@ -8,15 +8,27 @@
   "quiz": {
     "question": "Qual é uma consequência de explicitar o que ficou fora das prioridades?",
     "options": [
-      "Eliminar automaticamente todas as demandas restantes",
-      "Tornar visíveis as renúncias e reduzir sinais conflitantes",
-      "Garantir que nenhuma revisão futura seja necessária",
-      "Substituir a direção organizacional por uma lista local"
+      "Eliminar todas as demandas que ficaram de fora",
+      "Tornar visíveis renúncias e conflitos de prioridade",
+      "Garantir que a escolha dispense revisões futuras",
+      "Trocar a direção por uma lista de prioridades local"
     ],
     "answer_index": 1,
     "explanation": "Registrar o que ficou fora torna as escolhas compreensíveis e ajuda a administrar expectativas. Não elimina demandas, impede revisões nem substitui a direção mais ampla."
   },
   "formative_assessment": "Faça uma conversa de 20 minutos em que outra pessoa questione suas escolhas. Você conclui quando consegue explicar os critérios, as renúncias e o gatilho de revisão sem recorrer a ‘porque sempre fazemos assim’.",
+  "official_sources": [
+    {
+      "institution": "Controladoria-Geral da União (CGU)",
+      "relevance": "A página oficial explica que o mapeamento de riscos apoia a tomada de decisão e o planejamento estratégico, relacionando-se aos critérios do módulo para escolher poucas prioridades e considerar o risco de não agir.",
+      "title": "Gestão de Riscos",
+      "url": "https://www.gov.br/cgu/pt-br/acesso-a-informacao/governanca/gestao-de-riscos"
+    }
+  ],
+  "activity_minutes": {
+    "min": 45,
+    "max": 45
+  },
   "course_id": "curso-02",
   "course_title": "Direção e Prioridades"
 }

@@ -8,15 +8,33 @@
   "quiz": {
     "question": "Qual sequência favorece uma revisão baseada em evidências?",
     "options": [
-      "Pressão local, decisão imediata e justificativa posterior",
-      "Evidência, distinção entre fato e interpretação, decisão e atualização dos registros",
-      "Opinião da pessoa mais sênior e encerramento do acompanhamento",
-      "Manutenção automática até o fim do período, sem observar o contexto"
+      "Seguir a pressão local e justificar a decisão depois, sem análise prévia",
+      "Analisar evidências, separar fatos e interpretações, decidir e registrar.",
+      "Seguir a opinião mais sênior e encerrar o acompanhamento sem análise",
+      "Manter a prioridade até o fim, sem observar mudanças ou evidências"
     ],
     "answer_index": 1,
     "explanation": "Separar evidência de interpretação melhora a qualidade da decisão e permite atualizar compromissos e comunicações de forma coerente. As outras opções ignoram aprendizagem ou dependem de autoridade sem análise."
   },
   "formative_assessment": "Facilite uma revisão com uma prioridade real ou simulada e produza um registro com fonte da evidência, hipótese alternativa e decisão. O critério é mostrar como a decisão poderia mudar se uma informação ainda pendente fosse confirmada.",
+  "official_sources": [
+    {
+      "institution": "Controladoria-Geral da União (CGU)",
+      "relevance": "A página relaciona gestão de riscos à melhoria contínua, ao planejamento e à antecipação de mudanças, oferecendo referência institucional para revisar prioridades com evidências e atualizar decisões.",
+      "title": "Gestão de Riscos",
+      "url": "https://www.gov.br/cgu/pt-br/acesso-a-informacao/governanca/gestao-de-riscos"
+    },
+    {
+      "institution": "Secretaria de Governo Digital do Governo Federal",
+      "relevance": "A página oficial descreve o uso de análises e evidências para reduzir incertezas e aprimorar decisões, em sintonia com a distinção entre fato, interpretação, hipótese e decisão do módulo.",
+      "title": "Decisão Baseada em Dados",
+      "url": "https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/decisao-baseada-em-dados"
+    }
+  ],
+  "activity_minutes": {
+    "min": 60,
+    "max": 60
+  },
   "course_id": "curso-02",
   "course_title": "Direção e Prioridades"
 }

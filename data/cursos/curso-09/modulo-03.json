@@ -8,13 +8,25 @@
   "quiz": {
     "question": "Qual abordagem é mais adequada para priorizar riscos?",
     "options": [
-      "Escolher apenas o risco mais fácil de explicar.",
+      "Escolher o risco mais simples de explicar, mesmo quando o impacto permanece incerto.",
       "Usar critérios explícitos, considerar impacto e incerteza e registrar a justificativa.",
-      "Ordenar riscos somente pela opinião da pessoa mais antiga da equipe.",
-      "Aguardar o risco se concretizar para evitar avaliações especulativas."
+      "Ordenar os riscos pela opinião da pessoa mais antiga, sem aplicar outros critérios.",
+      "Aguardar a concretização do risco antes de avaliar e definir sua prioridade."
     ],
     "answer_index": 1,
     "explanation": "Critérios explícitos tornam a priorização discutível e revisável. Considerar impacto e incerteza evita falsa precisão e ajuda a direcionar atenção para o que importa."
+  },
+  "official_sources": [
+    {
+      "institution": "Controladoria-Geral da União (CGU)",
+      "relevance": "Explica avaliação de riscos, priorização por impacto e probabilidade, apetite a risco, incertezas e documentação da justificativa.",
+      "title": "Guia Prático de Gestão de Riscos para a Integridade",
+      "url": "https://www.gov.br/cgu/pt-br/centrais-de-conteudo/publicacoes/integridade/arquivos/manual-gestao-de-riscos.pdf"
+    }
+  ],
+  "activity_minutes": {
+    "min": 45,
+    "max": 45
   },
   "course_id": "curso-09",
   "course_title": "Governança, Riscos e Ética Gerencial"

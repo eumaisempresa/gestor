@@ -8,13 +8,17 @@
   "quiz": {
     "question": "Qual atitude demonstra apoio sem retirar a responsabilidade delegada?",
     "options": [
-      "Refazer a entrega para garantir que fique exatamente como a gestão faria.",
-      "Disponibilizar informação, remover bloqueios e combinar momentos para dúvidas e decisões críticas.",
-      "Esperar a pessoa descobrir sozinha todos os recursos necessários.",
-      "Manter os acessos e informações com a gestão para preservar controle."
+      "Refazer a entrega para assegurar o padrão preferido pela gestão.",
+      "Oferecer informação, remover bloqueios e apoiar decisões críticas.",
+      "Esperar que a pessoa encontre sozinha todos os recursos necessários.",
+      "Reter acessos e informações para manter o controle gerencial."
     ],
     "answer_index": 1,
     "explanation": "A alternativa correta oferece condições e suporte mantendo a execução sob responsabilidade de quem recebeu a delegação. Refazer, esconder recursos ou abandonar a pessoa confundem controle, omissão e apoio."
+  },
+  "activity_minutes": {
+    "min": 30,
+    "max": 30
   },
   "course_id": "curso-07",
   "course_title": "Delegação, Autonomia e Responsabilização"

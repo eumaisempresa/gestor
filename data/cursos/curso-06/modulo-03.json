@@ -8,13 +8,25 @@
   "quiz": {
     "question": "O que caracteriza uma escuta gerencial responsável?",
     "options": [
-      "Interromper para corrigir a interpretação da pessoa",
-      "Fazer muitas perguntas até obter uma resposta conveniente",
-      "Ouvir, sintetizar, verificar entendimento e combinar próximos passos",
-      "Prometer confidencialidade total em qualquer situação"
+      "Interromper para corrigir a leitura da outra pessoa",
+      "Perguntar até obter a resposta mais conveniente",
+      "Ouvir, sintetizar, verificar e combinar próximos passos",
+      "Prometer sigilo total, mesmo quando houver responsabilidades"
     ],
     "answer_index": 2,
     "explanation": "Escutar envolve presença, síntese e verificação, além de encaminhamento claro. Promessas de sigilo precisam respeitar limites e responsabilidades do contexto."
+  },
+  "official_sources": [
+    {
+      "institution": "Presidência da República — Planalto",
+      "relevance": "A lei estabelece princípios como finalidade, necessidade, transparência, segurança e prevenção no tratamento de dados pessoais, pertinentes ao registro do necessário e aos limites de compartilhamento mencionados na conversa individual.",
+      "title": "Lei Geral de Proteção de Dados Pessoais (LGPD)",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+    }
+  ],
+  "activity_minutes": {
+    "min": 30,
+    "max": 30
   },
   "course_id": "curso-06",
   "course_title": "Liderança, Perfil e Autoconhecimento"

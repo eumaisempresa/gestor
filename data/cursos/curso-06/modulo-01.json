@@ -8,10 +8,10 @@
   "quiz": {
     "question": "Qual é o uso mais adequado do mapa educativo de preferências?",
     "options": [
-      "Classificar quem é ou não é líder",
-      "Prever o desempenho futuro de uma pessoa",
-      "Gerar hipóteses de reflexão e orientar experimentos comportamentais",
-      "Selecionar pessoas para uma função com base no resultado"
+      "Classificar pessoas por um tipo fixo de liderança",
+      "Prever o desempenho futuro com base no resultado",
+      "Gerar hipóteses de reflexão e orientar experimentos",
+      "Selecionar pessoas para funções pelo resultado"
     ],
     "answer_index": 2,
     "explanation": "A alternativa correta trata o mapa como apoio à reflexão e à aprendizagem. Ele não é psicométrico, não diagnostica, não prevê desempenho e não deve ser usado para seleção."
@@ -306,6 +306,18 @@
       }
     ],
     "result_note": "Some apenas suas preferências escolhidas para obter uma descrição de tendências, sem nota de bom ou mau líder. O resultado é educativo e contextual: tendências podem mudar conforme a situação, o papel e o estado do momento. Esta reflexão inspirada no DISC não é teste psicométrico, diagnóstico, previsão de desempenho nem instrumento de seleção. Não essencialize a pessoa pelo resultado; compare-o com experiências observáveis, converse com cuidado e guarde sua reflexão no Book."
+  },
+  "official_sources": [
+    {
+      "institution": "Conselho Federal de Psicologia",
+      "relevance": "A página explica que o SATEPSI avalia a qualidade técnico-científica de instrumentos psicológicos para uso profissional e distingue testes psicológicos de instrumentos não privativos, apoiando a cautela do módulo ao tratar o mapa educativo como não psicométrico, não diagnóstico e não instrumento de seleção.",
+      "title": "Sistema de Avaliação de Testes Psicológicos (SATEPSI)",
+      "url": "https://satepsi.cfp.org.br/"
+    }
+  ],
+  "activity_minutes": {
+    "min": 25,
+    "max": 25
   },
   "course_id": "curso-06",
   "course_title": "Liderança, Perfil e Autoconhecimento"

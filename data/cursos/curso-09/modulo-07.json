@@ -8,13 +8,25 @@
   "quiz": {
     "question": "Qual sequência melhor orienta uma resposta gerencial a um incidente relevante?",
     "options": [
-      "Procurar culpados, publicar detalhes e só depois proteger o serviço.",
+      "Procurar culpados, publicar detalhes e proteger o serviço somente depois do incidente.",
       "Estabilizar, proteger pessoas e informações, escalar conforme critérios, comunicar e aprender.",
-      "Esperar certeza completa antes de tomar qualquer medida.",
-      "Delegar tudo sem registrar decisões para reduzir exposição."
+      "Esperar certeza completa antes de tomar medidas ou comunicar qualquer informação.",
+      "Delegar todas as decisões sem registrar nada para reduzir a exposição da equipe."
     ],
     "answer_index": 1,
     "explanation": "A sequência prioriza proteção e continuidade, usa escalonamento responsável, comunica o necessário e transforma a experiência em melhoria sem antecipar culpa."
+  },
+  "official_sources": [
+    {
+      "institution": "Ministério da Gestão e da Inovação em Serviços Públicos (MGI)",
+      "relevance": "Descreve políticas oficiais para identificar processos críticos, definir estratégias de continuidade, responder a incidentes e estruturar planos de continuidade.",
+      "title": "Ministério da Gestão fortalece governança com novas políticas de continuidade e gestão de riscos",
+      "url": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2025/abril/ministerio-da-gestao-fortalece-governanca-com-novas-politicas-de-continuidade-e-gestao-de-riscos"
+    }
+  ],
+  "activity_minutes": {
+    "min": 60,
+    "max": 60
   },
   "course_id": "curso-09",
   "course_title": "Governança, Riscos e Ética Gerencial"

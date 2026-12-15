@@ -8,13 +8,17 @@
   "quiz": {
     "question": "Qual formulação evita pular diretamente para uma solução?",
     "options": [
-      "Comprar uma plataforma para resolver todos os atrasos",
-      "Treinar a equipe imediatamente para eliminar a dificuldade",
-      "A comunicação entre as etapas não está consistente, gerando retrabalho observado em situações específicas",
-      "Trocar a pessoa responsável pela atividade"
+      "Comprar uma plataforma para reduzir os atrasos atuais",
+      "Treinar a equipe para eliminar a dificuldade atual",
+      "Falhas na comunicação entre etapas geram retrabalho",
+      "Trocar a pessoa responsável por essa atividade"
     ],
     "answer_index": 2,
     "explanation": "A alternativa descreve uma diferença observável e seu impacto sem determinar antecipadamente qual solução será usada."
+  },
+  "activity_minutes": {
+    "min": 40,
+    "max": 40
   },
   "course_id": "curso-05",
   "course_title": "Decisões Gerenciais e Resolução de Problemas"

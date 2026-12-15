@@ -13,3 +13,30 @@
 
 .leadership-profile{margin:1.5rem 0;padding:1.2rem;border:1px solid var(--line);border-radius:var(--radius);background:#f8faf8}.leadership-profile h2{margin:.35rem 0 .6rem}.profile-question{min-width:0;margin:1rem 0;padding:0;border:0}.profile-question legend{margin-bottom:.45rem;font-weight:700}.profile-results:empty{display:none}.profile-results{margin-top:1rem;padding-top:.8rem;border-top:1px solid var(--line)}.profile-results h3{font-size:1.1rem}.profile-result-card{margin:.65rem 0;padding:.85rem 1rem;border:1px solid var(--line);border-radius:10px;background:#fff}.profile-result-card h4{margin:0 0 .4rem;font-family:Manrope,'DM Sans',sans-serif}.profile-result-card p{margin:.3rem 0;font-size:.9rem}.profile-results>.field-help{padding:.7rem;border-radius:8px;background:#f3eee2}
 @media(max-width:760px){.leadership-profile{padding:1rem}.profile-question{margin:.8rem 0}.profile-result-card{padding:.75rem}}
+
+
+/* Revisões de legibilidade, referências e certificado local */
+.quiz-options{min-inline-size:0;margin:1.15rem 0;padding:.85rem 1rem 1rem;border:1px solid var(--line);border-radius:12px}
+.quiz-options legend{max-width:100%;padding:0 .4rem;line-height:1.45;white-space:normal}
+.official-sources{margin:1.35rem 0;padding:1rem 1.1rem;border:1px solid var(--line);border-radius:12px;background:#f8faf8}
+.official-sources h3{margin:.1rem 0 .65rem;font-size:1rem}
+.official-sources ul{display:grid;gap:.9rem;margin:0;padding-left:1.2rem}
+.official-source-link{font-weight:700;color:#735621;text-underline-offset:3px}
+.source-institution{display:block;margin-top:.15rem;color:var(--muted);font-size:.8rem}
+.source-relevance{margin:.25rem 0 0;color:var(--muted);font-size:.86rem}
+.continuation-note{margin:.65rem 0 0;color:#dbe5e9;font-size:.88rem}
+.course-workload{color:#735621!important;font-size:.85rem;font-weight:700}
+.footer-hierarchy a,.footer-links a{color:#f0d9a7;text-underline-offset:3px}
+.footer-links{display:flex;flex-wrap:wrap;gap:.55rem 1.1rem;margin-top:1rem}
+.footer-authorship{margin-top:1rem!important;color:#e5ebed;font-size:.9rem}
+.certificate-paper .certificate-title{margin:1.1rem 0 .3rem;color:var(--navy);font:700 clamp(2rem,5vw,3.1rem)/1.1 Manrope,'DM Sans',sans-serif;letter-spacing:-.04em;text-transform:none}
+.certificate-paper .certificate-slogan{margin:.3rem 0 1rem;color:var(--muted);font:600 1.05rem Manrope,'DM Sans',sans-serif}
+.certificate-track{margin:.4rem 0 1.5rem;color:var(--muted);font-size:.88rem;letter-spacing:.04em}
+.certificate-workload{margin:.7rem 0;font-weight:700}
+.certificate-code{margin:1.4rem 0 .3rem;font-family:monospace;font-size:.88rem;letter-spacing:.04em}
+.certificate-signatures{display:grid;grid-template-columns:1fr 1fr;gap:2rem;max-width:620px;margin:2.4rem auto .5rem;text-align:center}
+.certificate-signature{display:flex;flex-direction:column;align-items:center;gap:.15rem;font-size:.86rem}
+.certificate-signature strong{font-family:Manrope,'DM Sans',sans-serif}
+.certificate-signature span{color:var(--muted);font-size:.78rem}
+.signature-rule{width:100%;height:1px;margin-bottom:.35rem;border-top:1px solid #667}
+@media(max-width:600px){.certificate-signatures{grid-template-columns:1fr;gap:1.4rem}.official-sources{padding:.85rem}}

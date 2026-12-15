@@ -8,15 +8,19 @@
   "quiz": {
     "question": "Qual elemento deve aparecer ao comunicar uma prioridade de forma responsável?",
     "options": [
-      "Somente a lista do que será feito",
-      "Escolhas, renúncias, incertezas e como trazer novas informações",
-      "Uma promessa de que o plano não será alterado",
-      "Termos técnicos iguais para todos os públicos"
+      "Comunicar somente a lista do que será feito",
+      "Explicar escolhas, renúncias, incertezas e novidades",
+      "Prometer que o plano permanecerá sem alterações",
+      "Usar os mesmos termos técnicos com todo público"
     ],
     "answer_index": 1,
     "explanation": "Explicar escolhas, limites e incertezas ajuda as pessoas a agir e a trazer evidências. Planos podem precisar de revisão, e públicos diferentes podem exigir linguagem adequada."
   },
   "formative_assessment": "Faça uma checagem de entendimento: peça a três pessoas que descrevam o foco e uma renúncia em suas próprias palavras. Revise a mensagem se houver interpretações incompatíveis com a decisão registrada.",
+  "activity_minutes": {
+    "min": 35,
+    "max": 35
+  },
   "course_id": "curso-02",
   "course_title": "Direção e Prioridades"
 }

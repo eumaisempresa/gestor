@@ -8,13 +8,25 @@
   "quiz": {
     "question": "Qual é uma abordagem adequada diante de um desvio na entrega?",
     "options": [
-      "Repreender a pessoa imediatamente para reforçar autoridade.",
-      "Ignorar o desvio para preservar a autonomia.",
-      "Comparar o combinado aos fatos, investigar causas e combinar uma correção de rota verificável.",
-      "Retirar toda a responsabilidade e assumir a tarefa sem conversa."
+      "Repreender a pessoa de imediato para reafirmar autoridade.",
+      "Desconsiderar o desvio para preservar a autonomia da pessoa.",
+      "Comparar o combinado aos fatos, investigar causas e pactuar correção.",
+      "Retirar a responsabilidade e assumir a tarefa sem discutir o ocorrido."
     ],
     "answer_index": 2,
     "explanation": "A alternativa correta combina clareza, investigação e ação verificável. Repreender, ignorar ou assumir tudo impede aprendizagem e não esclarece como recuperar o resultado ou ajustar a delegação."
+  },
+  "official_sources": [
+    {
+      "institution": "Controladoria-Geral da União (CGU) / Departamento Nacional de Infraestrutura de Transportes (DNIT)",
+      "relevance": "Oferece referência institucional para responsabilidades, controles, monitoramento, tratamento de riscos e aprendizagem organizacional, em conexão com correção de rota e responsabilização baseada em fatos.",
+      "title": "Metodologia de Gestão de Riscos",
+      "url": "https://www.gov.br/dnit/pt-br/assuntos/integridade/coordenacao-geral-de-integridade/publicacoes/documentos-de-referencia-a-integridade/metodologia_de_riscos_2_0.pdf"
+    }
+  ],
+  "activity_minutes": {
+    "min": 40,
+    "max": 40
   },
   "course_id": "curso-07",
   "course_title": "Delegação, Autonomia e Responsabilização"

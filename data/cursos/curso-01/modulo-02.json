@@ -8,13 +8,17 @@
   "quiz": {
     "question": "Qual afirmação diferencia melhor mandato, autoridade e prestação de contas?",
     "options": [
-      "Mandato é o título; autoridade é a personalidade; prestação de contas é a opinião da equipe.",
-      "Mandato define o que se espera conduzir; autoridade delimita o que pode ser decidido; prestação de contas torna o trabalho e as decisões acompanháveis.",
-      "Autoridade e mandato são sempre idênticos, independentemente do contexto.",
-      "Prestação de contas só ocorre quando um resultado dá errado."
+      "Mandato é apenas o cargo; autoridade é o estilo; prestação de contas é a avaliação da equipe.",
+      "Mandato define o que conduzir; autoridade, decisões permitidas; prestação de contas, acompanhamento.",
+      "Mandato e autoridade são sempre iguais, mesmo quando o contexto e as condições mudam.",
+      "Prestação de contas só existe quando um resultado ou compromisso dá errado e exige explicação."
     ],
     "answer_index": 1,
     "explanation": "A alternativa correta separa expectativa de responsabilidade, permissão para decidir e transparência sobre o trabalho. Os três conceitos podem se apoiar, mas não são sinônimos e precisam ser confirmados no contexto específico."
+  },
+  "activity_minutes": {
+    "min": 40,
+    "max": 40
   },
   "course_id": "curso-01",
   "course_title": "Papel e Mandato do Gestor"

@@ -8,13 +8,25 @@
   "quiz": {
     "question": "Qual é uma característica de um controle bem desenhado?",
     "options": [
-      "Ele tem finalidade, responsável, critério e evidência proporcionais ao risco.",
-      "Ele exige aprovação de várias pessoas em qualquer situação.",
-      "Ele coleta o máximo de informações para servir a qualquer uso futuro.",
-      "Ele funciona apenas quando não existem exceções no trabalho."
+      "Definir finalidade, responsável, critério e evidência proporcionais ao risco.",
+      "Exigir várias aprovações para qualquer situação, sem avaliar o risco.",
+      "Coletar todas as informações disponíveis, mesmo sem necessidade para o controle.",
+      "Fazer o controle funcionar apenas quando não houver exceções no trabalho."
     ],
     "answer_index": 0,
     "explanation": "Um controle útil conecta diretamente risco e ação, define quem faz o quê e produz evidência suficiente, mantendo proporcionalidade e tratamento para exceções."
+  },
+  "official_sources": [
+    {
+      "institution": "Controladoria-Geral da União (CGU)",
+      "relevance": "Descreve tratamento de riscos por controles e a necessidade de definir medidas proporcionais para evitar ou mitigar riscos.",
+      "title": "Guia Prático de Gestão de Riscos para a Integridade",
+      "url": "https://www.gov.br/cgu/pt-br/centrais-de-conteudo/publicacoes/integridade/arquivos/manual-gestao-de-riscos.pdf"
+    }
+  ],
+  "activity_minutes": {
+    "min": 35,
+    "max": 35
   },
   "course_id": "curso-09",
   "course_title": "Governança, Riscos e Ética Gerencial"

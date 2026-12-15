@@ -15,13 +15,25 @@
       "quiz": {
         "question": "Qual formulação enquadra melhor uma mudança ainda incerta?",
         "options": [
-          "Apresentar a solução como obrigatória para evitar questionamentos.",
-          "Descrever o contexto, o motivo, o resultado pretendido e as incertezas que serão investigadas.",
-          "Esperar todas as informações possíveis antes de conversar com as pessoas afetadas.",
-          "Usar apenas uma meta numérica, sem explicar o problema que a motivou."
+          "Apresentar a solução como necessária e evitar perguntas sobre o contexto.",
+          "Descrever o contexto, o motivo, o resultado pretendido e as incertezas a investigar.",
+          "Adiar a conversa até reunir informações suficientes e eliminar as incertezas.",
+          "Resumir a mudança a uma meta numérica, sem explicar o problema de origem."
         ],
         "answer_index": 1,
         "explanation": "Essa formulação combina direção e honestidade: esclarece por que agir e preserva espaço para aprender e ajustar o caminho."
+      },
+      "official_sources": [
+        {
+          "institution": "Ministério do Trabalho e Emprego (MTE)",
+          "relevance": "Página oficial que relaciona gestão de riscos à gestão estratégica, à tomada de decisão, à transparência e ao monitoramento de possíveis desvios; é útil para o enquadramento de contexto, incertezas e riscos da mudança.",
+          "title": "Gestão de Riscos",
+          "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/acoes-e-programas/governanca/gestao-de-riscos"
+        }
+      ],
+      "activity_minutes": {
+        "min": 30,
+        "max": 30
       }
     },
     {
@@ -34,13 +46,25 @@
       "quiz": {
         "question": "Por que validar o mapa de impactos com quem executa o trabalho?",
         "options": [
-          "Para transferir a responsabilidade da decisão para a equipe.",
-          "Para garantir que toda pessoa concorde antes de qualquer ação.",
-          "Para confrontar hipóteses com a experiência concreta e descobrir efeitos não previstos.",
-          "Para substituir a necessidade de acompanhar a mudança depois do lançamento."
+          "Mapear impactos apenas para documentar a decisão já tomada pela gestão.",
+          "Buscar concordância total antes de iniciar qualquer etapa da mudança.",
+          "Confrontar hipóteses com a experiência concreta e descobrir efeitos não previstos.",
+          "Usar o mapa como substituto do acompanhamento após o lançamento."
         ],
         "answer_index": 2,
         "explanation": "Quem realiza o trabalho pode revelar dependências, custos e riscos que não aparecem em uma visão abstrata; a validação melhora o desenho sem eliminar a responsabilidade gerencial."
+      },
+      "official_sources": [
+        {
+          "institution": "Organização Internacional do Trabalho (OIT)",
+          "relevance": "Fonte institucional sobre consulta, troca de informações, participação e melhoria das condições de trabalho, temas diretamente ligados à validação do mapa de impactos com quem executa o trabalho.",
+          "title": "Social dialogue and tripartism",
+          "url": "https://www.ilo.org/topics-and-sectors/social-dialogue-and-tripartism"
+        }
+      ],
+      "activity_minutes": {
+        "min": 40,
+        "max": 40
       }
     },
     {
@@ -53,13 +77,25 @@
       "quiz": {
         "question": "O que caracteriza uma participação bem definida?",
         "options": [
-          "Prometer que toda sugestão será adotada.",
-          "Convidar pessoas sem dizer qual decisão está em aberto.",
+          "Prometer que toda sugestão recebida será incorporada ao desenho final.",
+          "Convidar pessoas sem informar qual decisão está aberta à contribuição.",
           "Informar o papel de cada grupo, o espaço real de influência e como haverá retorno.",
-          "Limitar a participação a quem concorda com a mudança."
+          "Restringir a participação aos grupos que já apoiam a mudança proposta."
         ],
         "answer_index": 2,
         "explanation": "Clareza sobre papéis, limites e retorno evita falsas expectativas e permite que a contribuição seja feita no momento e no nível adequados."
+      },
+      "official_sources": [
+        {
+          "institution": "Organização Internacional do Trabalho (OIT)",
+          "relevance": "Define diálogo social como negociação, consulta e troca de informações e destaca voz, inclusão e adaptação ao contexto, oferecendo referência para papéis, influência e retorno na participação.",
+          "title": "Social dialogue and tripartism",
+          "url": "https://www.ilo.org/topics-and-sectors/social-dialogue-and-tripartism"
+        }
+      ],
+      "activity_minutes": {
+        "min": 45,
+        "max": 45
       }
     },
     {
@@ -72,13 +108,25 @@
       "quiz": {
         "question": "Qual é uma prática de comunicação honesta durante uma mudança?",
         "options": [
-          "Omitir riscos para preservar o engajamento.",
-          "Comunicar apenas quando todas as decisões estiverem encerradas.",
-          "Explicar o que se sabe, o que ainda não se sabe, como participar e quando haverá atualização.",
-          "Usar a mesma mensagem sem adaptação para públicos com necessidades diferentes."
+          "Omitir riscos relevantes para preservar o entusiasmo e manter o engajamento.",
+          "Comunicar a mudança somente quando todas as decisões estiverem encerradas.",
+          "Explicar o que se sabe, o que não se sabe, como participar e quando haverá atualização.",
+          "Usar uma mensagem única, sem adaptar formato ou linguagem às necessidades do público."
         ],
         "answer_index": 2,
         "explanation": "A honestidade combina informação verificável, limites e próximos passos; ela sustenta confiança sem fingir que a mudança é totalmente previsível."
+      },
+      "official_sources": [
+        {
+          "institution": "Organização Internacional do Trabalho (OIT)",
+          "relevance": "A página oficial trata de troca de informações, inclusão e governança, fundamentos compatíveis com uma comunicação de mudança que reconheça limites, envolva as pessoas e evite escuta simbólica.",
+          "title": "Social dialogue and tripartism",
+          "url": "https://www.ilo.org/topics-and-sectors/social-dialogue-and-tripartism"
+        }
+      ],
+      "activity_minutes": {
+        "min": 35,
+        "max": 35
       }
     },
     {
@@ -91,13 +139,25 @@
       "quiz": {
         "question": "Qual desenho favorece aprendizagem responsável em um piloto?",
         "options": [
-          "Começar em toda a organização para obter muitos dados rapidamente.",
+          "Ampliar o teste para toda a organização e reunir muitos dados em pouco tempo.",
           "Definir pergunta, escopo, apoio, sinais de adoção e regra de revisão antes do teste.",
-          "Medir somente quantas pessoas receberam a comunicação.",
-          "Alterar o objetivo do piloto sempre que surgir uma dificuldade."
+          "Medir apenas quantas pessoas receberam a comunicação sobre o piloto.",
+          "Mudar o objetivo do piloto sempre que surgir dificuldade na execução."
         ],
         "answer_index": 1,
         "explanation": "Um desenho delimitado torna possível observar, apoiar, interpretar e revisar o teste sem transformar uma hipótese inicial em compromisso irreversível."
+      },
+      "official_sources": [
+        {
+          "institution": "Ministério do Trabalho e Emprego (MTE)",
+          "relevance": "A fonte descreve identificação, monitoramento e mitigação de riscos e o uso da gestão de riscos para subsidiar decisões, pontos pertinentes ao desenho, acompanhamento e revisão de pilotos.",
+          "title": "Gestão de Riscos",
+          "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/acoes-e-programas/governanca/gestao-de-riscos"
+        }
+      ],
+      "activity_minutes": {
+        "min": 50,
+        "max": 50
       }
     },
     {
@@ -110,13 +170,25 @@
       "quiz": {
         "question": "Como agir diante de uma resistência que aponta sobrecarga?",
         "options": [
-          "Classificar a pessoa como pouco comprometida.",
-          "Acelerar a implementação para evitar novas objeções.",
-          "Investigar a carga concreta, oferecer suporte, ajustar a execução quando necessário e acompanhar o efeito.",
-          "Suspender toda a mudança sem examinar a evidência."
+          "Classificar a pessoa como pouco comprometida e cobrar adesão imediata.",
+          "Acelerar a execução para reduzir o espaço de novas objeções e dúvidas.",
+          "Investigar a carga concreta, oferecer suporte, ajustar a execução e acompanhar o efeito.",
+          "Suspender toda a mudança sem examinar a causa da sobrecarga ou buscar evidências."
         ],
         "answer_index": 2,
         "explanation": "A resposta trata a resistência como informação sobre condições de trabalho, sem presumir a conclusão; combina escuta, cuidado, ajuste e acompanhamento."
+      },
+      "official_sources": [
+        {
+          "institution": "Organização Internacional do Trabalho (OIT)",
+          "relevance": "A ênfase institucional em consulta, troca de informações, voz e melhoria das condições de trabalho apoia a leitura da resistência como informação e a definição de suporte e ajustes.",
+          "title": "Social dialogue and tripartism",
+          "url": "https://www.ilo.org/topics-and-sectors/social-dialogue-and-tripartism"
+        }
+      ],
+      "activity_minutes": {
+        "min": 45,
+        "max": 45
       }
     },
     {
@@ -129,13 +201,25 @@
       "quiz": {
         "question": "O que torna responsável uma decisão de interromper uma mudança?",
         "options": [
-          "Tratá-la como fracasso pessoal e ocultar os aprendizados.",
-          "Encerrá-la sem comunicar quem será afetado.",
-          "Baseá-la em critérios e evidências, cuidar das consequências, comunicar o motivo e preservar o que foi aprendido.",
-          "Manter a mudança indefinidamente para evitar a aparência de recuo."
+          "Tratá-la como fracasso pessoal, ocultar os aprendizados e evitar discutir o processo.",
+          "Encerrá-la sem comunicar o motivo nem considerar as pessoas que serão afetadas.",
+          "Aplicar critérios e evidências, cuidar dos efeitos, explicar e aprender.",
+          "Mantê-la indefinidamente para evitar que a gestão pareça ter recuado."
         ],
         "answer_index": 2,
         "explanation": "Interromper pode ser a decisão mais cuidadosa quando os critérios não são atendidos; responsabilidade inclui transparência, cuidado e aprendizagem."
+      },
+      "official_sources": [
+        {
+          "institution": "Ministério do Trabalho e Emprego (MTE)",
+          "relevance": "A página oficial vincula riscos, controles, monitoramento, transparência e tomada de decisão, oferecendo referência para decidir entre sustentar, ajustar ou interromper e registrar riscos residuais.",
+          "title": "Gestão de Riscos",
+          "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/acoes-e-programas/governanca/gestao-de-riscos"
+        }
+      ],
+      "activity_minutes": {
+        "min": 60,
+        "max": 60
       }
     }
   ],
@@ -147,6 +231,7 @@
       "Clareza e coerência: o artefato conecta motivo, contexto, impactos, participação, comunicação e decisão sem prometer o que não pode confirmar.",
       "Responsabilidade e participação: reconhece efeitos sobre pessoas e trabalho, define escuta e suporte, registra limites e explicita quem responde pelas decisões.",
       "Aprendizagem e verificabilidade: apresenta teste ou acompanhamento delimitado, sinais observáveis, critérios de revisão, próximos passos e uma condição clara para ajustar ou interromper."
-    ]
+    ],
+    "estimated_minutes": 45
   }
 }

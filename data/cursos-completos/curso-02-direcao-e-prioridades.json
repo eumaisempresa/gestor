@@ -15,15 +15,19 @@
       "quiz": {
         "question": "Qual prática ajuda a compreender uma direção antes de desdobrá-la?",
         "options": [
-          "Começar pelas tarefas mais conhecidas da equipe",
+          "Começar pelas tarefas já conhecidas da equipe",
           "Separar intenção, contexto, restrições e hipóteses",
-          "Escolher imediatamente um indicador numérico",
-          "Reescrever a orientação como uma nova estratégia de mercado"
+          "Definir de imediato um indicador numérico",
+          "Reescrever a orientação como estratégia de mercado"
         ],
         "answer_index": 1,
         "explanation": "Separar esses elementos reduz interpretações apressadas e mostra o que precisa de confirmação. Tarefas, indicadores ou uma nova estratégia podem ser definidos depois, quando o sentido e o contexto estiverem claros."
       },
-      "formative_assessment": "Entregue o mapa de intenção, contexto, restrições e hipóteses. A autoavaliação verifica se cada afirmação tem fonte ou está explicitamente marcada como dúvida."
+      "formative_assessment": "Entregue o mapa de intenção, contexto, restrições e hipóteses. A autoavaliação verifica se cada afirmação tem fonte ou está explicitamente marcada como dúvida.",
+      "activity_minutes": {
+        "min": 30,
+        "max": 30
+      }
     },
     {
       "number": 2,
@@ -35,15 +39,19 @@
       "quiz": {
         "question": "O que caracteriza melhor um resultado bem traduzido?",
         "options": [
-          "Uma lista extensa de tarefas da equipe",
-          "Uma condição de mudança observável para pessoas afetadas",
-          "Uma meta numérica criada sem fonte",
-          "Uma descrição genérica que serve para qualquer situação"
+          "Listar as tarefas previstas para a equipe",
+          "Descrever uma mudança observável para o público afetado",
+          "Criar uma meta numérica sem fonte confirmada",
+          "Usar uma descrição genérica, válida em qualquer contexto"
         ],
         "answer_index": 1,
         "explanation": "O resultado descreve uma condição que deve mudar e pode ser reconhecida por evidências. Ele não é apenas tarefa, não deve conter números inventados e precisa manter relação com o contexto."
       },
-      "formative_assessment": "Apresente um resultado traduzido para alguém de outra área. Se essa pessoa conseguir explicar quem muda, o que muda e como observar a mudança, o registro atende ao critério; caso contrário, revise-o."
+      "formative_assessment": "Apresente um resultado traduzido para alguém de outra área. Se essa pessoa conseguir explicar quem muda, o que muda e como observar a mudança, o registro atende ao critério; caso contrário, revise-o.",
+      "activity_minutes": {
+        "min": 40,
+        "max": 40
+      }
     },
     {
       "number": 3,
@@ -55,15 +63,27 @@
       "quiz": {
         "question": "Qual é uma consequência de explicitar o que ficou fora das prioridades?",
         "options": [
-          "Eliminar automaticamente todas as demandas restantes",
-          "Tornar visíveis as renúncias e reduzir sinais conflitantes",
-          "Garantir que nenhuma revisão futura seja necessária",
-          "Substituir a direção organizacional por uma lista local"
+          "Eliminar todas as demandas que ficaram de fora",
+          "Tornar visíveis renúncias e conflitos de prioridade",
+          "Garantir que a escolha dispense revisões futuras",
+          "Trocar a direção por uma lista de prioridades local"
         ],
         "answer_index": 1,
         "explanation": "Registrar o que ficou fora torna as escolhas compreensíveis e ajuda a administrar expectativas. Não elimina demandas, impede revisões nem substitui a direção mais ampla."
       },
-      "formative_assessment": "Faça uma conversa de 20 minutos em que outra pessoa questione suas escolhas. Você conclui quando consegue explicar os critérios, as renúncias e o gatilho de revisão sem recorrer a ‘porque sempre fazemos assim’."
+      "formative_assessment": "Faça uma conversa de 20 minutos em que outra pessoa questione suas escolhas. Você conclui quando consegue explicar os critérios, as renúncias e o gatilho de revisão sem recorrer a ‘porque sempre fazemos assim’.",
+      "official_sources": [
+        {
+          "institution": "Controladoria-Geral da União (CGU)",
+          "relevance": "A página oficial explica que o mapeamento de riscos apoia a tomada de decisão e o planejamento estratégico, relacionando-se aos critérios do módulo para escolher poucas prioridades e considerar o risco de não agir.",
+          "title": "Gestão de Riscos",
+          "url": "https://www.gov.br/cgu/pt-br/acesso-a-informacao/governanca/gestao-de-riscos"
+        }
+      ],
+      "activity_minutes": {
+        "min": 45,
+        "max": 45
+      }
     },
     {
       "number": 4,
@@ -75,15 +95,27 @@
       "quiz": {
         "question": "O que torna um compromisso útil para acompanhamento?",
         "options": [
-          "Ter uma tarefa ampla sem responsável definido",
-          "Indicar entrega ou decisão, condução, condição de conclusão e dependências",
-          "Prometer uma data exata mesmo sem capacidade confirmada",
-          "Manter todas as dependências implícitas para evitar conflito"
+          "Definir uma tarefa ampla sem indicar quem conduz",
+          "Indicar entrega, condução, conclusão e dependências",
+          "Fixar uma data exata sem confirmar capacidade disponível",
+          "Deixar dependências implícitas para evitar conflitos"
         ],
         "answer_index": 1,
         "explanation": "Esses elementos tornam o compromisso verificável e permitem negociar impedimentos. Precisão sem capacidade e dependências ocultas produzem falsa segurança; uma tarefa ampla não orienta acompanhamento."
       },
-      "formative_assessment": "Peça a uma pessoa que não participou da elaboração para identificar, em cada compromisso, quem conduz, o que será considerado concluído e qual dependência pode bloquear o avanço. Ajuste os cartões com base no teste."
+      "formative_assessment": "Peça a uma pessoa que não participou da elaboração para identificar, em cada compromisso, quem conduz, o que será considerado concluído e qual dependência pode bloquear o avanço. Ajuste os cartões com base no teste.",
+      "official_sources": [
+        {
+          "institution": "Controladoria-Geral da União (CGU)",
+          "relevance": "A fonte apresenta gestão de riscos sistemática e integrada à tomada de decisão, útil para contextualizar o registro de dependências, bloqueios e riscos nos compromissos.",
+          "title": "Gestão de Riscos",
+          "url": "https://www.gov.br/cgu/pt-br/acesso-a-informacao/governanca/gestao-de-riscos"
+        }
+      ],
+      "activity_minutes": {
+        "min": 50,
+        "max": 50
+      }
     },
     {
       "number": 5,
@@ -95,15 +127,27 @@
       "quiz": {
         "question": "Qual é o objetivo principal de uma conversa de alinhamento entre áreas?",
         "options": [
-          "Fazer todas as áreas adotarem exatamente as mesmas tarefas",
-          "Tornar resultados, interfaces, dependências e decisões visíveis",
-          "Evitar registrar divergências para preservar o relacionamento",
-          "Transferir conflitos para a equipe com menor autoridade"
+          "Fazer todas as áreas adotarem tarefas idênticas",
+          "Evidenciar resultados, interfaces, dependências e decisões",
+          "Ocultar divergências para preservar relações entre áreas",
+          "Passar conflitos à área com menor autoridade"
         ],
         "answer_index": 1,
         "explanation": "Alinhamento coordena contribuições diferentes em torno de resultados e explicita decisões necessárias. Não exige tarefas idênticas e não melhora a coordenação quando divergências ficam ocultas."
       },
-      "formative_assessment": "Realize uma reunião curta e entregue um mapa de interface com pelo menos uma dependência e uma decisão pendente. O critério é que cada área consiga confirmar sua contribuição e o próximo ponto de coordenação."
+      "formative_assessment": "Realize uma reunião curta e entregue um mapa de interface com pelo menos uma dependência e uma decisão pendente. O critério é que cada área consiga confirmar sua contribuição e o próximo ponto de coordenação.",
+      "official_sources": [
+        {
+          "institution": "Casa Civil da Presidência da República",
+          "relevance": "O guia oficial aborda coordenação, delimitação de competências, transparência, prestação de contas e aplicação contextualizada de princípios, aspectos diretamente relacionados ao alinhamento e às decisões entre áreas.",
+          "title": "Guia da Política de Governança Pública",
+          "url": "https://www.gov.br/casacivil/pt-br/assuntos/governanca/comite-interministerial-de-governanca/arquivos/guia-da-politica-de-governanca-publica_versao-defeso.pdf"
+        }
+      ],
+      "activity_minutes": {
+        "min": 60,
+        "max": 60
+      }
     },
     {
       "number": 6,
@@ -115,15 +159,19 @@
       "quiz": {
         "question": "Qual elemento deve aparecer ao comunicar uma prioridade de forma responsável?",
         "options": [
-          "Somente a lista do que será feito",
-          "Escolhas, renúncias, incertezas e como trazer novas informações",
-          "Uma promessa de que o plano não será alterado",
-          "Termos técnicos iguais para todos os públicos"
+          "Comunicar somente a lista do que será feito",
+          "Explicar escolhas, renúncias, incertezas e novidades",
+          "Prometer que o plano permanecerá sem alterações",
+          "Usar os mesmos termos técnicos com todo público"
         ],
         "answer_index": 1,
         "explanation": "Explicar escolhas, limites e incertezas ajuda as pessoas a agir e a trazer evidências. Planos podem precisar de revisão, e públicos diferentes podem exigir linguagem adequada."
       },
-      "formative_assessment": "Faça uma checagem de entendimento: peça a três pessoas que descrevam o foco e uma renúncia em suas próprias palavras. Revise a mensagem se houver interpretações incompatíveis com a decisão registrada."
+      "formative_assessment": "Faça uma checagem de entendimento: peça a três pessoas que descrevam o foco e uma renúncia em suas próprias palavras. Revise a mensagem se houver interpretações incompatíveis com a decisão registrada.",
+      "activity_minutes": {
+        "min": 35,
+        "max": 35
+      }
     },
     {
       "number": 7,
@@ -135,15 +183,33 @@
       "quiz": {
         "question": "Qual sequência favorece uma revisão baseada em evidências?",
         "options": [
-          "Pressão local, decisão imediata e justificativa posterior",
-          "Evidência, distinção entre fato e interpretação, decisão e atualização dos registros",
-          "Opinião da pessoa mais sênior e encerramento do acompanhamento",
-          "Manutenção automática até o fim do período, sem observar o contexto"
+          "Seguir a pressão local e justificar a decisão depois, sem análise prévia",
+          "Analisar evidências, separar fatos e interpretações, decidir e registrar.",
+          "Seguir a opinião mais sênior e encerrar o acompanhamento sem análise",
+          "Manter a prioridade até o fim, sem observar mudanças ou evidências"
         ],
         "answer_index": 1,
         "explanation": "Separar evidência de interpretação melhora a qualidade da decisão e permite atualizar compromissos e comunicações de forma coerente. As outras opções ignoram aprendizagem ou dependem de autoridade sem análise."
       },
-      "formative_assessment": "Facilite uma revisão com uma prioridade real ou simulada e produza um registro com fonte da evidência, hipótese alternativa e decisão. O critério é mostrar como a decisão poderia mudar se uma informação ainda pendente fosse confirmada."
+      "formative_assessment": "Facilite uma revisão com uma prioridade real ou simulada e produza um registro com fonte da evidência, hipótese alternativa e decisão. O critério é mostrar como a decisão poderia mudar se uma informação ainda pendente fosse confirmada.",
+      "official_sources": [
+        {
+          "institution": "Controladoria-Geral da União (CGU)",
+          "relevance": "A página relaciona gestão de riscos à melhoria contínua, ao planejamento e à antecipação de mudanças, oferecendo referência institucional para revisar prioridades com evidências e atualizar decisões.",
+          "title": "Gestão de Riscos",
+          "url": "https://www.gov.br/cgu/pt-br/acesso-a-informacao/governanca/gestao-de-riscos"
+        },
+        {
+          "institution": "Secretaria de Governo Digital do Governo Federal",
+          "relevance": "A página oficial descreve o uso de análises e evidências para reduzir incertezas e aprimorar decisões, em sintonia com a distinção entre fato, interpretação, hipótese e decisão do módulo.",
+          "title": "Decisão Baseada em Dados",
+          "url": "https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/decisao-baseada-em-dados"
+        }
+      ],
+      "activity_minutes": {
+        "min": 60,
+        "max": 60
+      }
     }
   ],
   "final_assessment": {
@@ -154,6 +220,8 @@
       "Coerência: os resultados, prioridades e compromissos permanecem ligados à direção recebida, sem extrapolar para uma estratégia nova ou para recomendações específicas de um setor.",
       "Clareza e verificabilidade: escolhas, renúncias, responsáveis, dependências, condições de conclusão e evidências a confirmar estão explícitos e compreensíveis para outra área.",
       "Aprendizagem e coordenação: o artefato prevê comunicação, revisão baseada em evidências, tratamento de incertezas e ajustes nas interfaces entre áreas."
-    ]
-  }
+    ],
+    "estimated_minutes": 45
+  },
+  "book_description": "Este caderno acompanha a tradução da direção em resultados, a escolha de prioridades, os compromissos entre áreas, a comunicação das renúncias e a revisão das decisões com evidências."
 }

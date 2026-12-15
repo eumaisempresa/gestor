@@ -8,13 +8,25 @@
   "quiz": {
     "question": "Qual é um bom primeiro passo para preparar uma conversa difícil?",
     "options": [
-      "Definir previamente a culpa da outra pessoa",
+      "Decidir previamente quem é culpado e conduzir a conversa nessa direção",
       "Reunir fatos observáveis, propósito, impacto e limite relevante",
-      "Enviar uma mensagem pública para evitar desconforto presencial",
-      "Esperar que a tensão desapareça sem conversar"
+      "Expor a tensão em mensagem pública para evitar conversa presencial",
+      "Aguardar que o problema desapareça sem tratar do assunto"
     ],
     "answer_index": 1,
     "explanation": "Preparar fatos, propósito, impacto e limites reduz julgamentos e aumenta a chance de uma conversa clara. Situações de risco podem exigir canais e orientação específicos."
+  },
+  "official_sources": [
+    {
+      "institution": "Ministério do Trabalho e Emprego",
+      "relevance": "O material orienta gestores sobre prevenção, acolhimento, registro e encaminhamento de situações de assédio ou discriminação, sustentando a cautela do módulo ao interromper a via informal e acionar canais adequados em casos de risco.",
+      "title": "Guia de Prevenção ao Assédio Moral e Sexual",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/guia-de-prevencao-ao-assedio-moral-e-sexual/cartilha-discriminacao-e-assedio-mte.pdf"
+    }
+  ],
+  "activity_minutes": {
+    "min": 30,
+    "max": 30
   },
   "course_id": "curso-06",
   "course_title": "Liderança, Perfil e Autoconhecimento"

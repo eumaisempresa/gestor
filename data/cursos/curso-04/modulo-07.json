@@ -8,13 +8,25 @@
   "quiz": {
     "question": "Qual prática reduz o risco de incentivos perversos?",
     "options": [
-      "Vincular toda decisão a um único número simples.",
-      "Revisar efeitos colaterais com pessoas afetadas e combinar medidas com contexto e qualidade.",
-      "Aumentar a pressão sempre que a meta não for atingida.",
-      "Manter uma medida indefinidamente porque ela já existe."
+      "Vincular toda decisão a um único número simples e comparável entre equipes.",
+      "Rever efeitos colaterais com quem trabalha e equilibrar contexto e qualidade.",
+      "Aumentar a pressão sobre a equipe sempre que a meta não for atingida.",
+      "Manter uma medida indefinidamente apenas porque ela já existe no painel."
     ],
     "answer_index": 1,
     "explanation": "Revisar consequências com quem vive o trabalho e observar dimensões não capturadas ajuda a detectar distorções e ajustar o sistema de medidas."
+  },
+  "official_sources": [
+    {
+      "institution": "Controladoria-Geral da União (CGU)",
+      "relevance": "Guia oficial, explicitamente voltado à cultura ética, prevenção de irregularidades e fortalecimento da governança; é útil para discutir efeitos comportamentais, riscos e revisão de medidas sem incentivos indevidos.",
+      "title": "Programa de Integridade: Diretrizes para Empresas Privadas (Vol. II) (2024)",
+      "url": "https://www.gov.br/cgu/pt-br/assuntos/integridade-privada/materiaisdeorientacao/manuais/programa-de-integridade-diretrizes-para-empresas-privadas-vol-ii-2024.pdf"
+    }
+  ],
+  "activity_minutes": {
+    "min": 45,
+    "max": 60
   },
   "course_id": "curso-04",
   "course_title": "Desempenho e Resultados"

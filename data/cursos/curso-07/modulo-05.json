@@ -8,13 +8,25 @@
   "quiz": {
     "question": "Como escolher a frequência de acompanhamento?",
     "options": [
-      "Usar a mesma frequência para todas as pessoas e responsabilidades.",
-      "Acompanhar apenas no prazo final, para não interferir.",
-      "Definir a frequência considerando risco, novidade, interdependências e prontidão, ajustando conforme evidências.",
-      "Solicitar atualizações diárias até que a entrega termine."
+      "Aplicar frequência igual a todas as pessoas e responsabilidades.",
+      "Acompanhar apenas no prazo final, evitando qualquer interferência antes da entrega.",
+      "Ajustar a frequência a riscos, novidades, dependências, prontidão e evidências.",
+      "Exigir atualizações diárias até concluir toda entrega, em qualquer contexto."
     ],
     "answer_index": 2,
     "explanation": "A frequência proporcional considera as condições da delegação e pode mudar com o que for observado. Uma regra fixa, o abandono até o final ou a atualização diária para todos não distinguem apoio de microgestão."
+  },
+  "official_sources": [
+    {
+      "institution": "Controladoria-Geral da União (CGU) / Departamento Nacional de Infraestrutura de Transportes (DNIT)",
+      "relevance": "A fonte aborda monitoramento, avaliação, medidas de controle, reação a mudanças e melhoria contínua, temas presentes no acompanhamento proporcional.",
+      "title": "Metodologia de Gestão de Riscos",
+      "url": "https://www.gov.br/dnit/pt-br/assuntos/integridade/coordenacao-geral-de-integridade/publicacoes/documentos-de-referencia-a-integridade/metodologia_de_riscos_2_0.pdf"
+    }
+  ],
+  "activity_minutes": {
+    "min": 25,
+    "max": 25
   },
   "course_id": "curso-07",
   "course_title": "Delegação, Autonomia e Responsabilização"

@@ -8,13 +8,17 @@
   "quiz": {
     "question": "Qual é a função principal de um responsável por uma prioridade?",
     "options": [
-      "Executar sozinho todas as tarefas relacionadas.",
+      "Executar sozinho todas as tarefas ligadas à prioridade.",
       "Garantir avanço, tratar interfaces e tornar impedimentos visíveis.",
-      "Aprovar qualquer decisão de todas as áreas envolvidas.",
-      "Substituir a autonomia das demais pessoas para reduzir divergências."
+      "Aprovar decisões de todas as áreas envolvidas na prioridade.",
+      "Substituir a autonomia das pessoas para reduzir divergências."
     ],
     "answer_index": 1,
     "explanation": "O responsável coordena o avanço e assegura que dependências, decisões e impedimentos sejam tratados. Isso não significa concentrar toda a execução nem eliminar a autonomia de quem contribui."
+  },
+  "activity_minutes": {
+    "min": 40,
+    "max": 60
   },
   "course_id": "curso-10",
   "course_title": "Resultados Sustentáveis e Integração Gerencial"

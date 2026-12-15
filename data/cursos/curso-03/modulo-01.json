@@ -8,13 +8,17 @@
   "quiz": {
     "question": "Qual registro melhor transforma uma prioridade em trabalho visível?",
     "options": [
-      "Uma frase motivacional sobre a importância da prioridade.",
-      "Uma lista de todas as tarefas possíveis, sem ordem ou critério de conclusão.",
+      "Uma frase que descreve a prioridade, sem indicar como reconhecer o avanço.",
+      "Um inventário amplo de tarefas, sem sequência nem critério para considerar algo concluído.",
       "Resultado esperado, frentes de trabalho, próximo passo e evidência de conclusão.",
-      "Um prazo final definido antes de esclarecer o que precisa ser entregue."
+      "Um prazo final acompanhado de tarefas genéricas, sem esclarecer a entrega esperada."
     ],
     "answer_index": 2,
     "explanation": "A alternativa correta conecta a prioridade a elementos observáveis, permitindo que a equipe reconheça avanço, conclusão e pontos ainda indefinidos."
+  },
+  "activity_minutes": {
+    "min": 30,
+    "max": 45
   },
   "course_id": "curso-03",
   "course_title": "Execução e Cadência Gerencial"

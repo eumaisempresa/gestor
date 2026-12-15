@@ -8,13 +8,25 @@
   "quiz": {
     "question": "Por que é importante diferenciar quem contribui de quem decide?",
     "options": [
-      "Para impedir que qualquer pessoa ofereça informação",
-      "Para tornar explícitos autoridade, participação e responsabilidade pelo resultado",
-      "Para concentrar todas as tarefas na pessoa gestora",
-      "Para substituir a comunicação por uma tabela"
+      "Impedir que outras pessoas ofereçam informações à decisão",
+      "Explicitar autoridade, participação e responsabilidade",
+      "Concentrar tarefas e decisões na pessoa gestora",
+      "Substituir conversas e alinhamentos por uma tabela"
     ],
     "answer_index": 1,
     "explanation": "A distinção evita expectativas conflitantes e deixa claro como a contribuição se relaciona com a autoridade final."
+  },
+  "official_sources": [
+    {
+      "institution": "Escola Nacional de Administração Pública (Enap)",
+      "relevance": "A página descreve tomada de decisão baseada em evidências, estruturas de governança e responsabilidades institucionais, úteis para diferenciar autoridade, participação e responsabilidade.",
+      "title": "Governança",
+      "url": "https://www.enap.gov.br/acesso-a-informacao/acoes-e-programas/governanca/"
+    }
+  ],
+  "activity_minutes": {
+    "min": 30,
+    "max": 30
   },
   "course_id": "curso-05",
   "course_title": "Decisões Gerenciais e Resolução de Problemas"

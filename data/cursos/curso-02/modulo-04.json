@@ -8,15 +8,27 @@
   "quiz": {
     "question": "O que torna um compromisso útil para acompanhamento?",
     "options": [
-      "Ter uma tarefa ampla sem responsável definido",
-      "Indicar entrega ou decisão, condução, condição de conclusão e dependências",
-      "Prometer uma data exata mesmo sem capacidade confirmada",
-      "Manter todas as dependências implícitas para evitar conflito"
+      "Definir uma tarefa ampla sem indicar quem conduz",
+      "Indicar entrega, condução, conclusão e dependências",
+      "Fixar uma data exata sem confirmar capacidade disponível",
+      "Deixar dependências implícitas para evitar conflitos"
     ],
     "answer_index": 1,
     "explanation": "Esses elementos tornam o compromisso verificável e permitem negociar impedimentos. Precisão sem capacidade e dependências ocultas produzem falsa segurança; uma tarefa ampla não orienta acompanhamento."
   },
   "formative_assessment": "Peça a uma pessoa que não participou da elaboração para identificar, em cada compromisso, quem conduz, o que será considerado concluído e qual dependência pode bloquear o avanço. Ajuste os cartões com base no teste.",
+  "official_sources": [
+    {
+      "institution": "Controladoria-Geral da União (CGU)",
+      "relevance": "A fonte apresenta gestão de riscos sistemática e integrada à tomada de decisão, útil para contextualizar o registro de dependências, bloqueios e riscos nos compromissos.",
+      "title": "Gestão de Riscos",
+      "url": "https://www.gov.br/cgu/pt-br/acesso-a-informacao/governanca/gestao-de-riscos"
+    }
+  ],
+  "activity_minutes": {
+    "min": 50,
+    "max": 50
+  },
   "course_id": "curso-02",
   "course_title": "Direção e Prioridades"
 }

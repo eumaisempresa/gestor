@@ -8,13 +8,17 @@
   "quiz": {
     "question": "Qual ação ajuda primeiro a enquadrar uma decisão?",
     "options": [
-      "Escolher imediatamente a alternativa mais conhecida",
-      "Definir o que será decidido, com propósito, prazo e limites",
-      "Solicitar opiniões sem informar o tema da decisão",
-      "Registrar apenas a preferência da pessoa gestora"
+      "Escolher de imediato a alternativa mais familiar",
+      "Definir decisão, propósito, prazo e limites",
+      "Pedir opiniões antes de esclarecer qual tema será decidido",
+      "Registrar somente a preferência da pessoa responsável"
     ],
     "answer_index": 1,
     "explanation": "Definir objeto, propósito, prazo e limites cria uma base comum sem antecipar a solução."
+  },
+  "activity_minutes": {
+    "min": 30,
+    "max": 30
   },
   "course_id": "curso-05",
   "course_title": "Decisões Gerenciais e Resolução de Problemas"

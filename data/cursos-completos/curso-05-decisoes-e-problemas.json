@@ -15,13 +15,17 @@
       "quiz": {
         "question": "Qual ação ajuda primeiro a enquadrar uma decisão?",
         "options": [
-          "Escolher imediatamente a alternativa mais conhecida",
-          "Definir o que será decidido, com propósito, prazo e limites",
-          "Solicitar opiniões sem informar o tema da decisão",
-          "Registrar apenas a preferência da pessoa gestora"
+          "Escolher de imediato a alternativa mais familiar",
+          "Definir decisão, propósito, prazo e limites",
+          "Pedir opiniões antes de esclarecer qual tema será decidido",
+          "Registrar somente a preferência da pessoa responsável"
         ],
         "answer_index": 1,
         "explanation": "Definir objeto, propósito, prazo e limites cria uma base comum sem antecipar a solução."
+      },
+      "activity_minutes": {
+        "min": 30,
+        "max": 30
       }
     },
     {
@@ -34,13 +38,17 @@
       "quiz": {
         "question": "Qual afirmação é uma hipótese, e não um fato confirmado?",
         "options": [
-          "O registro da reunião indica que a entrega foi remarcada",
-          "A equipe informou por escrito a data combinada",
-          "A mudança provavelmente ocorreu por falta de alinhamento",
-          "Ainda não há confirmação sobre quem fará a próxima etapa"
+          "O registro da reunião mostra que a entrega foi remarcada",
+          "A equipe confirmou por escrito a data combinada",
+          "A mudança pode ter ocorrido por falta de alinhamento",
+          "Ainda não há confirmação de quem fará a próxima etapa"
         ],
         "answer_index": 2,
         "explanation": "“Provavelmente” indica uma explicação possível, que precisa ser examinada antes de ser tratada como fato."
+      },
+      "activity_minutes": {
+        "min": 35,
+        "max": 35
       }
     },
     {
@@ -53,13 +61,17 @@
       "quiz": {
         "question": "Qual formulação evita pular diretamente para uma solução?",
         "options": [
-          "Comprar uma plataforma para resolver todos os atrasos",
-          "Treinar a equipe imediatamente para eliminar a dificuldade",
-          "A comunicação entre as etapas não está consistente, gerando retrabalho observado em situações específicas",
-          "Trocar a pessoa responsável pela atividade"
+          "Comprar uma plataforma para reduzir os atrasos atuais",
+          "Treinar a equipe para eliminar a dificuldade atual",
+          "Falhas na comunicação entre etapas geram retrabalho",
+          "Trocar a pessoa responsável por essa atividade"
         ],
         "answer_index": 2,
         "explanation": "A alternativa descreve uma diferença observável e seu impacto sem determinar antecipadamente qual solução será usada."
+      },
+      "activity_minutes": {
+        "min": 40,
+        "max": 40
       }
     },
     {
@@ -72,13 +84,25 @@
       "quiz": {
         "question": "O que torna uma comparação de opções mais responsável?",
         "options": [
-          "Escolher a opção preferida e procurar apenas argumentos favoráveis",
-          "Usar critérios explícitos e registrar consequências, riscos e dependências",
-          "Evitar a opção de não agir para acelerar a reunião",
-          "Converter toda avaliação contextual em uma pontuação definitiva"
+          "Escolher a opção preferida e buscar só argumentos favoráveis",
+          "Usar critérios explícitos e registrar efeitos, riscos e dependências",
+          "Excluir a opção de não agir para encerrar logo a reunião",
+          "Transformar toda avaliação contextual em pontuação definitiva"
         ],
         "answer_index": 1,
         "explanation": "Critérios e consequências explícitos tornam a análise examinável e permitem discutir limites, riscos e dependências."
+      },
+      "official_sources": [
+        {
+          "institution": "Tribunal de Contas da União (TCU)",
+          "relevance": "Fonte oficial sobre gestão de riscos como instrumento de governança e sobre sua consideração na definição de estratégia e objetivos, diretamente relacionada à comparação de opções, riscos e consequências.",
+          "title": "Referencial Básico de Gestão de Riscos",
+          "url": "https://portal.tcu.gov.br/publicacoes-institucionais/cartilha-manual-ou-tutorial/referencial-basico-de-gestao-de-riscos"
+        }
+      ],
+      "activity_minutes": {
+        "min": 45,
+        "max": 45
       }
     },
     {
@@ -91,13 +115,25 @@
       "quiz": {
         "question": "Por que é importante diferenciar quem contribui de quem decide?",
         "options": [
-          "Para impedir que qualquer pessoa ofereça informação",
-          "Para tornar explícitos autoridade, participação e responsabilidade pelo resultado",
-          "Para concentrar todas as tarefas na pessoa gestora",
-          "Para substituir a comunicação por uma tabela"
+          "Impedir que outras pessoas ofereçam informações à decisão",
+          "Explicitar autoridade, participação e responsabilidade",
+          "Concentrar tarefas e decisões na pessoa gestora",
+          "Substituir conversas e alinhamentos por uma tabela"
         ],
         "answer_index": 1,
         "explanation": "A distinção evita expectativas conflitantes e deixa claro como a contribuição se relaciona com a autoridade final."
+      },
+      "official_sources": [
+        {
+          "institution": "Escola Nacional de Administração Pública (Enap)",
+          "relevance": "A página descreve tomada de decisão baseada em evidências, estruturas de governança e responsabilidades institucionais, úteis para diferenciar autoridade, participação e responsabilidade.",
+          "title": "Governança",
+          "url": "https://www.enap.gov.br/acesso-a-informacao/acoes-e-programas/governanca/"
+        }
+      ],
+      "activity_minutes": {
+        "min": 30,
+        "max": 30
       }
     },
     {
@@ -110,13 +146,25 @@
       "quiz": {
         "question": "O que deve acompanhar um escalonamento bem preparado?",
         "options": [
-          "Apenas a afirmação de que a equipe não conseguiu resolver",
-          "Contexto, impedimento, alternativas consideradas e decisão necessária",
-          "Uma mensagem genérica enviada a todas as áreas",
-          "A transferência integral da responsabilidade para a instância superior"
+          "Apenas afirmar que a equipe não conseguiu resolver",
+          "Apresentar contexto, impedimento, alternativas e decisão necessária",
+          "Enviar uma mensagem genérica para todas as áreas envolvidas",
+          "Transferir toda a responsabilidade à instância superior"
         ],
         "answer_index": 1,
         "explanation": "Esses elementos permitem que a instância adequada entenda o caso e decida ou desbloqueie o que excede a autonomia local."
+      },
+      "official_sources": [
+        {
+          "institution": "Escola Nacional de Administração Pública (Enap)",
+          "relevance": "A página confirma que a gestão de riscos apoia decisões, define responsabilidades e envolve monitoramento e comunicação de riscos, pontos diretamente ligados a registro, comunicação e escalonamento.",
+          "title": "Governança",
+          "url": "https://www.enap.gov.br/acesso-a-informacao/acoes-e-programas/governanca/"
+        }
+      ],
+      "activity_minutes": {
+        "min": 40,
+        "max": 40
       }
     },
     {
@@ -129,13 +177,17 @@
       "quiz": {
         "question": "Qual é uma finalidade adequada da revisão de uma decisão?",
         "options": [
-          "Encontrar uma pessoa para culpar pelo resultado",
+          "Encontrar alguém para culpar pelo resultado obtido",
           "Provar que a decisão original estava sempre correta",
-          "Comparar expectativas e resultados, ajustar o curso e registrar aprendizados",
-          "Evitar novas decisões até que toda incerteza desapareça"
+          "Comparar expectativas e resultados, ajustar e aprender.",
+          "Adiar novas decisões até desaparecer toda incerteza"
         ],
         "answer_index": 2,
         "explanation": "A revisão transforma resultados e surpresas em ajustes e aprendizado, sem reduzir a análise à culpa ou à defesa da escolha original."
+      },
+      "activity_minutes": {
+        "min": 45,
+        "max": 45
       }
     }
   ],
@@ -147,6 +199,7 @@
       "Clareza e qualidade do raciocínio: o problema, as evidências, as incertezas, as opções e os critérios estão diferenciados e conectados ao resultado desejado.",
       "Responsabilidade e execução: autoridade, papéis, comunicação, próximos passos e condições de escalonamento estão explícitos e são observáveis.",
       "Aprendizado e revisão: o artefato define sinais, responsável e data de acompanhamento, além de explicar como resultados e premissas poderão orientar ajustes futuros."
-    ]
+    ],
+    "estimated_minutes": 45
   }
 }

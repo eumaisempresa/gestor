@@ -8,13 +8,25 @@
   "quiz": {
     "question": "Qual análise apoia melhor uma decisão inicial sobre o que delegar?",
     "options": [
-      "Delegar sempre a tarefa mais simples, independentemente do contexto.",
-      "Considerar resultado, risco, complexidade, prontidão específica e apoio disponível.",
-      "Delegar apenas atividades que a pessoa já executou muitas vezes.",
-      "Escolher a tarefa com maior visibilidade para demonstrar confiança."
+      "Delegar a tarefa mais simples, sem analisar o contexto.",
+      "Considerar resultado, risco, complexidade, prontidão e apoio.",
+      "Delegar apenas atividades já praticadas pela pessoa.",
+      "Escolher a tarefa mais visível para demonstrar confiança."
     ],
     "answer_index": 1,
     "explanation": "A alternativa correta combina as variáveis que tornam a delegação adequada ao contexto. Prontidão é específica para a responsabilidade e pode ser desenvolvida com apoio; simplicidade, experiência prévia ou visibilidade isoladas não bastam."
+  },
+  "official_sources": [
+    {
+      "institution": "Controladoria-Geral da União (CGU) / Departamento Nacional de Infraestrutura de Transportes (DNIT)",
+      "relevance": "Fonte institucional sobre identificação e tratamento de riscos, informação disponível, tomada de decisão e responsabilidades; dialoga com a escolha contextual do que delegar.",
+      "title": "Metodologia de Gestão de Riscos",
+      "url": "https://www.gov.br/dnit/pt-br/assuntos/integridade/coordenacao-geral-de-integridade/publicacoes/documentos-de-referencia-a-integridade/metodologia_de_riscos_2_0.pdf"
+    }
+  ],
+  "activity_minutes": {
+    "min": 30,
+    "max": 30
   },
   "course_id": "curso-07",
   "course_title": "Delegação, Autonomia e Responsabilização"

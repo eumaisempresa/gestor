@@ -8,13 +8,17 @@
   "quiz": {
     "question": "Qual prática favorece influência responsável entre pares?",
     "options": [
-      "Usar a autoridade formal para encerrar qualquer divergência.",
-      "Ocultar dependências para preservar a imagem de autonomia.",
-      "Explicitar interesses e dependências, escutar o outro lado e construir um acordo verificável.",
-      "Deixar todos os alinhamentos para reuniões gerais."
+      "Usar a autoridade formal para encerrar rapidamente qualquer divergência entre pares.",
+      "Ocultar dependências para preservar a imagem de autonomia e controle da área.",
+      "Explicitar interesses, escutar dependências e construir um acordo verificável.",
+      "Concentrar todos os alinhamentos em reuniões gerais, periódicas e abrangentes."
     ],
     "answer_index": 2,
     "explanation": "A alternativa correta trata influência como coordenação baseada em clareza, escuta e acordos. Isso permite lidar com interdependências sem impor, ocultar informações ou depender de um único fórum."
+  },
+  "activity_minutes": {
+    "min": 35,
+    "max": 35
   },
   "course_id": "curso-01",
   "course_title": "Papel e Mandato do Gestor"

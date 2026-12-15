@@ -8,13 +8,25 @@
   "quiz": {
     "question": "Diante de um possível conflito de interesse, qual é a resposta mais responsável?",
     "options": [
-      "Ocultar o vínculo para evitar questionamentos sobre a decisão.",
-      "Decidir rapidamente e explicar apenas se alguém reclamar.",
+      "Ocultar o vínculo para evitar questionamentos sobre a imparcialidade da decisão.",
+      "Decidir rapidamente, sem consulta, e explicar apenas se houver reclamação formal.",
       "Declarar o conflito, avaliar afastamento ou salvaguardas e consultar o canal adequado.",
-      "Acusar publicamente a pessoa envolvida para demonstrar tolerância zero."
+      "Acusar publicamente a pessoa envolvida para demonstrar tolerância zero, sem apurar os fatos."
     ],
     "answer_index": 2,
     "explanation": "A declaração e o encaminhamento transparente permitem avaliar imparcialidade e proteção. Salvaguardas ou afastamento devem considerar o contexto e a orientação aplicável."
+  },
+  "official_sources": [
+    {
+      "institution": "Controladoria-Geral da União (CGU)",
+      "relevance": "Orienta informar-se sobre normas vigentes, avaliar a situação concreta e consultar instâncias responsáveis quando persistirem dúvidas sobre conflito de interesses.",
+      "title": "Conflito de Interesses",
+      "url": "https://www.gov.br/cgu/pt-br/centrais-de-conteudo/campanhas/integridade-publica/conflito-de-interesses"
+    }
+  ],
+  "activity_minutes": {
+    "min": 50,
+    "max": 50
   },
   "course_id": "curso-09",
   "course_title": "Governança, Riscos e Ética Gerencial"

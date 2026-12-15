@@ -8,13 +8,17 @@
   "quiz": {
     "question": "Como um sinal antecedente deve ser usado?",
     "options": [
-      "Como prova suficiente de que o resultado futuro ocorrerá.",
-      "Como uma pista para investigar e acompanhar, em conjunto com resultados e contexto.",
-      "Como substituto permanente de qualquer resultado observado.",
-      "Como base para comparar indivíduos sem considerar condições."
+      "Como prova suficiente de que o resultado futuro necessariamente ocorrerá.",
+      "Como pista para investigar e acompanhar, junto com resultados e contexto.",
+      "Como substituto permanente de qualquer resultado já observado ou registrado.",
+      "Como base para comparar indivíduos, sem considerar condições ou contexto."
     ],
     "answer_index": 1,
     "explanation": "Um sinal antecedente é uma pista, não uma garantia. A leitura responsável combina acompanhamento, resultado observado e contexto antes de decidir."
+  },
+  "activity_minutes": {
+    "min": 30,
+    "max": 50
   },
   "course_id": "curso-04",
   "course_title": "Desempenho e Resultados"

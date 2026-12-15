@@ -8,13 +8,17 @@
   "quiz": {
     "question": "Qual resultado torna uma retrospectiva acionável?",
     "options": [
-      "Uma lista extensa de reclamações sobre pessoas e áreas.",
-      "A decisão de manter todos os rituais iguais para evitar mudanças.",
-      "Poucos ajustes testáveis, com responsável, período e sinal de avaliação.",
-      "Uma explicação definitiva sobre a causa de todos os problemas do ciclo."
+      "Reunir reclamações sobre pessoas e áreas, sem definir mudança testável.",
+      "Manter todos os rituais inalterados, para evitar custos e incertezas.",
+      "Definir poucos ajustes testáveis, com responsável, período e sinal de avaliação.",
+      "Escolher uma causa única para todos os problemas, antes de testar qualquer ajuste."
     ],
     "answer_index": 2,
     "explanation": "A alternativa correta transforma aprendizado em experimentos delimitados, permitindo observar se a mudança melhora a cadência sem prometer certeza antecipada."
+  },
+  "activity_minutes": {
+    "min": 45,
+    "max": 60
   },
   "course_id": "curso-03",
   "course_title": "Execução e Cadência Gerencial"

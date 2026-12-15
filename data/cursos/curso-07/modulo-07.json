@@ -8,13 +8,25 @@
   "quiz": {
     "question": "Qual decisão indica uma ampliação responsável de autonomia?",
     "options": [
-      "Retirar todos os limites depois de uma entrega bem-sucedida.",
-      "Manter exatamente o mesmo controle, mesmo quando as evidências mostram maior prontidão.",
-      "Ampliar o espaço de decisão em um novo escopo, preservando critérios e gatilhos de escalonamento.",
-      "Transferir uma responsabilidade maior sem revisar recursos ou contexto."
+      "Retirar todos os limites após uma única entrega bem-sucedida.",
+      "Manter o mesmo controle mesmo diante de evidências de prontidão.",
+      "Ampliar decisões em novo escopo, mantendo critérios e gatilhos.",
+      "Aumentar a responsabilidade sem revisar recursos, riscos ou contexto."
     ],
     "answer_index": 2,
     "explanation": "A alternativa correta amplia autonomia de forma gradual e verificável, mantendo referências de qualidade e segurança. Retirar limites sem análise, controlar por inércia ou aumentar escopo sem condições não constitui desenvolvimento responsável."
+  },
+  "official_sources": [
+    {
+      "institution": "Controladoria-Geral da União (CGU) / Departamento Nacional de Infraestrutura de Transportes (DNIT)",
+      "relevance": "A fonte trata de monitoramento, revisão, adaptação a mudanças, melhoria contínua e definição de responsabilidades, úteis para revisar e ampliar autonomia com salvaguardas.",
+      "title": "Metodologia de Gestão de Riscos",
+      "url": "https://www.gov.br/dnit/pt-br/assuntos/integridade/coordenacao-geral-de-integridade/publicacoes/documentos-de-referencia-a-integridade/metodologia_de_riscos_2_0.pdf"
+    }
+  ],
+  "activity_minutes": {
+    "min": 45,
+    "max": 45
   },
   "course_id": "curso-07",
   "course_title": "Delegação, Autonomia e Responsabilização"

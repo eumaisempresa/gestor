@@ -5,6 +5,15 @@
     "title": "Papel e Mandato do Gestor",
     "summary": "Curso para tornar explícitos o mandato gerencial, os limites de autoridade, as responsabilidades e as relações de influência no trabalho de gestão.",
     "objective": "Ao concluir o curso, a pessoa participante será capaz de descrever seu mandato, distinguir autoridade de influência, explicitar direitos de decisão e limites, alinhar relações de trabalho, lidar com conflitos de prioridade e registrar um contrato de atuação e um plano pessoal de desenvolvimento.",
+    "book_description": "",
+    "workload": {
+      "activity_min_minutes": 290,
+      "activity_max_minutes": 290,
+      "lesson_quiz_minutes": 35,
+      "assessment_minutes": 45,
+      "min_minutes": 370,
+      "max_minutes": 370
+    },
     "final_assessment": {
       "title": "Mini-prova: contrato de atuação e decisão de mandato",
       "challenge": "Escolha uma frente de trabalho real ou um caso genérico de equipe e produza um artefato integrado: uma ficha de mandato com responsabilidades, direitos de decisão, limites e prestação de contas; um mapa breve de relações e dependências; um registro de um conflito de prioridade com recomendação de escalonamento; e um contrato de atuação com duas práticas de desenvolvimento.",
@@ -13,7 +22,8 @@
         "Clareza do mandato: responsabilidades, autoridade, limites e prestação de contas estão diferenciados e ligados a decisões observáveis.",
         "Qualidade da coordenação: relações, dependências, conflitos de prioridade e escalonamento aparecem com contexto, critérios e pedidos explícitos.",
         "Aplicabilidade e aprendizagem: o contrato de atuação e o plano de desenvolvimento contêm práticas concretas, evidências a observar, validações necessárias e revisão prevista."
-      ]
+      ],
+      "estimated_minutes": 45
     },
     "module_files": [
       "cursos/curso-01/modulo-01.json",
@@ -31,6 +41,15 @@
     "title": "Direção e Prioridades",
     "summary": "Curso para transformar uma direção organizacional já existente em resultados compreensíveis, poucas prioridades e compromissos coordenados entre áreas.",
     "objective": "Ao final, a pessoa gestora deverá conseguir interpretar a direção recebida, traduzi-la em resultados observáveis, selecionar prioridades limitadas, desdobrá-las em compromissos, alinhar dependências, comunicar escolhas e revisar o caminho com evidências do trabalho.",
+    "book_description": "Este caderno acompanha a tradução da direção em resultados, a escolha de prioridades, os compromissos entre áreas, a comunicação das renúncias e a revisão das decisões com evidências.",
+    "workload": {
+      "activity_min_minutes": 320,
+      "activity_max_minutes": 320,
+      "lesson_quiz_minutes": 35,
+      "assessment_minutes": 45,
+      "min_minutes": 400,
+      "max_minutes": 400
+    },
     "final_assessment": {
       "title": "Mini-prova: mapa integrado de direção e prioridades",
       "challenge": "A partir de uma direção organizacional existente, ou de um caso genérico fornecido pela liderança, construa um artefato integrado que mostre o caminho da interpretação à revisão. Não crie uma nova estratégia de mercado nem invente números ou evidências.",
@@ -39,7 +58,8 @@
         "Coerência: os resultados, prioridades e compromissos permanecem ligados à direção recebida, sem extrapolar para uma estratégia nova ou para recomendações específicas de um setor.",
         "Clareza e verificabilidade: escolhas, renúncias, responsáveis, dependências, condições de conclusão e evidências a confirmar estão explícitos e compreensíveis para outra área.",
         "Aprendizagem e coordenação: o artefato prevê comunicação, revisão baseada em evidências, tratamento de incertezas e ajustes nas interfaces entre áreas."
-      ]
+      ],
+      "estimated_minutes": 45
     },
     "module_files": [
       "cursos/curso-02/modulo-01.json",
@@ -57,6 +77,15 @@
     "title": "Execução e Cadência Gerencial",
     "summary": "Um curso prático para transformar prioridades gerenciais em compromissos visíveis, acompanháveis e ajustáveis, com clareza de responsabilidades, dependências, rituais e decisões de execução.",
     "objective": "Ao concluir o curso, a pessoa gestora será capaz de organizar a execução de compromissos de uma equipe ou área, explicitar donos e prazos, tornar dependências visíveis, conduzir acompanhamentos úteis, remover impedimentos, renegociar com responsabilidade e ajustar a cadência a partir de aprendizados do trabalho real.",
+    "book_description": "",
+    "workload": {
+      "activity_min_minutes": 245,
+      "activity_max_minutes": 335,
+      "lesson_quiz_minutes": 35,
+      "assessment_minutes": 45,
+      "min_minutes": 325,
+      "max_minutes": 415
+    },
     "final_assessment": {
       "title": "Mini-prova: desenhar e testar uma cadência gerencial",
       "challenge": "Escolha uma prioridade real de uma equipe ou área e construa um plano de execução para um ciclo curto. O plano deve tornar visível o resultado e as frentes de trabalho, registrar compromissos com donos e prazos, explicitar ao menos uma dependência, propor rituais e canais de acompanhamento, prever tratamento de um impedimento ou regra de renegociação, definir uma reunião gerencial útil e incluir uma retrospectiva com ajustes testáveis.",
@@ -65,7 +94,8 @@
         "Clareza e verificabilidade: o artefato permite reconhecer o resultado, os próximos passos, os donos, os prazos e os critérios de conclusão sem depender de explicações informais.",
         "Coordenação responsável: dependências, riscos, impedimentos, decisões e renegociações estão explícitos, com interfaces e apoios compatíveis com o contexto informado.",
         "Cadência que aprende: os rituais e reuniões têm propósito e saídas claras, e a retrospectiva propõe ajustes testáveis com responsáveis e sinais de avaliação."
-      ]
+      ],
+      "estimated_minutes": 45
     },
     "module_files": [
       "cursos/curso-03/modulo-01.json",
@@ -83,6 +113,15 @@
     "title": "Desempenho e Resultados",
     "summary": "Curso para interpretar o desempenho de equipes, áreas e iniciativas por meio de indicadores contextualizados, conectando contribuições, medidas, metas, sinais, conversas e aprendizagem responsável.",
     "objective": "Ao final, a pessoa gestora será capaz de construir e revisar uma leitura de desempenho com medidas úteis, linha de base, metas e limites explícitos, distinguindo sinais antecedentes de resultados observados e tomando decisões de ajuste sem reduzir a realidade a um número nem criar incentivos perversos.",
+    "book_description": "",
+    "workload": {
+      "activity_min_minutes": 240,
+      "activity_max_minutes": 380,
+      "lesson_quiz_minutes": 35,
+      "assessment_minutes": 45,
+      "min_minutes": 320,
+      "max_minutes": 460
+    },
     "final_assessment": {
       "title": "Mini-prova: leitura e decisão responsável de desempenho",
       "challenge": "Escolha uma equipe, área ou iniciativa e prepare uma leitura de desempenho para uma conversa gerencial. Conecte a cadeia de contribuição, selecione medidas úteis, declare linha de base, meta e limites, diferencie sinais antecedentes de resultados observados, apresente um painel simples e proponha uma decisão diante de um desvio. Inclua uma revisão de riscos de incentivos perversos e indique como a decisão será acompanhada.",
@@ -91,7 +130,8 @@
         "Coerência: as medidas, referências e decisões estão conectadas à cadeia de contribuição e distinguem sinais de resultados, sem atribuir controle indevido.",
         "Contexto e ação: o artefato explicita fontes, limitações, hipóteses, vozes consultadas e uma resposta proporcional, observável e revisável.",
         "Aprendizagem responsável: identifica possíveis incentivos perversos, inclui qualidade e efeitos colaterais e define acompanhamento e revisão das medidas."
-      ]
+      ],
+      "estimated_minutes": 45
     },
     "module_files": [
       "cursos/curso-04/modulo-01.json",
@@ -109,6 +149,15 @@
     "title": "Decisões Gerenciais e Resolução de Problemas",
     "summary": "Curso prático para tomar, comunicar e acompanhar decisões gerenciais com evidências, opções, responsabilidades e aprendizado contínuo.",
     "objective": "Desenvolver a capacidade de enquadrar decisões, distinguir fatos de hipóteses, formular problemas, comparar alternativas, definir direitos de decisão, registrar e revisar escolhas com responsabilidade e aprendizado.",
+    "book_description": "",
+    "workload": {
+      "activity_min_minutes": 265,
+      "activity_max_minutes": 265,
+      "lesson_quiz_minutes": 35,
+      "assessment_minutes": 45,
+      "min_minutes": 345,
+      "max_minutes": 345
+    },
     "final_assessment": {
       "title": "Mini-prova: ciclo completo de uma decisão gerencial",
       "challenge": "Escolha uma decisão gerencial realista e não confidencial, ou use um caso genérico de equipe ou serviço. Enquadre a decisão, separe fatos, hipóteses e lacunas, formule o problema, compare pelo menos três opções, defina direitos e responsáveis, prepare o registro e a comunicação, indique quando escalar e estabeleça uma revisão com sinais de acompanhamento. O caso deve permanecer genérico e não exigir aconselhamento especializado.",
@@ -117,7 +166,8 @@
         "Clareza e qualidade do raciocínio: o problema, as evidências, as incertezas, as opções e os critérios estão diferenciados e conectados ao resultado desejado.",
         "Responsabilidade e execução: autoridade, papéis, comunicação, próximos passos e condições de escalonamento estão explícitos e são observáveis.",
         "Aprendizado e revisão: o artefato define sinais, responsável e data de acompanhamento, além de explicar como resultados e premissas poderão orientar ajustes futuros."
-      ]
+      ],
+      "estimated_minutes": 45
     },
     "module_files": [
       "cursos/curso-05/modulo-01.json",
@@ -135,6 +185,15 @@
     "title": "Liderança, Perfil e Autoconhecimento",
     "summary": "Curso da trilha EU+ Gestor para desenvolver autoconhecimento, versatilidade de liderança, escuta, feedback, acordos e conversas de equipe com aplicação prática e cuidadosa.",
     "objective": "Ao concluir o curso, a pessoa participante será capaz de reconhecer preferências e limites próprios sem se reduzir a rótulos, adaptar sua liderança ao contexto, conduzir escutas e conversas individuais, oferecer feedback para desenvolvimento, construir acordos relacionais, lidar com tensões e elaborar um plano verificável de crescimento como líder.",
+    "book_description": "",
+    "workload": {
+      "activity_min_minutes": 220,
+      "activity_max_minutes": 220,
+      "lesson_quiz_minutes": 35,
+      "assessment_minutes": 45,
+      "min_minutes": 300,
+      "max_minutes": 300
+    },
     "final_assessment": {
       "title": "Mini-prova: roteiro de liderança aplicado",
       "challenge": "Escolha uma situação real de liderança de baixo risco que envolva adaptação de estilo, conversa individual, feedback, acordo ou tensão. Elabore e, quando apropriado, conduza um roteiro que mostre sua leitura do contexto, a abertura da conversa, perguntas de escuta, feedback ou limite, acordo de próximos passos e plano de acompanhamento. Inclua uma reflexão breve sobre sua tendência de preferência e como você a adaptou. Não exponha dados pessoais ou informações confidenciais; se a situação exigir canal especializado, descreva a decisão de encaminhar em vez de simular uma intervenção.",
@@ -143,7 +202,8 @@
         "Clareza e contextualização: distingue fatos de interpretações, explicita o objetivo, reconhece limites e adapta a liderança à situação sem usar rótulos fixos.",
         "Qualidade relacional e prática: demonstra escuta, linguagem respeitosa, feedback ou limite específico, acordo observável e encaminhamento responsável quando necessário.",
         "Aprendizagem verificável: apresenta evidência ou sinal de acompanhamento, identifica um aprendizado do próprio estilo e define uma prática de crescimento com revisão."
-      ]
+      ],
+      "estimated_minutes": 45
     },
     "module_files": [
       "cursos/curso-06/modulo-01.json",
@@ -161,6 +221,15 @@
     "title": "Delegação, Autonomia e Responsabilização",
     "summary": "Aprenda a delegar resultados com clareza, oferecer autonomia com limites proporcionais e acompanhar o trabalho sem confundir controle com apoio.",
     "objective": "Ao concluir o curso, a pessoa gestora será capaz de escolher o que delegar, combinar resultados e critérios de qualidade, definir autoridade e limites, prover recursos e informação, estabelecer acompanhamentos proporcionais, oferecer feedback e revisar a delegação para ampliar autonomia com responsabilidade.",
+    "book_description": "",
+    "workload": {
+      "activity_min_minutes": 230,
+      "activity_max_minutes": 230,
+      "lesson_quiz_minutes": 35,
+      "assessment_minutes": 45,
+      "min_minutes": 310,
+      "max_minutes": 310
+    },
     "final_assessment": {
       "title": "Plano verificável de delegação e ampliação de autonomia",
       "challenge": "Escolha uma responsabilidade real de uma equipe, área ou serviço e elabore um plano completo de delegação. Justifique a escolha considerando contexto, risco e prontidão; descreva resultado e critérios; defina autoridade, limites e gatilhos de escalonamento; liste recursos e apoio; estabeleça pontos de acompanhamento proporcionais; e inclua como será feita a responsabilização, a correção de rota e a revisão para decidir o próximo nível de autonomia.",
@@ -169,7 +238,8 @@
         "Clareza e verificabilidade: o resultado, os critérios de qualidade, o prazo, as evidências e as condições de aceite estão explícitos e compreensíveis.",
         "Autonomia com suporte: a autoridade, os limites, os gatilhos de escalonamento, os recursos e os pontos de acompanhamento são proporcionais ao contexto, ao risco e à prontidão.",
         "Aprendizagem e responsabilização: o plano prevê feedback baseado em fatos, correção de rota, participação da gestão e revisão que pode manter, ajustar ou ampliar a autonomia."
-      ]
+      ],
+      "estimated_minutes": 45
     },
     "module_files": [
       "cursos/curso-07/modulo-01.json",
@@ -187,6 +257,15 @@
     "title": "Liderança da Mudança",
     "summary": "Um curso prático para conduzir mudanças organizacionais com propósito, participação, aprendizagem e responsabilidade, considerando pessoas, trabalho, comunicação, experimentação, suporte e decisões de continuidade.",
     "objective": "Ao concluir o curso, a pessoa gestora será capaz de enquadrar uma mudança com clareza, reconhecer impactos e atores, criar uma narrativa honesta, organizar testes seguros, observar sinais de adoção, responder a resistências e decidir como sustentar, ajustar ou interromper a mudança com responsabilidade.",
+    "book_description": "",
+    "workload": {
+      "activity_min_minutes": 305,
+      "activity_max_minutes": 305,
+      "lesson_quiz_minutes": 35,
+      "assessment_minutes": 45,
+      "min_minutes": 385,
+      "max_minutes": 385
+    },
     "final_assessment": {
       "title": "Decisão responsável sobre uma mudança",
       "challenge": "Escolha uma mudança realista em uma equipe, área ou serviço e produza um artefato integrado que mostre como você a conduziria: enquadramento do motivo e contexto, mapa de impactos e atores, narrativa de comunicação, desenho de um teste ou plano de suporte, sinais de acompanhamento e decisão de sustentar, consolidar, ajustar ou interromper. A decisão deve ser verificável, indicar o que ainda depende de confirmação e respeitar as pessoas afetadas.",
@@ -195,7 +274,8 @@
         "Clareza e coerência: o artefato conecta motivo, contexto, impactos, participação, comunicação e decisão sem prometer o que não pode confirmar.",
         "Responsabilidade e participação: reconhece efeitos sobre pessoas e trabalho, define escuta e suporte, registra limites e explicita quem responde pelas decisões.",
         "Aprendizagem e verificabilidade: apresenta teste ou acompanhamento delimitado, sinais observáveis, critérios de revisão, próximos passos e uma condição clara para ajustar ou interromper."
-      ]
+      ],
+      "estimated_minutes": 45
     },
     "module_files": [
       "cursos/curso-08/modulo-01.json",
@@ -213,6 +293,15 @@
     "title": "Governança, Riscos e Ética Gerencial",
     "summary": "Curso prático para organizar responsabilidades, decisões, riscos, controles, evidências e dilemas éticos no trabalho gerencial, com proporcionalidade, transparência e respeito aos limites de orientação jurídica, regulatória ou profissional específica.",
     "objective": "Ao concluir o curso, a pessoa gestora deverá conseguir mapear responsabilidades e alçadas, priorizar riscos de modo explícito, definir controles e evidências proporcionais, analisar dilemas éticos, proteger informações, usar tecnologia com responsabilidade e responder, escalar ou manter a continuidade diante de situações críticas.",
+    "book_description": "",
+    "workload": {
+      "activity_min_minutes": 300,
+      "activity_max_minutes": 300,
+      "lesson_quiz_minutes": 35,
+      "assessment_minutes": 45,
+      "min_minutes": 380,
+      "max_minutes": 380
+    },
     "final_assessment": {
       "title": "Mini-prova: decisão gerencial responsável",
       "challenge": "Escolha um cenário realista de equipe, área ou serviço que envolva uma decisão com risco, possível conflito de interesse, informação sensível ou necessidade de continuidade. Produza um artefato único que mostre a governança da decisão, os papéis e a alçada, o registro de riscos, os controles e evidências, a análise ética, as salvaguardas de dados e o plano de resposta e escalonamento. O artefato deve explicitar o que ainda precisa ser confirmado com orientação jurídica, regulatória ou profissional específica.",
@@ -221,7 +310,8 @@
         "Clareza e proporcionalidade: o artefato conecta objetivo, responsabilidades, riscos e controles sem criar exigências desnecessárias.",
         "Transparência e responsabilidade: registra critérios, incertezas, conflitos, limites de competência, evidências e encaminhamentos verificáveis.",
         "Capacidade de resposta: apresenta ações, escalonamento, proteção de pessoas e informações, continuidade e aprendizagem posterior."
-      ]
+      ],
+      "estimated_minutes": 45
     },
     "module_files": [
       "cursos/curso-09/modulo-01.json",
@@ -239,6 +329,15 @@
     "title": "Resultados Sustentáveis e Integração Gerencial",
     "summary": "Curso para integrar direção, execução, pessoas, desempenho e riscos em um plano gerencial de 90 dias aplicável a uma equipe, área ou iniciativa existente.",
     "objective": "Ao final, a pessoa participante será capaz de construir, revisar e conduzir um plano gerencial de 90 dias, com mandato explícito, resultado definido, prioridades limitadas, responsáveis, acompanhamento, indicadores, preparação da equipe e tratamento inicial de riscos e mudanças.",
+    "book_description": "",
+    "workload": {
+      "activity_min_minutes": 235,
+      "activity_max_minutes": 360,
+      "lesson_quiz_minutes": 35,
+      "assessment_minutes": 45,
+      "min_minutes": 315,
+      "max_minutes": 440
+    },
     "final_assessment": {
       "title": "Mini-prova: plano gerencial integrado de 90 dias",
       "challenge": "Escolha uma equipe, área ou iniciativa existente e construa um plano gerencial de 90 dias. O artefato deve partir de um diagnóstico integrado, explicitar mandato e resultado, selecionar prioridades e limites, organizar execução, definir acompanhamento e indicadores, preparar equipe e riscos e incluir a revisão do ciclo e o próximo passo.",
@@ -247,7 +346,8 @@
         "Coerência gerencial: o mandato, o resultado, as prioridades, as entregas e os indicadores se conectam e respeitam limites e dependências.",
         "Verificabilidade e condução: o artefato define responsáveis, marcos, sinais, decisões, riscos e uma cadência que permite observar avanço e corrigir o plano.",
         "Aprendizagem e responsabilidade: o plano distingue fatos de hipóteses, considera impactos sobre pessoas, explicita incertezas e prevê revisão baseada em evidências, sem prometer resultados garantidos."
-      ]
+      ],
+      "estimated_minutes": 45
     },
     "module_files": [
       "cursos/curso-10/modulo-01.json",

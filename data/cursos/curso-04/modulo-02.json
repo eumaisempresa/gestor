@@ -8,13 +8,17 @@
   "quiz": {
     "question": "Qual é o melhor primeiro passo para escolher uma medida?",
     "options": [
-      "Perguntar qual decisão a medida deve apoiar.",
-      "Escolher a medida mais fácil de coletar, independentemente do uso.",
-      "Adicionar o maior número possível de indicadores ao painel.",
-      "Usar apenas medidas que permitam comparar pessoas entre si."
+      "Perguntar qual decisão de gestão a medida deverá apoiar.",
+      "Escolher a medida mais fácil de coletar, mesmo sem uso definido.",
+      "Adicionar muitos indicadores ao painel para cobrir qualquer possibilidade.",
+      "Usar somente medidas que permitam comparar pessoas entre si."
     ],
     "answer_index": 0,
     "explanation": "Começar pela decisão mantém a medida conectada a uma necessidade real de gestão. Facilidade, quantidade e comparação individual podem ser consideradas depois, mas não definem utilidade por si só."
+  },
+  "activity_minutes": {
+    "min": 30,
+    "max": 60
   },
   "course_id": "curso-04",
   "course_title": "Desempenho e Resultados"

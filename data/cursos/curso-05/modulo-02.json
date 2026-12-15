@@ -8,13 +8,17 @@
   "quiz": {
     "question": "Qual afirmação é uma hipótese, e não um fato confirmado?",
     "options": [
-      "O registro da reunião indica que a entrega foi remarcada",
-      "A equipe informou por escrito a data combinada",
-      "A mudança provavelmente ocorreu por falta de alinhamento",
-      "Ainda não há confirmação sobre quem fará a próxima etapa"
+      "O registro da reunião mostra que a entrega foi remarcada",
+      "A equipe confirmou por escrito a data combinada",
+      "A mudança pode ter ocorrido por falta de alinhamento",
+      "Ainda não há confirmação de quem fará a próxima etapa"
     ],
     "answer_index": 2,
     "explanation": "“Provavelmente” indica uma explicação possível, que precisa ser examinada antes de ser tratada como fato."
+  },
+  "activity_minutes": {
+    "min": 35,
+    "max": 35
   },
   "course_id": "curso-05",
   "course_title": "Decisões Gerenciais e Resolução de Problemas"

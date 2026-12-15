@@ -8,13 +8,17 @@
   "quiz": {
     "question": "O que é mais adequado quando uma decisão parece estar fora dos limites conhecidos?",
     "options": [
-      "Decidir rapidamente e informar depois, para evitar qualquer atraso.",
-      "Transferir toda a responsabilidade para a equipe.",
-      "Registrar a dúvida, reunir a informação necessária e confirmar o limite com a pessoa responsável.",
-      "Não fazer nada até que alguém perceba o problema."
+      "Decidir logo e comunicar depois, evitando atrasos e qualquer dúvida sobre o trabalho.",
+      "Transferir toda a responsabilidade à equipe, sem assumir a decisão ou seus efeitos.",
+      "Registrar a dúvida, reunir dados e confirmar o limite com a pessoa responsável.",
+      "Suspender a atividade até que outra pessoa identifique o problema e resolva a situação."
     ],
     "answer_index": 2,
     "explanation": "A alternativa correta combina iniciativa responsável com respeito ao mandato. Registrar a dúvida e confirmar o limite preserva a qualidade da decisão e evita tanto a extrapolação quanto a omissão."
+  },
+  "activity_minutes": {
+    "min": 45,
+    "max": 45
   },
   "course_id": "curso-01",
   "course_title": "Papel e Mandato do Gestor"

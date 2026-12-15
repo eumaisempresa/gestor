@@ -8,13 +8,25 @@
   "quiz": {
     "question": "Qual é uma prática de comunicação honesta durante uma mudança?",
     "options": [
-      "Omitir riscos para preservar o engajamento.",
-      "Comunicar apenas quando todas as decisões estiverem encerradas.",
-      "Explicar o que se sabe, o que ainda não se sabe, como participar e quando haverá atualização.",
-      "Usar a mesma mensagem sem adaptação para públicos com necessidades diferentes."
+      "Omitir riscos relevantes para preservar o entusiasmo e manter o engajamento.",
+      "Comunicar a mudança somente quando todas as decisões estiverem encerradas.",
+      "Explicar o que se sabe, o que não se sabe, como participar e quando haverá atualização.",
+      "Usar uma mensagem única, sem adaptar formato ou linguagem às necessidades do público."
     ],
     "answer_index": 2,
     "explanation": "A honestidade combina informação verificável, limites e próximos passos; ela sustenta confiança sem fingir que a mudança é totalmente previsível."
+  },
+  "official_sources": [
+    {
+      "institution": "Organização Internacional do Trabalho (OIT)",
+      "relevance": "A página oficial trata de troca de informações, inclusão e governança, fundamentos compatíveis com uma comunicação de mudança que reconheça limites, envolva as pessoas e evite escuta simbólica.",
+      "title": "Social dialogue and tripartism",
+      "url": "https://www.ilo.org/topics-and-sectors/social-dialogue-and-tripartism"
+    }
+  ],
+  "activity_minutes": {
+    "min": 35,
+    "max": 35
   },
   "course_id": "curso-08",
   "course_title": "Liderança da Mudança"

@@ -8,13 +8,25 @@
   "quiz": {
     "question": "Qual atitude é mais adequada quando um compromisso deixa de ser viável nas condições originais?",
     "options": [
-      "Esperar o prazo passar para explicar o que aconteceu.",
-      "Manter o compromisso em silêncio e pedir esforço adicional indefinidamente.",
+      "Esperar o vencimento e explicar depois por que a entrega não ocorreu.",
+      "Manter o acordo original e solicitar esforço adicional, sem revisar as condições.",
       "Explicitar a mudança, apresentar opções e renegociar escopo, prazo ou apoio.",
-      "Retirar o compromisso do registro para evitar preocupação da equipe."
+      "Retirar o compromisso do registro para reduzir a visibilidade do problema."
     ],
     "answer_index": 2,
     "explanation": "A renegociação transparente permite decidir com informação atualizada e preserva a coordenação com as pessoas afetadas."
+  },
+  "official_sources": [
+    {
+      "institution": "Controladoria-Geral da União (CGU)",
+      "relevance": "A fonte descreve práticas de gestão de riscos e respostas apoiadas por governança e tomada de decisão; serve como referência contextual para tratar impedimentos e decisões de execução, sem substituir a abordagem prática do módulo.",
+      "title": "Gestão de Riscos",
+      "url": "https://www.gov.br/cgu/pt-br/acesso-a-informacao/governanca/gestao-de-riscos"
+    }
+  ],
+  "activity_minutes": {
+    "min": 40,
+    "max": 40
   },
   "course_id": "curso-03",
   "course_title": "Execução e Cadência Gerencial"

@@ -8,13 +8,25 @@
   "quiz": {
     "question": "Qual prática fortalece a segurança relacional sem eliminar a responsabilidade?",
     "options": [
-      "Evitar qualquer discordância para manter harmonia",
-      "Permitir que apenas pessoas experientes apontem riscos",
-      "Definir como discordar, ouvir sinais e retomar combinados com respeito",
-      "Substituir acordos claros por confiança implícita"
+      "Evitar toda discordância para preservar a harmonia do grupo",
+      "Deixar riscos apenas para pessoas mais experientes apontarem",
+      "Definir como discordar, ouvir sinais e retomar acordos com respeito",
+      "Trocar acordos explícitos por confiança implícita entre as pessoas"
     ],
     "answer_index": 2,
     "explanation": "Segurança relacional combina voz, respeito e responsabilidade. Acordos observáveis ajudam a tornar esse padrão praticável e revisável."
+  },
+  "official_sources": [
+    {
+      "institution": "Controladoria-Geral da União",
+      "relevance": "O guia trata de prevenção, acolhimento, orientação e encaminhamento de relatos de assédio e discriminação, em linha com a necessidade de acordos respeitosos e de canais responsáveis quando houver risco.",
+      "title": "Guia Lilás — Orientações para prevenção e enfrentamento ao assédio moral e sexual e à discriminação no Governo Federal",
+      "url": "https://www.gov.br/saude/pt-br/acesso-a-informacao/correg/publicacoes/guia-lilas-prevencao-assedio"
+    }
+  ],
+  "activity_minutes": {
+    "min": 40,
+    "max": 40
   },
   "course_id": "curso-06",
   "course_title": "Liderança, Perfil e Autoconhecimento"

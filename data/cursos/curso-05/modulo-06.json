@@ -8,13 +8,25 @@
   "quiz": {
     "question": "O que deve acompanhar um escalonamento bem preparado?",
     "options": [
-      "Apenas a afirmação de que a equipe não conseguiu resolver",
-      "Contexto, impedimento, alternativas consideradas e decisão necessária",
-      "Uma mensagem genérica enviada a todas as áreas",
-      "A transferência integral da responsabilidade para a instância superior"
+      "Apenas afirmar que a equipe não conseguiu resolver",
+      "Apresentar contexto, impedimento, alternativas e decisão necessária",
+      "Enviar uma mensagem genérica para todas as áreas envolvidas",
+      "Transferir toda a responsabilidade à instância superior"
     ],
     "answer_index": 1,
     "explanation": "Esses elementos permitem que a instância adequada entenda o caso e decida ou desbloqueie o que excede a autonomia local."
+  },
+  "official_sources": [
+    {
+      "institution": "Escola Nacional de Administração Pública (Enap)",
+      "relevance": "A página confirma que a gestão de riscos apoia decisões, define responsabilidades e envolve monitoramento e comunicação de riscos, pontos diretamente ligados a registro, comunicação e escalonamento.",
+      "title": "Governança",
+      "url": "https://www.enap.gov.br/acesso-a-informacao/acoes-e-programas/governanca/"
+    }
+  ],
+  "activity_minutes": {
+    "min": 40,
+    "max": 40
   },
   "course_id": "curso-05",
   "course_title": "Decisões Gerenciais e Resolução de Problemas"

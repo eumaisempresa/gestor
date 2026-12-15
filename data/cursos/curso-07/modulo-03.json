@@ -8,13 +8,31 @@
   "quiz": {
     "question": "O que caracteriza um limite bem definido na delegação?",
     "options": [
-      "Uma regra para consultar a gestão sobre qualquer detalhe.",
-      "Uma fronteira explícita que orienta decisões e indica quando consultar ou escalar.",
-      "A transferência total do risco para quem executa.",
-      "Uma autorização ampla, sem necessidade de considerar impactos em outras áreas."
+      "Exigir consulta à gestão para qualquer decisão ou detalhe.",
+      "Definir fronteiras para decidir, consultar ou escalar.",
+      "Transferir integralmente o risco para quem executa a tarefa.",
+      "Conceder autorização ampla sem avaliar impactos em outras áreas."
     ],
     "answer_index": 1,
     "explanation": "Um limite adequado orienta a decisão sem bloquear a autonomia e torna visível quando a situação exige consulta ou escalonamento. Ele não elimina a responsabilidade gerencial nem transforma toda decisão em dependência."
+  },
+  "official_sources": [
+    {
+      "institution": "Controladoria-Geral da União (CGU) / Departamento Nacional de Infraestrutura de Transportes (DNIT)",
+      "relevance": "Relaciona governança, linhas de responsabilidade, controles e monitoramento de riscos aos limites, às decisões e aos gatilhos de escalonamento.",
+      "title": "Metodologia de Gestão de Riscos",
+      "url": "https://www.gov.br/dnit/pt-br/assuntos/integridade/coordenacao-geral-de-integridade/publicacoes/documentos-de-referencia-a-integridade/metodologia_de_riscos_2_0.pdf"
+    },
+    {
+      "institution": "Autoridade Nacional de Proteção de Dados (ANPD)",
+      "relevance": "Fonte oficial diretamente relacionada às menções do módulo a confidencialidade, segurança, informação e acessos; a página confirma o guia e seus materiais de segurança.",
+      "title": "Guia orientativo sobre segurança da informação para agentes de tratamento de pequeno porte",
+      "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte"
+    }
+  ],
+  "activity_minutes": {
+    "min": 35,
+    "max": 35
   },
   "course_id": "curso-07",
   "course_title": "Delegação, Autonomia e Responsabilização"

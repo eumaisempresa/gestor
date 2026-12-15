@@ -8,13 +8,25 @@
   "quiz": {
     "question": "Qual desenho favorece aprendizagem responsável em um piloto?",
     "options": [
-      "Começar em toda a organização para obter muitos dados rapidamente.",
+      "Ampliar o teste para toda a organização e reunir muitos dados em pouco tempo.",
       "Definir pergunta, escopo, apoio, sinais de adoção e regra de revisão antes do teste.",
-      "Medir somente quantas pessoas receberam a comunicação.",
-      "Alterar o objetivo do piloto sempre que surgir uma dificuldade."
+      "Medir apenas quantas pessoas receberam a comunicação sobre o piloto.",
+      "Mudar o objetivo do piloto sempre que surgir dificuldade na execução."
     ],
     "answer_index": 1,
     "explanation": "Um desenho delimitado torna possível observar, apoiar, interpretar e revisar o teste sem transformar uma hipótese inicial em compromisso irreversível."
+  },
+  "official_sources": [
+    {
+      "institution": "Ministério do Trabalho e Emprego (MTE)",
+      "relevance": "A fonte descreve identificação, monitoramento e mitigação de riscos e o uso da gestão de riscos para subsidiar decisões, pontos pertinentes ao desenho, acompanhamento e revisão de pilotos.",
+      "title": "Gestão de Riscos",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/acoes-e-programas/governanca/gestao-de-riscos"
+    }
+  ],
+  "activity_minutes": {
+    "min": 50,
+    "max": 50
   },
   "course_id": "curso-08",
   "course_title": "Liderança da Mudança"

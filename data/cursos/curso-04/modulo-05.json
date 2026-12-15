@@ -8,13 +8,25 @@
   "quiz": {
     "question": "Qual elemento torna um painel mais útil para uma conversa de desempenho?",
     "options": [
-      "Exibir o máximo de medidas possível em uma única tela.",
-      "Ocultar ressalvas para facilitar uma mensagem positiva.",
+      "Exibir o maior número possível de medidas em uma única tela, sem seleção.",
+      "Ocultar ressalvas e variações para transmitir uma mensagem mais positiva.",
       "Apresentar medidas definidas, contextualizadas e ligadas a perguntas e decisões.",
-      "Ordenar pessoas do melhor ao pior resultado."
+      "Ordenar pessoas do melhor ao pior resultado e destacar essa classificação."
     ],
     "answer_index": 2,
     "explanation": "Definições, contexto e conexão com decisões ajudam o grupo a interpretar. Volume, ocultação e ranking podem distorcer a conversa e estimular comportamentos defensivos."
+  },
+  "official_sources": [
+    {
+      "institution": "Tribunal de Contas da União (TCU)",
+      "relevance": "O módulo trata de leitura de desempenho, transparência de ressalvas e conexão entre informação e decisão, temas compatíveis com governança e melhoria do desempenho institucional.",
+      "title": "Referencial Básico de Governança Organizacional",
+      "url": "https://portal.tcu.gov.br/publicacoes-institucionais/cartilha-manual-ou-tutorial/referencial-basico-de-governanca-organizacional"
+    }
+  ],
+  "activity_minutes": {
+    "min": 45,
+    "max": 60
   },
   "course_id": "curso-04",
   "course_title": "Desempenho e Resultados"

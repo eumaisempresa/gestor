@@ -25,6 +25,9 @@ def normalize_assessment(course: dict, source: Path) -> dict:
     for field in ("title", "challenge", "deliverable"):
         if not isinstance(assessment.get(field), str) or not assessment[field].strip():
             raise ValueError(f"{source.name}: final_assessment.{field} ausente")
+    estimated_minutes = assessment.get("estimated_minutes")
+    if not isinstance(estimated_minutes, int) or estimated_minutes <= 0:
+        raise ValueError(f"{source.name}: final_assessment.estimated_minutes inválido")
     rubric = assessment.get("rubric")
     if not isinstance(rubric, list) or len(rubric) != 3:
         raise ValueError(f"{source.name}: mini-prova precisa de exatamente três critérios")
@@ -41,6 +44,28 @@ def normalize_assessment(course: dict, source: Path) -> dict:
         else:
             raise ValueError(f"{source.name}: critério da rubrica vazio ou inválido")
     return {**assessment, "rubric": normalized}
+
+
+def normalize_workload(course: dict, source: Path) -> dict:
+    activity_min = 0
+    activity_max = 0
+    for module in course["modules"]:
+        duration = module.get("activity_minutes") or {}
+        low, high = duration.get("min"), duration.get("max")
+        if not isinstance(low, int) or not isinstance(high, int) or low <= 0 or high < low:
+            raise ValueError(f"{source.name}, módulo {module['number']}: activity_minutes inválido")
+        activity_min += low
+        activity_max += high
+    lesson_quiz_minutes = len(course["modules"]) * 5
+    assessment_minutes = course["final_assessment"]["estimated_minutes"]
+    return {
+        "activity_min_minutes": activity_min,
+        "activity_max_minutes": activity_max,
+        "lesson_quiz_minutes": lesson_quiz_minutes,
+        "assessment_minutes": assessment_minutes,
+        "min_minutes": activity_min + lesson_quiz_minutes + assessment_minutes,
+        "max_minutes": activity_max + lesson_quiz_minutes + assessment_minutes,
+    }
 
 
 def validate_course(course: dict, source: Path) -> dict:
@@ -106,6 +131,7 @@ def main() -> None:
     manifest = []
     for course, source in loaded:
         final_assessment = validate_course(course, source)
+        workload = normalize_workload(course, source)
         course_id = course["course_id"]
         if course_id in seen_ids:
             raise ValueError(f"ID de curso repetido: {course_id}")
@@ -122,6 +148,8 @@ def main() -> None:
             "title": course["title"],
             "summary": course["summary"],
             "objective": course["objective"],
+            "book_description": course.get("book_description", ""),
+            "workload": workload,
             "final_assessment": final_assessment,
             "module_files": module_files,
         })

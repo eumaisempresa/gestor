@@ -8,13 +8,25 @@
   "quiz": {
     "question": "O que caracteriza uma participação bem definida?",
     "options": [
-      "Prometer que toda sugestão será adotada.",
-      "Convidar pessoas sem dizer qual decisão está em aberto.",
+      "Prometer que toda sugestão recebida será incorporada ao desenho final.",
+      "Convidar pessoas sem informar qual decisão está aberta à contribuição.",
       "Informar o papel de cada grupo, o espaço real de influência e como haverá retorno.",
-      "Limitar a participação a quem concorda com a mudança."
+      "Restringir a participação aos grupos que já apoiam a mudança proposta."
     ],
     "answer_index": 2,
     "explanation": "Clareza sobre papéis, limites e retorno evita falsas expectativas e permite que a contribuição seja feita no momento e no nível adequados."
+  },
+  "official_sources": [
+    {
+      "institution": "Organização Internacional do Trabalho (OIT)",
+      "relevance": "Define diálogo social como negociação, consulta e troca de informações e destaca voz, inclusão e adaptação ao contexto, oferecendo referência para papéis, influência e retorno na participação.",
+      "title": "Social dialogue and tripartism",
+      "url": "https://www.ilo.org/topics-and-sectors/social-dialogue-and-tripartism"
+    }
+  ],
+  "activity_minutes": {
+    "min": 45,
+    "max": 45
   },
   "course_id": "curso-08",
   "course_title": "Liderança da Mudança"

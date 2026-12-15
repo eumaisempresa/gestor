@@ -15,13 +15,17 @@
       "quiz": {
         "question": "Qual formulação melhor representa uma cadeia de contribuição?",
         "options": [
-          "Listar somente as tarefas executadas pela equipe.",
-          "Conectar condições, ações, entregas, mudanças e resultados, reconhecendo hipóteses e fatores externos.",
-          "Escolher um resultado final e atribuí-lo integralmente à equipe.",
-          "Substituir a conversa sobre desempenho por uma classificação numérica única."
+          "Registrar as tarefas realizadas, sem conectar entregas a mudanças ou resultados.",
+          "Conectar condições, ações, entregas, mudanças e resultados considerando fatores externos.",
+          "Escolher um resultado final e atribuir todo o efeito à equipe, sem considerar contexto.",
+          "Trocar a conversa sobre desempenho por uma nota única que resuma toda a realidade."
         ],
         "answer_index": 1,
         "explanation": "A alternativa correta organiza o caminho entre trabalho e resultado sem afirmar causalidade exclusiva. As demais reduzem desempenho a atividade, atribuem controle que pode não existir ou eliminam o contexto."
+      },
+      "activity_minutes": {
+        "min": 30,
+        "max": 45
       }
     },
     {
@@ -34,13 +38,17 @@
       "quiz": {
         "question": "Qual é o melhor primeiro passo para escolher uma medida?",
         "options": [
-          "Perguntar qual decisão a medida deve apoiar.",
-          "Escolher a medida mais fácil de coletar, independentemente do uso.",
-          "Adicionar o maior número possível de indicadores ao painel.",
-          "Usar apenas medidas que permitam comparar pessoas entre si."
+          "Perguntar qual decisão de gestão a medida deverá apoiar.",
+          "Escolher a medida mais fácil de coletar, mesmo sem uso definido.",
+          "Adicionar muitos indicadores ao painel para cobrir qualquer possibilidade.",
+          "Usar somente medidas que permitam comparar pessoas entre si."
         ],
         "answer_index": 0,
         "explanation": "Começar pela decisão mantém a medida conectada a uma necessidade real de gestão. Facilidade, quantidade e comparação individual podem ser consideradas depois, mas não definem utilidade por si só."
+      },
+      "activity_minutes": {
+        "min": 30,
+        "max": 60
       }
     },
     {
@@ -53,13 +61,25 @@
       "quiz": {
         "question": "O que caracteriza uma boa linha de base?",
         "options": [
-          "Uma meta ambiciosa definida sem olhar dados ou contexto.",
-          "Um ranking entre pessoas com diferentes condições de trabalho.",
+          "Uma meta ambiciosa definida sem examinar dados, condições ou contexto.",
+          "Um ranking entre pessoas submetidas a condições de trabalho diferentes.",
           "Uma referência descrita com origem, período e limitações conhecidas.",
-          "Um limite que determina automaticamente uma punição."
+          "Um limite que determina automaticamente uma punição para qualquer desvio."
         ],
         "answer_index": 2,
         "explanation": "A linha de base serve para contextualizar a evolução e precisa ser interpretável. Ela não é meta, ranking nem gatilho automático de sanção."
+      },
+      "official_sources": [
+        {
+          "institution": "Tribunal de Contas da União (TCU)",
+          "relevance": "Fonte oficial sobre boas práticas de governança pública associadas à melhoria do desempenho; apoia a explicitação de referências, limites, acompanhamento e decisões responsáveis.",
+          "title": "Referencial Básico de Governança Organizacional",
+          "url": "https://portal.tcu.gov.br/publicacoes-institucionais/cartilha-manual-ou-tutorial/referencial-basico-de-governanca-organizacional"
+        }
+      ],
+      "activity_minutes": {
+        "min": 30,
+        "max": 45
       }
     },
     {
@@ -72,13 +92,17 @@
       "quiz": {
         "question": "Como um sinal antecedente deve ser usado?",
         "options": [
-          "Como prova suficiente de que o resultado futuro ocorrerá.",
-          "Como uma pista para investigar e acompanhar, em conjunto com resultados e contexto.",
-          "Como substituto permanente de qualquer resultado observado.",
-          "Como base para comparar indivíduos sem considerar condições."
+          "Como prova suficiente de que o resultado futuro necessariamente ocorrerá.",
+          "Como pista para investigar e acompanhar, junto com resultados e contexto.",
+          "Como substituto permanente de qualquer resultado já observado ou registrado.",
+          "Como base para comparar indivíduos, sem considerar condições ou contexto."
         ],
         "answer_index": 1,
         "explanation": "Um sinal antecedente é uma pista, não uma garantia. A leitura responsável combina acompanhamento, resultado observado e contexto antes de decidir."
+      },
+      "activity_minutes": {
+        "min": 30,
+        "max": 50
       }
     },
     {
@@ -91,13 +115,25 @@
       "quiz": {
         "question": "Qual elemento torna um painel mais útil para uma conversa de desempenho?",
         "options": [
-          "Exibir o máximo de medidas possível em uma única tela.",
-          "Ocultar ressalvas para facilitar uma mensagem positiva.",
+          "Exibir o maior número possível de medidas em uma única tela, sem seleção.",
+          "Ocultar ressalvas e variações para transmitir uma mensagem mais positiva.",
           "Apresentar medidas definidas, contextualizadas e ligadas a perguntas e decisões.",
-          "Ordenar pessoas do melhor ao pior resultado."
+          "Ordenar pessoas do melhor ao pior resultado e destacar essa classificação."
         ],
         "answer_index": 2,
         "explanation": "Definições, contexto e conexão com decisões ajudam o grupo a interpretar. Volume, ocultação e ranking podem distorcer a conversa e estimular comportamentos defensivos."
+      },
+      "official_sources": [
+        {
+          "institution": "Tribunal de Contas da União (TCU)",
+          "relevance": "O módulo trata de leitura de desempenho, transparência de ressalvas e conexão entre informação e decisão, temas compatíveis com governança e melhoria do desempenho institucional.",
+          "title": "Referencial Básico de Governança Organizacional",
+          "url": "https://portal.tcu.gov.br/publicacoes-institucionais/cartilha-manual-ou-tutorial/referencial-basico-de-governanca-organizacional"
+        }
+      ],
+      "activity_minutes": {
+        "min": 45,
+        "max": 60
       }
     },
     {
@@ -110,13 +146,25 @@
       "quiz": {
         "question": "Qual sequência é mais adequada diante de um desvio?",
         "options": [
-          "Punir, depois verificar se o dado estava correto.",
-          "Confirmar o dado, investigar contexto e hipóteses, escolher resposta proporcional e acompanhar.",
-          "Ignorar o desvio para evitar qualquer desconforto.",
-          "Trocar a medida imediatamente por outra mais favorável."
+          "Aplicar punição e só depois verificar se o dado estava correto e completo.",
+          "Validar dados, investigar contexto, responder proporcionalmente e acompanhar.",
+          "Ignorar o desvio para evitar desconforto e manter a rotina sem investigação.",
+          "Trocar imediatamente a medida por outra mais favorável, sem analisar o contexto."
         ],
         "answer_index": 1,
         "explanation": "A sequência correta protege a qualidade da decisão: valida o fato, considera contexto, escolhe uma resposta proporcional e verifica seus efeitos."
+      },
+      "official_sources": [
+        {
+          "institution": "Tribunal de Contas da União (TCU)",
+          "relevance": "A fonte é pertinente à gestão responsável de desempenho e riscos: confirmar evidências, considerar contexto e acompanhar respostas antes de responsabilizar ou ajustar a ação.",
+          "title": "Referencial Básico de Governança Organizacional",
+          "url": "https://portal.tcu.gov.br/publicacoes-institucionais/cartilha-manual-ou-tutorial/referencial-basico-de-governanca-organizacional"
+        }
+      ],
+      "activity_minutes": {
+        "min": 30,
+        "max": 60
       }
     },
     {
@@ -129,13 +177,25 @@
       "quiz": {
         "question": "Qual prática reduz o risco de incentivos perversos?",
         "options": [
-          "Vincular toda decisão a um único número simples.",
-          "Revisar efeitos colaterais com pessoas afetadas e combinar medidas com contexto e qualidade.",
-          "Aumentar a pressão sempre que a meta não for atingida.",
-          "Manter uma medida indefinidamente porque ela já existe."
+          "Vincular toda decisão a um único número simples e comparável entre equipes.",
+          "Rever efeitos colaterais com quem trabalha e equilibrar contexto e qualidade.",
+          "Aumentar a pressão sobre a equipe sempre que a meta não for atingida.",
+          "Manter uma medida indefinidamente apenas porque ela já existe no painel."
         ],
         "answer_index": 1,
         "explanation": "Revisar consequências com quem vive o trabalho e observar dimensões não capturadas ajuda a detectar distorções e ajustar o sistema de medidas."
+      },
+      "official_sources": [
+        {
+          "institution": "Controladoria-Geral da União (CGU)",
+          "relevance": "Guia oficial, explicitamente voltado à cultura ética, prevenção de irregularidades e fortalecimento da governança; é útil para discutir efeitos comportamentais, riscos e revisão de medidas sem incentivos indevidos.",
+          "title": "Programa de Integridade: Diretrizes para Empresas Privadas (Vol. II) (2024)",
+          "url": "https://www.gov.br/cgu/pt-br/assuntos/integridade-privada/materiaisdeorientacao/manuais/programa-de-integridade-diretrizes-para-empresas-privadas-vol-ii-2024.pdf"
+        }
+      ],
+      "activity_minutes": {
+        "min": 45,
+        "max": 60
       }
     }
   ],
@@ -147,6 +207,7 @@
       "Coerência: as medidas, referências e decisões estão conectadas à cadeia de contribuição e distinguem sinais de resultados, sem atribuir controle indevido.",
       "Contexto e ação: o artefato explicita fontes, limitações, hipóteses, vozes consultadas e uma resposta proporcional, observável e revisável.",
       "Aprendizagem responsável: identifica possíveis incentivos perversos, inclui qualidade e efeitos colaterais e define acompanhamento e revisão das medidas."
-    ]
+    ],
+    "estimated_minutes": 45
   }
 }

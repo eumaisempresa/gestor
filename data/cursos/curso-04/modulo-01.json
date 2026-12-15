@@ -8,13 +8,17 @@
   "quiz": {
     "question": "Qual formulação melhor representa uma cadeia de contribuição?",
     "options": [
-      "Listar somente as tarefas executadas pela equipe.",
-      "Conectar condições, ações, entregas, mudanças e resultados, reconhecendo hipóteses e fatores externos.",
-      "Escolher um resultado final e atribuí-lo integralmente à equipe.",
-      "Substituir a conversa sobre desempenho por uma classificação numérica única."
+      "Registrar as tarefas realizadas, sem conectar entregas a mudanças ou resultados.",
+      "Conectar condições, ações, entregas, mudanças e resultados considerando fatores externos.",
+      "Escolher um resultado final e atribuir todo o efeito à equipe, sem considerar contexto.",
+      "Trocar a conversa sobre desempenho por uma nota única que resuma toda a realidade."
     ],
     "answer_index": 1,
     "explanation": "A alternativa correta organiza o caminho entre trabalho e resultado sem afirmar causalidade exclusiva. As demais reduzem desempenho a atividade, atribuem controle que pode não existir ou eliminam o contexto."
+  },
+  "activity_minutes": {
+    "min": 30,
+    "max": 45
   },
   "course_id": "curso-04",
   "course_title": "Desempenho e Resultados"

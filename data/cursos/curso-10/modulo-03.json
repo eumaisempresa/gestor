@@ -8,13 +8,25 @@
   "quiz": {
     "question": "O que caracteriza uma prioridade gerencial bem definida?",
     "options": [
-      "É a demanda mais recente, independentemente do mandato.",
-      "É tudo aquilo que a equipe gostaria de realizar no período.",
-      "Tem vínculo com o resultado, critérios explícitos e proteção contra expansão contínua.",
-      "É uma lista fixa que não pode ser revisada em nenhuma circunstância."
+      "Seguir a demanda mais recente, ainda que não esteja no mandato.",
+      "Reunir tudo que a equipe gostaria de realizar no período.",
+      "Vincular-se ao resultado, usar critérios claros e conter sua expansão.",
+      "Manter uma lista fixa, sem revisão mesmo diante de novas informações."
     ],
     "answer_index": 2,
     "explanation": "Uma prioridade precisa estar ligada ao resultado, ser escolhida com critérios compreensíveis e ter limites. Ela pode ser revisada com base em informações relevantes, sem perder a disciplina do ciclo."
+  },
+  "official_sources": [
+    {
+      "institution": "Ministério da Justiça e Segurança Pública",
+      "relevance": "Relaciona objetivos, priorização, avaliação de impacto e decisão de tratamento de riscos, úteis para explicitar critérios e limites de prioridades.",
+      "title": "Manual de Gerenciamento de Riscos e Controles Internos do Ministério da Justiça e Segurança Pública",
+      "url": "https://www.gov.br/mj/pt-br/acesso-a-informacao/governanca/Gestao-de-Riscos/biblioteca/Manual/manual-de-gerenciamento-de-riscos-mjsp-2021.pdf"
+    }
+  ],
+  "activity_minutes": {
+    "min": 30,
+    "max": 50
   },
   "course_id": "curso-10",
   "course_title": "Resultados Sustentáveis e Integração Gerencial"

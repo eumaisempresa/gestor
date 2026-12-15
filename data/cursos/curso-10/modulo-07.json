@@ -8,13 +8,25 @@
   "quiz": {
     "question": "Qual é o propósito central da revisão ao final de um ciclo de 90 dias?",
     "options": [
-      "Provar que o plano original estava correto em todos os detalhes.",
-      "Substituir todas as prioridades por novas ideias, independentemente das evidências.",
+      "Provar, ao final, que o plano original estava correto em todos os seus detalhes.",
+      "Trocar todas as prioridades por ideias novas, mesmo sem considerar as evidências disponíveis.",
       "Aprender com evidências e decidir o que continuar, ajustar, pausar ou encerrar.",
-      "Registrar apenas as atividades concluídas para evitar interpretações."
+      "Registrar somente as atividades concluídas, evitando interpretações sobre o ciclo."
     ],
     "answer_index": 2,
     "explanation": "A revisão usa evidências e contexto para transformar experiência em decisão. Ela preserva o que funciona e ajusta o que precisa mudar, sem tratar o plano inicial como intocável nem reduzir o ciclo a uma lista de atividades."
+  },
+  "official_sources": [
+    {
+      "institution": "Ministério da Justiça e Segurança Pública",
+      "relevance": "Descreve o ciclo de identificação, avaliação, tratamento, informação, comunicação e monitoramento de riscos, pertinente à revisão baseada em evidências.",
+      "title": "Manual de Gerenciamento de Riscos e Controles Internos do Ministério da Justiça e Segurança Pública",
+      "url": "https://www.gov.br/mj/pt-br/acesso-a-informacao/governanca/Gestao-de-Riscos/biblioteca/Manual/manual-de-gerenciamento-de-riscos-mjsp-2021.pdf"
+    }
+  ],
+  "activity_minutes": {
+    "min": 45,
+    "max": 60
   },
   "course_id": "curso-10",
   "course_title": "Resultados Sustentáveis e Integração Gerencial"

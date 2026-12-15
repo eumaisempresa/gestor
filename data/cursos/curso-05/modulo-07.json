@@ -8,13 +8,17 @@
   "quiz": {
     "question": "Qual é uma finalidade adequada da revisão de uma decisão?",
     "options": [
-      "Encontrar uma pessoa para culpar pelo resultado",
+      "Encontrar alguém para culpar pelo resultado obtido",
       "Provar que a decisão original estava sempre correta",
-      "Comparar expectativas e resultados, ajustar o curso e registrar aprendizados",
-      "Evitar novas decisões até que toda incerteza desapareça"
+      "Comparar expectativas e resultados, ajustar e aprender.",
+      "Adiar novas decisões até desaparecer toda incerteza"
     ],
     "answer_index": 2,
     "explanation": "A revisão transforma resultados e surpresas em ajustes e aprendizado, sem reduzir a análise à culpa ou à defesa da escolha original."
+  },
+  "activity_minutes": {
+    "min": 45,
+    "max": 45
   },
   "course_id": "curso-05",
   "course_title": "Decisões Gerenciais e Resolução de Problemas"

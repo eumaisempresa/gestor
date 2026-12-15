@@ -8,13 +8,25 @@
   "quiz": {
     "question": "Como agir diante de uma resistência que aponta sobrecarga?",
     "options": [
-      "Classificar a pessoa como pouco comprometida.",
-      "Acelerar a implementação para evitar novas objeções.",
-      "Investigar a carga concreta, oferecer suporte, ajustar a execução quando necessário e acompanhar o efeito.",
-      "Suspender toda a mudança sem examinar a evidência."
+      "Classificar a pessoa como pouco comprometida e cobrar adesão imediata.",
+      "Acelerar a execução para reduzir o espaço de novas objeções e dúvidas.",
+      "Investigar a carga concreta, oferecer suporte, ajustar a execução e acompanhar o efeito.",
+      "Suspender toda a mudança sem examinar a causa da sobrecarga ou buscar evidências."
     ],
     "answer_index": 2,
     "explanation": "A resposta trata a resistência como informação sobre condições de trabalho, sem presumir a conclusão; combina escuta, cuidado, ajuste e acompanhamento."
+  },
+  "official_sources": [
+    {
+      "institution": "Organização Internacional do Trabalho (OIT)",
+      "relevance": "A ênfase institucional em consulta, troca de informações, voz e melhoria das condições de trabalho apoia a leitura da resistência como informação e a definição de suporte e ajustes.",
+      "title": "Social dialogue and tripartism",
+      "url": "https://www.ilo.org/topics-and-sectors/social-dialogue-and-tripartism"
+    }
+  ],
+  "activity_minutes": {
+    "min": 45,
+    "max": 45
   },
   "course_id": "curso-08",
   "course_title": "Liderança da Mudança"

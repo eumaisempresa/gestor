@@ -15,13 +15,25 @@
       "quiz": {
         "question": "Qual prática torna um diagnóstico gerencial mais útil para iniciar um plano de 90 dias?",
         "options": [
-          "Listar todas as dificuldades percebidas e escolher a mais grave sem confirmar informações.",
-          "Separar fatos, percepções e hipóteses e relacioná-los às dimensões de gestão.",
-          "Começar pela solução mais conhecida e adaptar o diagnóstico a ela.",
-          "Usar somente indicadores numéricos para evitar interpretações diferentes."
+          "Listar dificuldades percebidas e escolher a mais grave sem confirmar os dados.",
+          "Separar fatos, percepções e hipóteses e conectá-los às dimensões de gestão.",
+          "Escolher uma solução conhecida e ajustar o diagnóstico para justificá-la.",
+          "Usar apenas indicadores numéricos para reduzir diferenças de interpretação."
         ],
         "answer_index": 1,
         "explanation": "Separar fatos, percepções e hipóteses melhora a qualidade da leitura e mostra o que ainda precisa ser confirmado. Relacionar as dimensões evita tratar um problema isolado como se explicasse todo o sistema gerencial."
+      },
+      "official_sources": [
+        {
+          "institution": "Ministério da Justiça e Segurança Pública",
+          "relevance": "Apoia o diagnóstico de contexto e a identificação documentada de eventos que podem comprometer objetivos, em linha com o tratamento de riscos abordado no módulo.",
+          "title": "Manual de Gerenciamento de Riscos e Controles Internos do Ministério da Justiça e Segurança Pública",
+          "url": "https://www.gov.br/mj/pt-br/acesso-a-informacao/governanca/Gestao-de-Riscos/biblioteca/Manual/manual-de-gerenciamento-de-riscos-mjsp-2021.pdf"
+        }
+      ],
+      "activity_minutes": {
+        "min": 30,
+        "max": 45
       }
     },
     {
@@ -34,13 +46,17 @@
       "quiz": {
         "question": "Qual formulação diferencia melhor resultado de atividade em um mandato gerencial?",
         "options": [
-          "Realizar encontros semanais com as pessoas envolvidas.",
-          "Produzir uma apresentação detalhada sobre o trabalho realizado.",
-          "Deixar uma mudança observável no serviço ou na forma de trabalho dentro do ciclo.",
-          "Manter a equipe ocupada com tarefas previamente escolhidas."
+          "Realizar reuniões semanais com as pessoas envolvidas no trabalho.",
+          "Produzir uma apresentação detalhada sobre as atividades realizadas.",
+          "Produzir uma mudança observável no serviço ou no modo de trabalho.",
+          "Manter a equipe ocupada com tarefas escolhidas no início do ciclo."
         ],
         "answer_index": 2,
         "explanation": "Resultado descreve uma mudança observável que o trabalho pretende produzir. Reuniões, apresentações e tarefas podem apoiar essa mudança, mas não a substituem."
+      },
+      "activity_minutes": {
+        "min": 20,
+        "max": 40
       }
     },
     {
@@ -53,13 +69,25 @@
       "quiz": {
         "question": "O que caracteriza uma prioridade gerencial bem definida?",
         "options": [
-          "É a demanda mais recente, independentemente do mandato.",
-          "É tudo aquilo que a equipe gostaria de realizar no período.",
-          "Tem vínculo com o resultado, critérios explícitos e proteção contra expansão contínua.",
-          "É uma lista fixa que não pode ser revisada em nenhuma circunstância."
+          "Seguir a demanda mais recente, ainda que não esteja no mandato.",
+          "Reunir tudo que a equipe gostaria de realizar no período.",
+          "Vincular-se ao resultado, usar critérios claros e conter sua expansão.",
+          "Manter uma lista fixa, sem revisão mesmo diante de novas informações."
         ],
         "answer_index": 2,
         "explanation": "Uma prioridade precisa estar ligada ao resultado, ser escolhida com critérios compreensíveis e ter limites. Ela pode ser revisada com base em informações relevantes, sem perder a disciplina do ciclo."
+      },
+      "official_sources": [
+        {
+          "institution": "Ministério da Justiça e Segurança Pública",
+          "relevance": "Relaciona objetivos, priorização, avaliação de impacto e decisão de tratamento de riscos, úteis para explicitar critérios e limites de prioridades.",
+          "title": "Manual de Gerenciamento de Riscos e Controles Internos do Ministério da Justiça e Segurança Pública",
+          "url": "https://www.gov.br/mj/pt-br/acesso-a-informacao/governanca/Gestao-de-Riscos/biblioteca/Manual/manual-de-gerenciamento-de-riscos-mjsp-2021.pdf"
+        }
+      ],
+      "activity_minutes": {
+        "min": 30,
+        "max": 50
       }
     },
     {
@@ -72,13 +100,17 @@
       "quiz": {
         "question": "Qual é a função principal de um responsável por uma prioridade?",
         "options": [
-          "Executar sozinho todas as tarefas relacionadas.",
+          "Executar sozinho todas as tarefas ligadas à prioridade.",
           "Garantir avanço, tratar interfaces e tornar impedimentos visíveis.",
-          "Aprovar qualquer decisão de todas as áreas envolvidas.",
-          "Substituir a autonomia das demais pessoas para reduzir divergências."
+          "Aprovar decisões de todas as áreas envolvidas na prioridade.",
+          "Substituir a autonomia das pessoas para reduzir divergências."
         ],
         "answer_index": 1,
         "explanation": "O responsável coordena o avanço e assegura que dependências, decisões e impedimentos sejam tratados. Isso não significa concentrar toda a execução nem eliminar a autonomia de quem contribui."
+      },
+      "activity_minutes": {
+        "min": 40,
+        "max": 60
       }
     },
     {
@@ -91,13 +123,25 @@
       "quiz": {
         "question": "Qual característica torna um indicador útil para a gestão do ciclo?",
         "options": [
-          "Ser complexo o bastante para parecer abrangente.",
-          "Ser usado apenas no encerramento para avaliar culpabilidade.",
+          "Ter estrutura complexa o suficiente para parecer abrangente.",
+          "Ser usado somente no encerramento para atribuir responsabilidades.",
           "Ter definição, fonte, frequência, responsável e relação com uma decisão.",
-          "Ser sempre numérico e comparável com qualquer outro contexto."
+          "Ser sempre numérico e comparável entre contextos diferentes."
         ],
         "answer_index": 2,
         "explanation": "Um indicador apoia a gestão quando sua leitura é compreensível, possível de atualizar e ligada a uma decisão. Nem todo indicador precisa ser numérico, e a comparação depende do contexto."
+      },
+      "official_sources": [
+        {
+          "institution": "Ministério da Justiça e Segurança Pública",
+          "relevance": "Apresenta monitoramento, informação e comunicação como etapas da gestão de riscos, conectando sinais e acompanhamento a decisões gerenciais.",
+          "title": "Manual de Gerenciamento de Riscos e Controles Internos do Ministério da Justiça e Segurança Pública",
+          "url": "https://www.gov.br/mj/pt-br/acesso-a-informacao/governanca/Gestao-de-Riscos/biblioteca/Manual/manual-de-gerenciamento-de-riscos-mjsp-2021.pdf"
+        }
+      ],
+      "activity_minutes": {
+        "min": 30,
+        "max": 45
       }
     },
     {
@@ -110,13 +154,31 @@
       "quiz": {
         "question": "Qual abordagem é mais adequada para preparar uma equipe para mudanças do plano?",
         "options": [
-          "Comunicar apenas a decisão final para evitar perguntas antecipadas.",
-          "Explicar propósito, impactos, papéis, formas de apoio e canais de escuta.",
-          "Interpretar toda dúvida como resistência que deve ser eliminada.",
-          "Adiar a comunicação até que todos os riscos estejam resolvidos."
+          "Comunicar somente a decisão final para evitar perguntas antecipadas.",
+          "Explicar propósito, impactos, papéis, apoio e canais de escuta.",
+          "Tratar toda dúvida como resistência que precisa ser eliminada.",
+          "Adiar a comunicação até resolver todos os riscos identificados."
         ],
         "answer_index": 1,
         "explanation": "Preparação responsável combina clareza sobre propósito e impactos com escuta e apoio. Isso permite identificar riscos reais e ajustar o plano sem presumir que dúvidas sejam má vontade."
+      },
+      "official_sources": [
+        {
+          "institution": "Ministério da Justiça e Segurança Pública",
+          "relevance": "Oferece referência institucional para identificar riscos, avaliar impactos, definir respostas e monitorar ações, temas presentes no módulo.",
+          "title": "Manual de Gerenciamento de Riscos e Controles Internos do Ministério da Justiça e Segurança Pública",
+          "url": "https://www.gov.br/mj/pt-br/acesso-a-informacao/governanca/Gestao-de-Riscos/biblioteca/Manual/manual-de-gerenciamento-de-riscos-mjsp-2021.pdf"
+        },
+        {
+          "institution": "Presidência da República — Planalto",
+          "relevance": "Fonte legal primária para os princípios de finalidade, necessidade, segurança, prevenção e responsabilização relacionados à privacidade e ao tratamento de dados mencionados no módulo.",
+          "title": "Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018)",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        }
+      ],
+      "activity_minutes": {
+        "min": 40,
+        "max": 60
       }
     },
     {
@@ -129,13 +191,25 @@
       "quiz": {
         "question": "Qual é o propósito central da revisão ao final de um ciclo de 90 dias?",
         "options": [
-          "Provar que o plano original estava correto em todos os detalhes.",
-          "Substituir todas as prioridades por novas ideias, independentemente das evidências.",
+          "Provar, ao final, que o plano original estava correto em todos os seus detalhes.",
+          "Trocar todas as prioridades por ideias novas, mesmo sem considerar as evidências disponíveis.",
           "Aprender com evidências e decidir o que continuar, ajustar, pausar ou encerrar.",
-          "Registrar apenas as atividades concluídas para evitar interpretações."
+          "Registrar somente as atividades concluídas, evitando interpretações sobre o ciclo."
         ],
         "answer_index": 2,
         "explanation": "A revisão usa evidências e contexto para transformar experiência em decisão. Ela preserva o que funciona e ajusta o que precisa mudar, sem tratar o plano inicial como intocável nem reduzir o ciclo a uma lista de atividades."
+      },
+      "official_sources": [
+        {
+          "institution": "Ministério da Justiça e Segurança Pública",
+          "relevance": "Descreve o ciclo de identificação, avaliação, tratamento, informação, comunicação e monitoramento de riscos, pertinente à revisão baseada em evidências.",
+          "title": "Manual de Gerenciamento de Riscos e Controles Internos do Ministério da Justiça e Segurança Pública",
+          "url": "https://www.gov.br/mj/pt-br/acesso-a-informacao/governanca/Gestao-de-Riscos/biblioteca/Manual/manual-de-gerenciamento-de-riscos-mjsp-2021.pdf"
+        }
+      ],
+      "activity_minutes": {
+        "min": 45,
+        "max": 60
       }
     }
   ],
@@ -147,6 +221,7 @@
       "Coerência gerencial: o mandato, o resultado, as prioridades, as entregas e os indicadores se conectam e respeitam limites e dependências.",
       "Verificabilidade e condução: o artefato define responsáveis, marcos, sinais, decisões, riscos e uma cadência que permite observar avanço e corrigir o plano.",
       "Aprendizagem e responsabilidade: o plano distingue fatos de hipóteses, considera impactos sobre pessoas, explicita incertezas e prevê revisão baseada em evidências, sem prometer resultados garantidos."
-    ]
+    ],
+    "estimated_minutes": 45
   }
 }

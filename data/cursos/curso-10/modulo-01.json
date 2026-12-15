@@ -8,13 +8,25 @@
   "quiz": {
     "question": "Qual prática torna um diagnóstico gerencial mais útil para iniciar um plano de 90 dias?",
     "options": [
-      "Listar todas as dificuldades percebidas e escolher a mais grave sem confirmar informações.",
-      "Separar fatos, percepções e hipóteses e relacioná-los às dimensões de gestão.",
-      "Começar pela solução mais conhecida e adaptar o diagnóstico a ela.",
-      "Usar somente indicadores numéricos para evitar interpretações diferentes."
+      "Listar dificuldades percebidas e escolher a mais grave sem confirmar os dados.",
+      "Separar fatos, percepções e hipóteses e conectá-los às dimensões de gestão.",
+      "Escolher uma solução conhecida e ajustar o diagnóstico para justificá-la.",
+      "Usar apenas indicadores numéricos para reduzir diferenças de interpretação."
     ],
     "answer_index": 1,
     "explanation": "Separar fatos, percepções e hipóteses melhora a qualidade da leitura e mostra o que ainda precisa ser confirmado. Relacionar as dimensões evita tratar um problema isolado como se explicasse todo o sistema gerencial."
+  },
+  "official_sources": [
+    {
+      "institution": "Ministério da Justiça e Segurança Pública",
+      "relevance": "Apoia o diagnóstico de contexto e a identificação documentada de eventos que podem comprometer objetivos, em linha com o tratamento de riscos abordado no módulo.",
+      "title": "Manual de Gerenciamento de Riscos e Controles Internos do Ministério da Justiça e Segurança Pública",
+      "url": "https://www.gov.br/mj/pt-br/acesso-a-informacao/governanca/Gestao-de-Riscos/biblioteca/Manual/manual-de-gerenciamento-de-riscos-mjsp-2021.pdf"
+    }
+  ],
+  "activity_minutes": {
+    "min": 30,
+    "max": 45
   },
   "course_id": "curso-10",
   "course_title": "Resultados Sustentáveis e Integração Gerencial"

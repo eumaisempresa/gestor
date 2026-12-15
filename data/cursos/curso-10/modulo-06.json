@@ -8,13 +8,31 @@
   "quiz": {
     "question": "Qual abordagem é mais adequada para preparar uma equipe para mudanças do plano?",
     "options": [
-      "Comunicar apenas a decisão final para evitar perguntas antecipadas.",
-      "Explicar propósito, impactos, papéis, formas de apoio e canais de escuta.",
-      "Interpretar toda dúvida como resistência que deve ser eliminada.",
-      "Adiar a comunicação até que todos os riscos estejam resolvidos."
+      "Comunicar somente a decisão final para evitar perguntas antecipadas.",
+      "Explicar propósito, impactos, papéis, apoio e canais de escuta.",
+      "Tratar toda dúvida como resistência que precisa ser eliminada.",
+      "Adiar a comunicação até resolver todos os riscos identificados."
     ],
     "answer_index": 1,
     "explanation": "Preparação responsável combina clareza sobre propósito e impactos com escuta e apoio. Isso permite identificar riscos reais e ajustar o plano sem presumir que dúvidas sejam má vontade."
+  },
+  "official_sources": [
+    {
+      "institution": "Ministério da Justiça e Segurança Pública",
+      "relevance": "Oferece referência institucional para identificar riscos, avaliar impactos, definir respostas e monitorar ações, temas presentes no módulo.",
+      "title": "Manual de Gerenciamento de Riscos e Controles Internos do Ministério da Justiça e Segurança Pública",
+      "url": "https://www.gov.br/mj/pt-br/acesso-a-informacao/governanca/Gestao-de-Riscos/biblioteca/Manual/manual-de-gerenciamento-de-riscos-mjsp-2021.pdf"
+    },
+    {
+      "institution": "Presidência da República — Planalto",
+      "relevance": "Fonte legal primária para os princípios de finalidade, necessidade, segurança, prevenção e responsabilização relacionados à privacidade e ao tratamento de dados mencionados no módulo.",
+      "title": "Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018)",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+    }
+  ],
+  "activity_minutes": {
+    "min": 40,
+    "max": 60
   },
   "course_id": "curso-10",
   "course_title": "Resultados Sustentáveis e Integração Gerencial"

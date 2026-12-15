@@ -8,13 +8,17 @@
   "quiz": {
     "question": "Qual atitude melhor caracteriza uma transição consciente para o papel gerencial?",
     "options": [
-      "Manter todas as tarefas anteriores para provar competência.",
-      "Esperar que a equipe descubra sozinha o que mudou.",
-      "Explicitar novas responsabilidades, negociar expectativas e desenvolver comportamentos adequados ao papel.",
-      "Evitar decisões até dominar completamente todos os assuntos técnicos."
+      "Preservar tarefas anteriores e assumir, ao mesmo tempo, as novas demandas.",
+      "Esperar que a equipe perceba sozinha as mudanças trazidas pelo novo papel.",
+      "Explicitar responsabilidades, alinhar expectativas e praticar novos comportamentos.",
+      "Adiar decisões importantes até dominar todos os detalhes técnicos do trabalho."
     ],
     "answer_index": 2,
     "explanation": "A alternativa correta reconhece que a transição combina responsabilidade, alinhamento de expectativas e aprendizagem. Manter tudo, esperar que os outros adivinhem ou adiar decisões tende a preservar a ambiguidade e não responde ao papel coletivo do gestor."
+  },
+  "activity_minutes": {
+    "min": 30,
+    "max": 30
   },
   "course_id": "curso-01",
   "course_title": "Papel e Mandato do Gestor"

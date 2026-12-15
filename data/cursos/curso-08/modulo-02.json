@@ -8,13 +8,25 @@
   "quiz": {
     "question": "Por que validar o mapa de impactos com quem executa o trabalho?",
     "options": [
-      "Para transferir a responsabilidade da decisão para a equipe.",
-      "Para garantir que toda pessoa concorde antes de qualquer ação.",
-      "Para confrontar hipóteses com a experiência concreta e descobrir efeitos não previstos.",
-      "Para substituir a necessidade de acompanhar a mudança depois do lançamento."
+      "Mapear impactos apenas para documentar a decisão já tomada pela gestão.",
+      "Buscar concordância total antes de iniciar qualquer etapa da mudança.",
+      "Confrontar hipóteses com a experiência concreta e descobrir efeitos não previstos.",
+      "Usar o mapa como substituto do acompanhamento após o lançamento."
     ],
     "answer_index": 2,
     "explanation": "Quem realiza o trabalho pode revelar dependências, custos e riscos que não aparecem em uma visão abstrata; a validação melhora o desenho sem eliminar a responsabilidade gerencial."
+  },
+  "official_sources": [
+    {
+      "institution": "Organização Internacional do Trabalho (OIT)",
+      "relevance": "Fonte institucional sobre consulta, troca de informações, participação e melhoria das condições de trabalho, temas diretamente ligados à validação do mapa de impactos com quem executa o trabalho.",
+      "title": "Social dialogue and tripartism",
+      "url": "https://www.ilo.org/topics-and-sectors/social-dialogue-and-tripartism"
+    }
+  ],
+  "activity_minutes": {
+    "min": 40,
+    "max": 40
   },
   "course_id": "curso-08",
   "course_title": "Liderança da Mudança"

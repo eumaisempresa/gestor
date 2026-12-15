@@ -8,13 +8,25 @@
   "quiz": {
     "question": "O que caracteriza uma boa linha de base?",
     "options": [
-      "Uma meta ambiciosa definida sem olhar dados ou contexto.",
-      "Um ranking entre pessoas com diferentes condições de trabalho.",
+      "Uma meta ambiciosa definida sem examinar dados, condições ou contexto.",
+      "Um ranking entre pessoas submetidas a condições de trabalho diferentes.",
       "Uma referência descrita com origem, período e limitações conhecidas.",
-      "Um limite que determina automaticamente uma punição."
+      "Um limite que determina automaticamente uma punição para qualquer desvio."
     ],
     "answer_index": 2,
     "explanation": "A linha de base serve para contextualizar a evolução e precisa ser interpretável. Ela não é meta, ranking nem gatilho automático de sanção."
+  },
+  "official_sources": [
+    {
+      "institution": "Tribunal de Contas da União (TCU)",
+      "relevance": "Fonte oficial sobre boas práticas de governança pública associadas à melhoria do desempenho; apoia a explicitação de referências, limites, acompanhamento e decisões responsáveis.",
+      "title": "Referencial Básico de Governança Organizacional",
+      "url": "https://portal.tcu.gov.br/publicacoes-institucionais/cartilha-manual-ou-tutorial/referencial-basico-de-governanca-organizacional"
+    }
+  ],
+  "activity_minutes": {
+    "min": 30,
+    "max": 45
   },
   "course_id": "curso-04",
   "course_title": "Desempenho e Resultados"

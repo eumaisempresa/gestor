@@ -8,13 +8,17 @@
   "quiz": {
     "question": "Qual é a pergunta mais útil para explicitar uma dependência?",
     "options": [
-      "Quem será responsabilizado se tudo atrasar?",
-      "Qual pessoa pode fazer todas as etapas sozinha?",
-      "Quem precisa de quê, de quem, até quando e como confirmará o recebimento?",
-      "Qual ferramenta deve ser adotada por todas as áreas imediatamente?"
+      "Perguntar quem responderá pelo atraso, sem mapear a troca necessária.",
+      "Definir uma pessoa para executar todas as etapas, evitando dividir a interface.",
+      "Definir quem precisa de quê, de quem, até quando e como confirmar o recebimento.",
+      "Escolher uma ferramenta comum, sem combinar entrada, prazo ou confirmação."
     ],
     "answer_index": 2,
     "explanation": "A alternativa correta transforma a dependência em uma interface concreta, com necessidade, origem, prazo e confirmação, reduzindo ambiguidades."
+  },
+  "activity_minutes": {
+    "min": 40,
+    "max": 60
   },
   "course_id": "curso-03",
   "course_title": "Execução e Cadência Gerencial"

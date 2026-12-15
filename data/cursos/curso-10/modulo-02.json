@@ -8,13 +8,17 @@
   "quiz": {
     "question": "Qual formulação diferencia melhor resultado de atividade em um mandato gerencial?",
     "options": [
-      "Realizar encontros semanais com as pessoas envolvidas.",
-      "Produzir uma apresentação detalhada sobre o trabalho realizado.",
-      "Deixar uma mudança observável no serviço ou na forma de trabalho dentro do ciclo.",
-      "Manter a equipe ocupada com tarefas previamente escolhidas."
+      "Realizar reuniões semanais com as pessoas envolvidas no trabalho.",
+      "Produzir uma apresentação detalhada sobre as atividades realizadas.",
+      "Produzir uma mudança observável no serviço ou no modo de trabalho.",
+      "Manter a equipe ocupada com tarefas escolhidas no início do ciclo."
     ],
     "answer_index": 2,
     "explanation": "Resultado descreve uma mudança observável que o trabalho pretende produzir. Reuniões, apresentações e tarefas podem apoiar essa mudança, mas não a substituem."
+  },
+  "activity_minutes": {
+    "min": 20,
+    "max": 40
   },
   "course_id": "curso-10",
   "course_title": "Resultados Sustentáveis e Integração Gerencial"

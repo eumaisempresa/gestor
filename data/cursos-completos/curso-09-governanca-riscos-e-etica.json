@@ -15,13 +15,25 @@
       "quiz": {
         "question": "Qual prática melhor demonstra governança proporcional no trabalho gerencial?",
         "options": [
-          "Concentrar todas as decisões na pessoa gestora para evitar divergências.",
-          "Definir propósito, papéis, critérios, comunicação e revisão conforme o impacto da decisão.",
-          "Registrar todo e qualquer detalhe, independentemente de relevância ou risco.",
-          "Deixar cada pessoa decidir sem acordos para preservar autonomia total."
+          "Concentrar todas as decisões na pessoa gestora para reduzir divergências.",
+          "Definir propósito, papéis e critérios; comunicar e revisar conforme impacto.",
+          "Registrar todos os detalhes, inclusive os sem relevância ou risco.",
+          "Permitir decisões individuais sem acordos, priorizando autonomia."
         ],
         "answer_index": 1,
         "explanation": "A alternativa correta combina clareza e proporcionalidade: explicita como a decisão funciona sem impor controles excessivos nem eliminar a participação e a autonomia responsáveis."
+      },
+      "official_sources": [
+        {
+          "institution": "Controladoria-Geral da União (CGU)",
+          "relevance": "Apresenta governança como mecanismos de liderança, estratégia e controle para avaliar, direcionar e monitorar a gestão, além de tratar transparência, prestação de contas, responsabilidades e participação.",
+          "title": "Governança",
+          "url": "https://www.gov.br/cgu/pt-br/centrais-de-conteudo/campanhas/integridade-publica/governanca"
+        }
+      ],
+      "activity_minutes": {
+        "min": 30,
+        "max": 30
       }
     },
     {
@@ -34,13 +46,25 @@
       "quiz": {
         "question": "O que torna um registro gerencial rastreável?",
         "options": [
-          "Apenas o nome de quem executou a tarefa.",
-          "Uma descrição extensa de todas as conversas informais.",
-          "Contexto, decisão, autoridade utilizada, data, participantes relevantes e próximos passos.",
-          "Somente a aprovação final, sem registrar alternativas ou responsáveis."
+          "Registrar apenas o nome de quem executou a tarefa e a entrega.",
+          "Registrar todas as conversas informais, mesmo as sem relação com a decisão.",
+          "Registrar contexto, decisão, autoridade, data, participantes e próximos passos.",
+          "Registrar somente a aprovação final, sem alternativas ou responsáveis."
         ],
         "answer_index": 2,
         "explanation": "A rastreabilidade depende de elementos que permitam entender por que, como, quando e por quem uma decisão foi tomada, sem exigir transcrição de tudo."
+      },
+      "official_sources": [
+        {
+          "institution": "Controladoria-Geral da União (CGU)",
+          "relevance": "Trata responsabilidades de gestores, limites de alçada e necessidade de justificar e documentar decisões de avaliação e tratamento de riscos.",
+          "title": "Guia Prático de Gestão de Riscos para a Integridade",
+          "url": "https://www.gov.br/cgu/pt-br/centrais-de-conteudo/publicacoes/integridade/arquivos/manual-gestao-de-riscos.pdf"
+        }
+      ],
+      "activity_minutes": {
+        "min": 40,
+        "max": 40
       }
     },
     {
@@ -53,13 +77,25 @@
       "quiz": {
         "question": "Qual abordagem é mais adequada para priorizar riscos?",
         "options": [
-          "Escolher apenas o risco mais fácil de explicar.",
+          "Escolher o risco mais simples de explicar, mesmo quando o impacto permanece incerto.",
           "Usar critérios explícitos, considerar impacto e incerteza e registrar a justificativa.",
-          "Ordenar riscos somente pela opinião da pessoa mais antiga da equipe.",
-          "Aguardar o risco se concretizar para evitar avaliações especulativas."
+          "Ordenar os riscos pela opinião da pessoa mais antiga, sem aplicar outros critérios.",
+          "Aguardar a concretização do risco antes de avaliar e definir sua prioridade."
         ],
         "answer_index": 1,
         "explanation": "Critérios explícitos tornam a priorização discutível e revisável. Considerar impacto e incerteza evita falsa precisão e ajuda a direcionar atenção para o que importa."
+      },
+      "official_sources": [
+        {
+          "institution": "Controladoria-Geral da União (CGU)",
+          "relevance": "Explica avaliação de riscos, priorização por impacto e probabilidade, apetite a risco, incertezas e documentação da justificativa.",
+          "title": "Guia Prático de Gestão de Riscos para a Integridade",
+          "url": "https://www.gov.br/cgu/pt-br/centrais-de-conteudo/publicacoes/integridade/arquivos/manual-gestao-de-riscos.pdf"
+        }
+      ],
+      "activity_minutes": {
+        "min": 45,
+        "max": 45
       }
     },
     {
@@ -72,13 +108,25 @@
       "quiz": {
         "question": "Qual é uma característica de um controle bem desenhado?",
         "options": [
-          "Ele tem finalidade, responsável, critério e evidência proporcionais ao risco.",
-          "Ele exige aprovação de várias pessoas em qualquer situação.",
-          "Ele coleta o máximo de informações para servir a qualquer uso futuro.",
-          "Ele funciona apenas quando não existem exceções no trabalho."
+          "Definir finalidade, responsável, critério e evidência proporcionais ao risco.",
+          "Exigir várias aprovações para qualquer situação, sem avaliar o risco.",
+          "Coletar todas as informações disponíveis, mesmo sem necessidade para o controle.",
+          "Fazer o controle funcionar apenas quando não houver exceções no trabalho."
         ],
         "answer_index": 0,
         "explanation": "Um controle útil conecta diretamente risco e ação, define quem faz o quê e produz evidência suficiente, mantendo proporcionalidade e tratamento para exceções."
+      },
+      "official_sources": [
+        {
+          "institution": "Controladoria-Geral da União (CGU)",
+          "relevance": "Descreve tratamento de riscos por controles e a necessidade de definir medidas proporcionais para evitar ou mitigar riscos.",
+          "title": "Guia Prático de Gestão de Riscos para a Integridade",
+          "url": "https://www.gov.br/cgu/pt-br/centrais-de-conteudo/publicacoes/integridade/arquivos/manual-gestao-de-riscos.pdf"
+        }
+      ],
+      "activity_minutes": {
+        "min": 35,
+        "max": 35
       }
     },
     {
@@ -91,13 +139,25 @@
       "quiz": {
         "question": "Diante de um possível conflito de interesse, qual é a resposta mais responsável?",
         "options": [
-          "Ocultar o vínculo para evitar questionamentos sobre a decisão.",
-          "Decidir rapidamente e explicar apenas se alguém reclamar.",
+          "Ocultar o vínculo para evitar questionamentos sobre a imparcialidade da decisão.",
+          "Decidir rapidamente, sem consulta, e explicar apenas se houver reclamação formal.",
           "Declarar o conflito, avaliar afastamento ou salvaguardas e consultar o canal adequado.",
-          "Acusar publicamente a pessoa envolvida para demonstrar tolerância zero."
+          "Acusar publicamente a pessoa envolvida para demonstrar tolerância zero, sem apurar os fatos."
         ],
         "answer_index": 2,
         "explanation": "A declaração e o encaminhamento transparente permitem avaliar imparcialidade e proteção. Salvaguardas ou afastamento devem considerar o contexto e a orientação aplicável."
+      },
+      "official_sources": [
+        {
+          "institution": "Controladoria-Geral da União (CGU)",
+          "relevance": "Orienta informar-se sobre normas vigentes, avaliar a situação concreta e consultar instâncias responsáveis quando persistirem dúvidas sobre conflito de interesses.",
+          "title": "Conflito de Interesses",
+          "url": "https://www.gov.br/cgu/pt-br/centrais-de-conteudo/campanhas/integridade-publica/conflito-de-interesses"
+        }
+      ],
+      "activity_minutes": {
+        "min": 50,
+        "max": 50
       }
     },
     {
@@ -110,13 +170,31 @@
       "quiz": {
         "question": "Qual prática é mais responsável ao usar uma ferramenta tecnológica para apoiar uma decisão gerencial?",
         "options": [
-          "Aceitar o resultado automaticamente porque a ferramenta é imparcial.",
-          "Inserir todas as informações disponíveis para aumentar a precisão.",
-          "Manter supervisão humana, limitar dados, verificar resultados e considerar contestação.",
-          "Evitar qualquer registro para preservar flexibilidade e velocidade."
+          "Aceitar o resultado automaticamente, presumindo que a ferramenta seja imparcial.",
+          "Inserir todas as informações disponíveis para tentar aumentar a precisão do resultado.",
+          "Manter supervisão humana, limitar dados, verificar resultados e permitir contestação.",
+          "Evitar qualquer registro para preservar flexibilidade e velocidade da decisão."
         ],
         "answer_index": 2,
         "explanation": "Supervisão, minimização de dados, verificação e contestabilidade reduzem dependência indevida e tornam o uso tecnológico mais responsável e transparente."
+      },
+      "official_sources": [
+        {
+          "institution": "Autoridade Nacional de Proteção de Dados (ANPD)",
+          "relevance": "É a página oficial de acesso ao guia da ANPD sobre tratamento de dados pessoais pelo poder público, pertinente a finalidade, necessidade, segurança e compartilhamento.",
+          "title": "Guia orientativo Tratamento de dados pessoais pelo Poder Público",
+          "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia_orientativo_tratamento_de_dados_pessoais_pelo_poder_publico"
+        },
+        {
+          "institution": "Secretaria de Governo Digital do Ministério da Gestão e da Inovação em Serviços Públicos",
+          "relevance": "Apresenta adoção ética de IA no serviço público e ferramentas de governança, avaliação de riscos éticos, transparência e proteção de direitos.",
+          "title": "Inteligência Artificial",
+          "url": "https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/inteligencia-artificial"
+        }
+      ],
+      "activity_minutes": {
+        "min": 40,
+        "max": 40
       }
     },
     {
@@ -129,13 +207,25 @@
       "quiz": {
         "question": "Qual sequência melhor orienta uma resposta gerencial a um incidente relevante?",
         "options": [
-          "Procurar culpados, publicar detalhes e só depois proteger o serviço.",
+          "Procurar culpados, publicar detalhes e proteger o serviço somente depois do incidente.",
           "Estabilizar, proteger pessoas e informações, escalar conforme critérios, comunicar e aprender.",
-          "Esperar certeza completa antes de tomar qualquer medida.",
-          "Delegar tudo sem registrar decisões para reduzir exposição."
+          "Esperar certeza completa antes de tomar medidas ou comunicar qualquer informação.",
+          "Delegar todas as decisões sem registrar nada para reduzir a exposição da equipe."
         ],
         "answer_index": 1,
         "explanation": "A sequência prioriza proteção e continuidade, usa escalonamento responsável, comunica o necessário e transforma a experiência em melhoria sem antecipar culpa."
+      },
+      "official_sources": [
+        {
+          "institution": "Ministério da Gestão e da Inovação em Serviços Públicos (MGI)",
+          "relevance": "Descreve políticas oficiais para identificar processos críticos, definir estratégias de continuidade, responder a incidentes e estruturar planos de continuidade.",
+          "title": "Ministério da Gestão fortalece governança com novas políticas de continuidade e gestão de riscos",
+          "url": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2025/abril/ministerio-da-gestao-fortalece-governanca-com-novas-politicas-de-continuidade-e-gestao-de-riscos"
+        }
+      ],
+      "activity_minutes": {
+        "min": 60,
+        "max": 60
       }
     }
   ],
@@ -147,6 +237,7 @@
       "Clareza e proporcionalidade: o artefato conecta objetivo, responsabilidades, riscos e controles sem criar exigências desnecessárias.",
       "Transparência e responsabilidade: registra critérios, incertezas, conflitos, limites de competência, evidências e encaminhamentos verificáveis.",
       "Capacidade de resposta: apresenta ações, escalonamento, proteção de pessoas e informações, continuidade e aprendizagem posterior."
-    ]
+    ],
+    "estimated_minutes": 45
   }
 }

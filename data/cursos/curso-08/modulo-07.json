@@ -8,13 +8,25 @@
   "quiz": {
     "question": "O que torna responsável uma decisão de interromper uma mudança?",
     "options": [
-      "Tratá-la como fracasso pessoal e ocultar os aprendizados.",
-      "Encerrá-la sem comunicar quem será afetado.",
-      "Baseá-la em critérios e evidências, cuidar das consequências, comunicar o motivo e preservar o que foi aprendido.",
-      "Manter a mudança indefinidamente para evitar a aparência de recuo."
+      "Tratá-la como fracasso pessoal, ocultar os aprendizados e evitar discutir o processo.",
+      "Encerrá-la sem comunicar o motivo nem considerar as pessoas que serão afetadas.",
+      "Aplicar critérios e evidências, cuidar dos efeitos, explicar e aprender.",
+      "Mantê-la indefinidamente para evitar que a gestão pareça ter recuado."
     ],
     "answer_index": 2,
     "explanation": "Interromper pode ser a decisão mais cuidadosa quando os critérios não são atendidos; responsabilidade inclui transparência, cuidado e aprendizagem."
+  },
+  "official_sources": [
+    {
+      "institution": "Ministério do Trabalho e Emprego (MTE)",
+      "relevance": "A página oficial vincula riscos, controles, monitoramento, transparência e tomada de decisão, oferecendo referência para decidir entre sustentar, ajustar ou interromper e registrar riscos residuais.",
+      "title": "Gestão de Riscos",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/acoes-e-programas/governanca/gestao-de-riscos"
+    }
+  ],
+  "activity_minutes": {
+    "min": 60,
+    "max": 60
   },
   "course_id": "curso-08",
   "course_title": "Liderança da Mudança"

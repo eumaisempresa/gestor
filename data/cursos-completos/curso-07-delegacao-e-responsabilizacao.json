@@ -15,13 +15,25 @@
       "quiz": {
         "question": "Qual análise apoia melhor uma decisão inicial sobre o que delegar?",
         "options": [
-          "Delegar sempre a tarefa mais simples, independentemente do contexto.",
-          "Considerar resultado, risco, complexidade, prontidão específica e apoio disponível.",
-          "Delegar apenas atividades que a pessoa já executou muitas vezes.",
-          "Escolher a tarefa com maior visibilidade para demonstrar confiança."
+          "Delegar a tarefa mais simples, sem analisar o contexto.",
+          "Considerar resultado, risco, complexidade, prontidão e apoio.",
+          "Delegar apenas atividades já praticadas pela pessoa.",
+          "Escolher a tarefa mais visível para demonstrar confiança."
         ],
         "answer_index": 1,
         "explanation": "A alternativa correta combina as variáveis que tornam a delegação adequada ao contexto. Prontidão é específica para a responsabilidade e pode ser desenvolvida com apoio; simplicidade, experiência prévia ou visibilidade isoladas não bastam."
+      },
+      "official_sources": [
+        {
+          "institution": "Controladoria-Geral da União (CGU) / Departamento Nacional de Infraestrutura de Transportes (DNIT)",
+          "relevance": "Fonte institucional sobre identificação e tratamento de riscos, informação disponível, tomada de decisão e responsabilidades; dialoga com a escolha contextual do que delegar.",
+          "title": "Metodologia de Gestão de Riscos",
+          "url": "https://www.gov.br/dnit/pt-br/assuntos/integridade/coordenacao-geral-de-integridade/publicacoes/documentos-de-referencia-a-integridade/metodologia_de_riscos_2_0.pdf"
+        }
+      ],
+      "activity_minutes": {
+        "min": 30,
+        "max": 30
       }
     },
     {
@@ -34,13 +46,17 @@
       "quiz": {
         "question": "Qual formulação favorece autonomia sem perder clareza?",
         "options": [
-          "Faça exatamente cada passo que eu faria e me consulte a todo momento.",
-          "Resolva isso do melhor jeito possível, sem necessidade de alinhamento.",
-          "Entregue o resultado combinado até o prazo, atendendo aos critérios essenciais de qualidade e às condições de aceite.",
-          "Siga o padrão que está na minha cabeça; depois verificaremos se ficou bom."
+          "Definir cada passo do trabalho e exigir consultas frequentes.",
+          "Pedir uma solução livre, sem alinhamento sobre o resultado.",
+          "Definir resultado, prazo, critérios essenciais e condições de aceite.",
+          "Exigir que a pessoa siga um padrão não explicitado pela gestão."
         ],
         "answer_index": 2,
         "explanation": "A alternativa correta define resultado, prazo, critérios e aceite, deixando espaço para a pessoa decidir como trabalhar. As outras opções são excessivamente controladoras, vagas ou dependem de expectativas não explicitadas."
+      },
+      "activity_minutes": {
+        "min": 25,
+        "max": 25
       }
     },
     {
@@ -53,13 +69,31 @@
       "quiz": {
         "question": "O que caracteriza um limite bem definido na delegação?",
         "options": [
-          "Uma regra para consultar a gestão sobre qualquer detalhe.",
-          "Uma fronteira explícita que orienta decisões e indica quando consultar ou escalar.",
-          "A transferência total do risco para quem executa.",
-          "Uma autorização ampla, sem necessidade de considerar impactos em outras áreas."
+          "Exigir consulta à gestão para qualquer decisão ou detalhe.",
+          "Definir fronteiras para decidir, consultar ou escalar.",
+          "Transferir integralmente o risco para quem executa a tarefa.",
+          "Conceder autorização ampla sem avaliar impactos em outras áreas."
         ],
         "answer_index": 1,
         "explanation": "Um limite adequado orienta a decisão sem bloquear a autonomia e torna visível quando a situação exige consulta ou escalonamento. Ele não elimina a responsabilidade gerencial nem transforma toda decisão em dependência."
+      },
+      "official_sources": [
+        {
+          "institution": "Controladoria-Geral da União (CGU) / Departamento Nacional de Infraestrutura de Transportes (DNIT)",
+          "relevance": "Relaciona governança, linhas de responsabilidade, controles e monitoramento de riscos aos limites, às decisões e aos gatilhos de escalonamento.",
+          "title": "Metodologia de Gestão de Riscos",
+          "url": "https://www.gov.br/dnit/pt-br/assuntos/integridade/coordenacao-geral-de-integridade/publicacoes/documentos-de-referencia-a-integridade/metodologia_de_riscos_2_0.pdf"
+        },
+        {
+          "institution": "Autoridade Nacional de Proteção de Dados (ANPD)",
+          "relevance": "Fonte oficial diretamente relacionada às menções do módulo a confidencialidade, segurança, informação e acessos; a página confirma o guia e seus materiais de segurança.",
+          "title": "Guia orientativo sobre segurança da informação para agentes de tratamento de pequeno porte",
+          "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte"
+        }
+      ],
+      "activity_minutes": {
+        "min": 35,
+        "max": 35
       }
     },
     {
@@ -72,13 +106,17 @@
       "quiz": {
         "question": "Qual atitude demonstra apoio sem retirar a responsabilidade delegada?",
         "options": [
-          "Refazer a entrega para garantir que fique exatamente como a gestão faria.",
-          "Disponibilizar informação, remover bloqueios e combinar momentos para dúvidas e decisões críticas.",
-          "Esperar a pessoa descobrir sozinha todos os recursos necessários.",
-          "Manter os acessos e informações com a gestão para preservar controle."
+          "Refazer a entrega para assegurar o padrão preferido pela gestão.",
+          "Oferecer informação, remover bloqueios e apoiar decisões críticas.",
+          "Esperar que a pessoa encontre sozinha todos os recursos necessários.",
+          "Reter acessos e informações para manter o controle gerencial."
         ],
         "answer_index": 1,
         "explanation": "A alternativa correta oferece condições e suporte mantendo a execução sob responsabilidade de quem recebeu a delegação. Refazer, esconder recursos ou abandonar a pessoa confundem controle, omissão e apoio."
+      },
+      "activity_minutes": {
+        "min": 30,
+        "max": 30
       }
     },
     {
@@ -91,13 +129,25 @@
       "quiz": {
         "question": "Como escolher a frequência de acompanhamento?",
         "options": [
-          "Usar a mesma frequência para todas as pessoas e responsabilidades.",
-          "Acompanhar apenas no prazo final, para não interferir.",
-          "Definir a frequência considerando risco, novidade, interdependências e prontidão, ajustando conforme evidências.",
-          "Solicitar atualizações diárias até que a entrega termine."
+          "Aplicar frequência igual a todas as pessoas e responsabilidades.",
+          "Acompanhar apenas no prazo final, evitando qualquer interferência antes da entrega.",
+          "Ajustar a frequência a riscos, novidades, dependências, prontidão e evidências.",
+          "Exigir atualizações diárias até concluir toda entrega, em qualquer contexto."
         ],
         "answer_index": 2,
         "explanation": "A frequência proporcional considera as condições da delegação e pode mudar com o que for observado. Uma regra fixa, o abandono até o final ou a atualização diária para todos não distinguem apoio de microgestão."
+      },
+      "official_sources": [
+        {
+          "institution": "Controladoria-Geral da União (CGU) / Departamento Nacional de Infraestrutura de Transportes (DNIT)",
+          "relevance": "A fonte aborda monitoramento, avaliação, medidas de controle, reação a mudanças e melhoria contínua, temas presentes no acompanhamento proporcional.",
+          "title": "Metodologia de Gestão de Riscos",
+          "url": "https://www.gov.br/dnit/pt-br/assuntos/integridade/coordenacao-geral-de-integridade/publicacoes/documentos-de-referencia-a-integridade/metodologia_de_riscos_2_0.pdf"
+        }
+      ],
+      "activity_minutes": {
+        "min": 25,
+        "max": 25
       }
     },
     {
@@ -110,13 +160,25 @@
       "quiz": {
         "question": "Qual é uma abordagem adequada diante de um desvio na entrega?",
         "options": [
-          "Repreender a pessoa imediatamente para reforçar autoridade.",
-          "Ignorar o desvio para preservar a autonomia.",
-          "Comparar o combinado aos fatos, investigar causas e combinar uma correção de rota verificável.",
-          "Retirar toda a responsabilidade e assumir a tarefa sem conversa."
+          "Repreender a pessoa de imediato para reafirmar autoridade.",
+          "Desconsiderar o desvio para preservar a autonomia da pessoa.",
+          "Comparar o combinado aos fatos, investigar causas e pactuar correção.",
+          "Retirar a responsabilidade e assumir a tarefa sem discutir o ocorrido."
         ],
         "answer_index": 2,
         "explanation": "A alternativa correta combina clareza, investigação e ação verificável. Repreender, ignorar ou assumir tudo impede aprendizagem e não esclarece como recuperar o resultado ou ajustar a delegação."
+      },
+      "official_sources": [
+        {
+          "institution": "Controladoria-Geral da União (CGU) / Departamento Nacional de Infraestrutura de Transportes (DNIT)",
+          "relevance": "Oferece referência institucional para responsabilidades, controles, monitoramento, tratamento de riscos e aprendizagem organizacional, em conexão com correção de rota e responsabilização baseada em fatos.",
+          "title": "Metodologia de Gestão de Riscos",
+          "url": "https://www.gov.br/dnit/pt-br/assuntos/integridade/coordenacao-geral-de-integridade/publicacoes/documentos-de-referencia-a-integridade/metodologia_de_riscos_2_0.pdf"
+        }
+      ],
+      "activity_minutes": {
+        "min": 40,
+        "max": 40
       }
     },
     {
@@ -129,13 +191,25 @@
       "quiz": {
         "question": "Qual decisão indica uma ampliação responsável de autonomia?",
         "options": [
-          "Retirar todos os limites depois de uma entrega bem-sucedida.",
-          "Manter exatamente o mesmo controle, mesmo quando as evidências mostram maior prontidão.",
-          "Ampliar o espaço de decisão em um novo escopo, preservando critérios e gatilhos de escalonamento.",
-          "Transferir uma responsabilidade maior sem revisar recursos ou contexto."
+          "Retirar todos os limites após uma única entrega bem-sucedida.",
+          "Manter o mesmo controle mesmo diante de evidências de prontidão.",
+          "Ampliar decisões em novo escopo, mantendo critérios e gatilhos.",
+          "Aumentar a responsabilidade sem revisar recursos, riscos ou contexto."
         ],
         "answer_index": 2,
         "explanation": "A alternativa correta amplia autonomia de forma gradual e verificável, mantendo referências de qualidade e segurança. Retirar limites sem análise, controlar por inércia ou aumentar escopo sem condições não constitui desenvolvimento responsável."
+      },
+      "official_sources": [
+        {
+          "institution": "Controladoria-Geral da União (CGU) / Departamento Nacional de Infraestrutura de Transportes (DNIT)",
+          "relevance": "A fonte trata de monitoramento, revisão, adaptação a mudanças, melhoria contínua e definição de responsabilidades, úteis para revisar e ampliar autonomia com salvaguardas.",
+          "title": "Metodologia de Gestão de Riscos",
+          "url": "https://www.gov.br/dnit/pt-br/assuntos/integridade/coordenacao-geral-de-integridade/publicacoes/documentos-de-referencia-a-integridade/metodologia_de_riscos_2_0.pdf"
+        }
+      ],
+      "activity_minutes": {
+        "min": 45,
+        "max": 45
       }
     }
   ],
@@ -147,6 +221,7 @@
       "Clareza e verificabilidade: o resultado, os critérios de qualidade, o prazo, as evidências e as condições de aceite estão explícitos e compreensíveis.",
       "Autonomia com suporte: a autoridade, os limites, os gatilhos de escalonamento, os recursos e os pontos de acompanhamento são proporcionais ao contexto, ao risco e à prontidão.",
       "Aprendizagem e responsabilização: o plano prevê feedback baseado em fatos, correção de rota, participação da gestão e revisão que pode manter, ajustar ou ampliar a autonomia."
-    ]
+    ],
+    "estimated_minutes": 45
   }
 }

@@ -8,13 +8,17 @@
   "quiz": {
     "question": "O que caracteriza um compromisso gerencial bem definido?",
     "options": [
-      "Uma tarefa atribuída genericamente ao grupo, sem responsável individual.",
-      "Uma entrega verificável, com dono, prazo compreendido e condições relevantes explicitadas.",
-      "Uma promessa de esforço, mesmo que o resultado não esteja descrito.",
-      "Um prazo fixo comunicado pela gestão, sem conversa sobre capacidade ou escopo."
+      "Uma tarefa distribuída ao grupo, sem indicar quem coordena a entrega.",
+      "Uma entrega verificável, com dono, prazo compreendido e condições explicitadas.",
+      "Uma expectativa de esforço, ainda que o resultado não esteja descrito.",
+      "Um prazo definido sem conversa sobre escopo, capacidade ou condições."
     ],
     "answer_index": 1,
     "explanation": "Um compromisso útil torna a entrega reconhecível, atribui coordenação a uma pessoa e permite discutir prazo e condições de forma responsável."
+  },
+  "activity_minutes": {
+    "min": 30,
+    "max": 40
   },
   "course_id": "curso-03",
   "course_title": "Execução e Cadência Gerencial"

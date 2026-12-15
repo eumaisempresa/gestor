@@ -8,13 +8,25 @@
   "quiz": {
     "question": "Qual prática melhor demonstra governança proporcional no trabalho gerencial?",
     "options": [
-      "Concentrar todas as decisões na pessoa gestora para evitar divergências.",
-      "Definir propósito, papéis, critérios, comunicação e revisão conforme o impacto da decisão.",
-      "Registrar todo e qualquer detalhe, independentemente de relevância ou risco.",
-      "Deixar cada pessoa decidir sem acordos para preservar autonomia total."
+      "Concentrar todas as decisões na pessoa gestora para reduzir divergências.",
+      "Definir propósito, papéis e critérios; comunicar e revisar conforme impacto.",
+      "Registrar todos os detalhes, inclusive os sem relevância ou risco.",
+      "Permitir decisões individuais sem acordos, priorizando autonomia."
     ],
     "answer_index": 1,
     "explanation": "A alternativa correta combina clareza e proporcionalidade: explicita como a decisão funciona sem impor controles excessivos nem eliminar a participação e a autonomia responsáveis."
+  },
+  "official_sources": [
+    {
+      "institution": "Controladoria-Geral da União (CGU)",
+      "relevance": "Apresenta governança como mecanismos de liderança, estratégia e controle para avaliar, direcionar e monitorar a gestão, além de tratar transparência, prestação de contas, responsabilidades e participação.",
+      "title": "Governança",
+      "url": "https://www.gov.br/cgu/pt-br/centrais-de-conteudo/campanhas/integridade-publica/governanca"
+    }
+  ],
+  "activity_minutes": {
+    "min": 30,
+    "max": 30
   },
   "course_id": "curso-09",
   "course_title": "Governança, Riscos e Ética Gerencial"

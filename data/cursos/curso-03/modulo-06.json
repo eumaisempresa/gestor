@@ -8,13 +8,17 @@
   "quiz": {
     "question": "Quando uma reunião gerencial é especialmente justificável?",
     "options": [
-      "Quando existe qualquer atualização, mesmo que ninguém precise interagir.",
-      "Quando a conversa precisa produzir decisão, alinhamento ou tratamento de risco.",
-      "Quando a pauta ainda não está clara, para descobri-la durante o encontro.",
-      "Quando todas as pessoas devem relatar suas atividades em detalhes."
+      "Convocar uma atualização, mesmo quando o conteúdo pode ser lido sem interação.",
+      "Reunir pessoas quando a conversa precisa gerar decisão, alinhamento ou tratar risco.",
+      "Definir a pauta durante o encontro, porque o objetivo ainda não está esclarecido.",
+      "Solicitar que todas as pessoas relatem atividades detalhadas, sem foco em decisão."
     ],
     "answer_index": 1,
     "explanation": "A reunião se justifica quando a interação agrega valor para decidir, alinhar ou tratar um risco; atualizações simples podem ser assíncronas."
+  },
+  "activity_minutes": {
+    "min": 30,
+    "max": 45
   },
   "course_id": "curso-03",
   "course_title": "Execução e Cadência Gerencial"

@@ -8,13 +8,17 @@
   "quiz": {
     "question": "Qual formulação é mais adequada para um plano pessoal de desenvolvimento?",
     "options": [
-      "Tornar-me um gestor melhor o quanto antes.",
-      "Evitar qualquer erro nas próximas decisões.",
-      "Praticar uma conduta observável em uma situação definida, buscar retorno e revisar a prática em uma data combinada.",
-      "Fazer muitos cursos antes de aplicar qualquer mudança."
+      "Tornar-me um gestor melhor o mais rapidamente possível, sem definir práticas concretas.",
+      "Evitar qualquer erro nas próximas decisões e conversas, independentemente do contexto.",
+      "Praticar um comportamento observável, buscar retorno e revisar a prática na data combinada.",
+      "Concluir vários cursos antes de experimentar qualquer mudança no trabalho real."
     ],
     "answer_index": 2,
     "explanation": "A alternativa correta transforma desenvolvimento em prática observável, com contexto, retorno e revisão. Formulações vagas, perfeccionistas ou baseadas apenas em cursos não tornam o progresso verificável."
+  },
+  "activity_minutes": {
+    "min": 60,
+    "max": 60
   },
   "course_id": "curso-01",
   "course_title": "Papel e Mandato do Gestor"

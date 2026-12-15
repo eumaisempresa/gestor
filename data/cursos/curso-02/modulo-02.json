@@ -8,15 +8,19 @@
   "quiz": {
     "question": "O que caracteriza melhor um resultado bem traduzido?",
     "options": [
-      "Uma lista extensa de tarefas da equipe",
-      "Uma condição de mudança observável para pessoas afetadas",
-      "Uma meta numérica criada sem fonte",
-      "Uma descrição genérica que serve para qualquer situação"
+      "Listar as tarefas previstas para a equipe",
+      "Descrever uma mudança observável para o público afetado",
+      "Criar uma meta numérica sem fonte confirmada",
+      "Usar uma descrição genérica, válida em qualquer contexto"
     ],
     "answer_index": 1,
     "explanation": "O resultado descreve uma condição que deve mudar e pode ser reconhecida por evidências. Ele não é apenas tarefa, não deve conter números inventados e precisa manter relação com o contexto."
   },
   "formative_assessment": "Apresente um resultado traduzido para alguém de outra área. Se essa pessoa conseguir explicar quem muda, o que muda e como observar a mudança, o registro atende ao critério; caso contrário, revise-o.",
+  "activity_minutes": {
+    "min": 40,
+    "max": 40
+  },
   "course_id": "curso-02",
   "course_title": "Direção e Prioridades"
 }

@@ -8,13 +8,25 @@
   "quiz": {
     "question": "O que torna uma comparação de opções mais responsável?",
     "options": [
-      "Escolher a opção preferida e procurar apenas argumentos favoráveis",
-      "Usar critérios explícitos e registrar consequências, riscos e dependências",
-      "Evitar a opção de não agir para acelerar a reunião",
-      "Converter toda avaliação contextual em uma pontuação definitiva"
+      "Escolher a opção preferida e buscar só argumentos favoráveis",
+      "Usar critérios explícitos e registrar efeitos, riscos e dependências",
+      "Excluir a opção de não agir para encerrar logo a reunião",
+      "Transformar toda avaliação contextual em pontuação definitiva"
     ],
     "answer_index": 1,
     "explanation": "Critérios e consequências explícitos tornam a análise examinável e permitem discutir limites, riscos e dependências."
+  },
+  "official_sources": [
+    {
+      "institution": "Tribunal de Contas da União (TCU)",
+      "relevance": "Fonte oficial sobre gestão de riscos como instrumento de governança e sobre sua consideração na definição de estratégia e objetivos, diretamente relacionada à comparação de opções, riscos e consequências.",
+      "title": "Referencial Básico de Gestão de Riscos",
+      "url": "https://portal.tcu.gov.br/publicacoes-institucionais/cartilha-manual-ou-tutorial/referencial-basico-de-gestao-de-riscos"
+    }
+  ],
+  "activity_minutes": {
+    "min": 45,
+    "max": 45
   },
   "course_id": "curso-05",
   "course_title": "Decisões Gerenciais e Resolução de Problemas"
