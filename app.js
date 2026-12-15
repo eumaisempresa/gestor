@@ -7,6 +7,8 @@
   let courses = [];
   let state = loadState();
 
+  const CONTRIBUTION_MESSAGE = 'Você recebeu aqui conteúdo de qualidade, do tipo que normalmente custaria alto. Nós disponibilizamos para você crescer, com o EU+ ao seu lado, sem colocar preço no valor do seu desenvolvimento. Se a gratidão pelo que aprendeu te move, faça uma contribuição voluntária pelo link. E compartilhe e divulgue nossas trilhas de formação, para que outras pessoas também recebam.';
+
   function emptyState() {
     return { modules: {}, books: {}, assessments: {}, certificates: {}, profile: {}, journey: {} };
   }
@@ -47,6 +49,44 @@
     button.type = 'button';
     button.addEventListener('click', callback);
     return button;
+  }
+
+  function contributionInvitation() {
+    const section = el('section', 'contribution-panel no-print');
+    section.setAttribute('aria-label', 'Contribuição voluntária e compartilhamento');
+    section.appendChild(el('p', 'contribution-message', CONTRIBUTION_MESSAGE));
+    const actions = el('div', 'contribution-actions');
+    const contribute = actionButton('Contribuição voluntária', 'button button-primary', () => {});
+    contribute.disabled = true;
+    const note = el('p', 'contribution-link-note', 'Link Asaas reservado para quando Bruno o fornecer.');
+    note.id = 'contribution-link-note';
+    contribute.setAttribute('aria-describedby', note.id);
+    const status = el('p', 'status-line');
+    status.setAttribute('role', 'status');
+    const share = actionButton('Compartilhar esta trilha', 'button button-primary', async () => {
+      const url = `${window.location.origin}${window.location.pathname}`;
+      try {
+        if (window.navigator.share) {
+          await window.navigator.share({ title: document.title, text: CONTRIBUTION_MESSAGE, url });
+          status.textContent = 'Obrigado por compartilhar as trilhas EU+.';
+          return;
+        }
+        if (window.navigator.clipboard?.writeText) {
+          await window.navigator.clipboard.writeText(url);
+          status.textContent = 'Link da trilha copiado; compartilhe com quem possa se interessar.';
+          return;
+        }
+        window.prompt('Copie o link da trilha para compartilhar:', url);
+        status.textContent = 'Link da trilha pronto para copiar.';
+      } catch (error) {
+        status.textContent = error?.name === 'AbortError'
+          ? 'Compartilhamento cancelado.'
+          : 'Não foi possível compartilhar agora. Tente copiar o endereço da página.';
+      }
+    });
+    actions.append(contribute, share);
+    section.append(actions, note, status);
+    return section;
   }
 
   function sectionHeading(eyebrow, title, copy) {
@@ -600,6 +640,17 @@
     const actionsRow = el('div', 'actions-row no-print');
     actionsRow.appendChild(certificate);
     panel.appendChild(actionsRow);
+    if (courseProgress(course).assessment) {
+      const invitation = contributionInvitation();
+      panel.appendChild(invitation);
+      const hideInvitation = () => {
+        invitation.remove();
+        panel.removeEventListener('input', hideInvitation);
+        panel.removeEventListener('change', hideInvitation);
+      };
+      panel.addEventListener('input', hideInvitation);
+      panel.addEventListener('change', hideInvitation);
+    }
     wrap.appendChild(panel);
     page.appendChild(wrap);
     setMain(page);
@@ -668,12 +719,14 @@
         persist('Nome do certificado salvo neste navegador.');
         updatePaper(certificate);
         paper.classList.remove('hidden');
+        preparedInvitation.classList.remove('hidden');
         print.classList.remove('hidden');
         certStatus.textContent = 'Certificado preparado. Use “Imprimir / salvar em PDF” para guardar uma cópia.';
       });
       input.addEventListener('input', () => {
         ensureObject(state, 'certificates')[course.course_id] = { name: input.value, prepared: false, verification_code: '' };
         paper.classList.add('hidden');
+        preparedInvitation.classList.add('hidden');
         print.classList.add('hidden');
         certStatus.textContent = '';
         persist();
@@ -681,10 +734,13 @@
       form.append(label, input, el('p', 'field-help', 'O nome é usado apenas nesta página e fica neste navegador.'), el('div', 'actions-row no-print'));
       form.querySelector('.actions-row').append(show, print);
       form.appendChild(certStatus);
-      wrap.append(form, paper);
+      const preparedInvitation = contributionInvitation();
+      preparedInvitation.classList.add('hidden');
+      wrap.append(form, paper, preparedInvitation);
       if (savedCertificate.prepared && savedCertificate.name && savedCertificate.verification_code && savedCertificate.prepared_at) {
         updatePaper(savedCertificate);
         paper.classList.remove('hidden');
+        preparedInvitation.classList.remove('hidden');
         print.classList.remove('hidden');
         certStatus.textContent = 'Certificado preparado. Você pode imprimir ou salvar em PDF.';
       }

@@ -40,3 +40,12 @@
 .certificate-signature span{color:var(--muted);font-size:.78rem}
 .signature-rule{width:100%;height:1px;margin-bottom:.35rem;border-top:1px solid #667}
 @media(max-width:600px){.certificate-signatures{grid-template-columns:1fr;gap:1.4rem}.official-sources{padding:.85rem}}
+
+.contribution-panel{margin-top:1.35rem;padding:1.25rem;border:1px solid var(--gold);border-radius:14px;background:linear-gradient(135deg,#fffdf7,#f5f1e7)}
+.contribution-message{margin:0 0 1rem;color:var(--ink);font-size:1rem;line-height:1.7}
+.contribution-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}
+.contribution-actions .button{width:100%;min-height:54px}
+.contribution-actions .button:disabled{opacity:1;cursor:default;transform:none}
+.contribution-actions .button:disabled:hover{background:var(--gold)}
+.contribution-link-note{margin:.55rem 0 0;color:var(--muted);font-size:.82rem}
+@media(max-width:560px){.contribution-actions{grid-template-columns:1fr}}
