@@ -56,11 +56,9 @@
     section.setAttribute('aria-label', 'Contribuição voluntária e compartilhamento');
     section.appendChild(el('p', 'contribution-message', CONTRIBUTION_MESSAGE));
     const actions = el('div', 'contribution-actions');
-    const contribute = actionButton('Contribuição voluntária', 'button button-primary', () => {});
-    contribute.disabled = true;
-    const note = el('p', 'contribution-link-note', 'Link Asaas reservado para quando Bruno o fornecer.');
-    note.id = 'contribution-link-note';
-    contribute.setAttribute('aria-describedby', note.id);
+    const contribute = link('Contribuição voluntária', 'https://www.asaas.com/000/c/sn1pse2obv3fpi7w', 'button button-primary');
+    contribute.target = '_blank';
+    contribute.rel = 'noopener noreferrer';
     const status = el('p', 'status-line');
     status.setAttribute('role', 'status');
     const share = actionButton('Compartilhar esta trilha', 'button button-primary', async () => {
@@ -85,7 +83,7 @@
       }
     });
     actions.append(contribute, share);
-    section.append(actions, note, status);
+    section.append(actions, status);
     return section;
   }
 
@@ -682,43 +680,61 @@
       const certStatus = el('p', 'status-line');
       const paper = el('section', 'certificate-paper print-document hidden');
       paper.setAttribute('aria-label', `Certificado EU+ Gestor: ${course.title}`);
+      const learning = el('section', 'certificate-learning print-document hidden');
+      learning.setAttribute('aria-label', 'Registro de aprendizagem dos sete módulos');
       const print = actionButton('Imprimir / salvar em PDF', 'button button-secondary hidden', () => window.print());
       function updatePaper(certificate) {
         const completedDate = new Date(certificate.prepared_at).toLocaleDateString('pt-BR');
         const signatures = el('div', 'certificate-signatures');
-        const companySignature = el('div', 'certificate-signature');
-        companySignature.append(el('div', 'signature-rule'), el('strong', '', 'EU+ Empresa'));
         const authorSignature = el('div', 'certificate-signature');
-        authorSignature.append(el('div', 'signature-rule'), el('strong', '', 'Bruno Vieira'), el('span', '', 'Administrador · CRA: ____________________'));
-        signatures.append(companySignature, authorSignature);
+        const signature = document.createElement('img');
+        signature.className = 'certificate-signature-image';
+        signature.src = 'assets/bruno-vieira-signature.png';
+        signature.alt = 'Assinatura de Bruno Vieira';
+        authorSignature.append(signature, el('div', 'signature-rule'), el('strong', '', 'Bruno Vieira'), el('span', '', 'Administrador · CRA-ES 28692 · registro em 22/09/2020'));
+        signatures.append(authorSignature);
+        const watermark = el('div', 'certificate-watermark');
+        watermark.setAttribute('aria-hidden', 'true');
+        const wordmark = el('span', 'watermark-eu', 'EU');
+        wordmark.appendChild(el('sup', 'watermark-plus', '+'));
+        watermark.appendChild(wordmark);
+        learning.replaceChildren(el('h2', '', 'Registro de aprendizado · 7 módulos'));
+        course.modules.forEach((module) => {
+          const row = el('div', 'certificate-learning-row');
+          row.append(el('strong', '', `${String(module.number).padStart(2, '0')} · ${module.title}`), el('span', '', module.outcome));
+          learning.appendChild(row);
+        });
+        learning.appendChild(preparedInvitation);
+        const verification = el('div', 'certificate-verification');
+        verification.append(el('p', '', 'Código de verificação: reservado para Apps Script'), el('p', '', 'Página de validação: reservada para Apps Script'));
         paper.replaceChildren(
+          watermark,
           el('div', 'certificate-mark', 'EU+'),
-          el('h1', 'certificate-title', 'Certificado de conclusão'),
-          el('p', 'certificate-slogan', 'Mais direção. Melhor execução.'),
-          el('p', 'certificate-track', 'Trilha EU+ Gestor · Direção, execução e resultados'),
+          el('h1', 'certificate-title', 'Certificado de Formação do Gestor'),
+          el('p', 'certificate-slogan', 'Registro de conclusão · trilha de formação'),
+          el('p', 'certificate-track', 'Trilha de formação: EU+ Gestor · Papel e Mandato do Gestor'),
           el('p', '', 'Certificamos que'),
           el('p', 'certificate-name', input.value.trim()),
-          el('p', '', 'concluiu a jornada de aprendizagem'),
+          el('p', '', 'concluiu a jornada de aprendizagem do curso'),
           el('p', 'certificate-course', course.title),
           el('p', 'certificate-workload', `Carga horária estimada: ${workloadLabel(course.workload)}`),
-          el('p', 'certificate-note', 'Concluiu sete módulos, testes formativos, atividades de Book e uma mini-prova aplicada à gestão.'),
-          el('p', 'certificate-date', `Data de conclusão registrada localmente: ${completedDate}`),
-          el('p', 'certificate-code', `Código local de verificação: ${certificate.verification_code}`),
+          el('p', 'certificate-note', 'Concluiu os sete módulos, testes formativos, atividades de Book e a mini-prova aplicada à gestão.'),
+          el('p', 'certificate-date', `Data de conclusão registrada: ${completedDate}`),
           signatures,
-          el('p', 'certificate-footnote', 'Este documento é um registro local de conclusão, não uma credencial oficial. O código foi gerado neste navegador e não tem verificação externa.')
+          verification,
+          el('p', 'certificate-legal', 'Certificado emitido nos termos do art. 42 da Lei nº 9.394/1996 (LDB).'),
+          el('p', 'certificate-footnote', 'Este é um registro de conclusão de curso, não uma credencial acadêmica oficial. Não equivale a diploma, não implica credenciamento pelo MEC e não habilita ao exercício profissional.')
         );
       }
       const show = actionButton('Preparar certificado', 'button button-primary', () => {
         const name = input.value.trim();
         if (name.length < 3) { certStatus.textContent = 'Informe um nome com pelo menos 3 caracteres.'; input.focus(); return; }
-        const randomCode = typeof crypto !== 'undefined' && crypto.getRandomValues
-          ? Array.from(crypto.getRandomValues(new Uint8Array(4)), (value) => value.toString(16).padStart(2, '0')).join('').toUpperCase()
-          : Math.random().toString(36).slice(2, 10).toUpperCase();
-        const certificate = { name, prepared: true, prepared_at: new Date().toISOString(), verification_code: `EUG-${course.course_id.slice(-2)}-${randomCode}` };
+        const certificate = { name, prepared: true, prepared_at: new Date().toISOString(), verification_code: '' };
         ensureObject(state, 'certificates')[course.course_id] = certificate;
         persist('Nome do certificado salvo neste navegador.');
         updatePaper(certificate);
         paper.classList.remove('hidden');
+        learning.classList.remove('hidden');
         preparedInvitation.classList.remove('hidden');
         print.classList.remove('hidden');
         certStatus.textContent = 'Certificado preparado. Use “Imprimir / salvar em PDF” para guardar uma cópia.';
@@ -726,6 +742,7 @@
       input.addEventListener('input', () => {
         ensureObject(state, 'certificates')[course.course_id] = { name: input.value, prepared: false, verification_code: '' };
         paper.classList.add('hidden');
+        learning.classList.add('hidden');
         preparedInvitation.classList.add('hidden');
         print.classList.add('hidden');
         certStatus.textContent = '';
@@ -736,10 +753,12 @@
       form.appendChild(certStatus);
       const preparedInvitation = contributionInvitation();
       preparedInvitation.classList.add('hidden');
-      wrap.append(form, paper, preparedInvitation);
-      if (savedCertificate.prepared && savedCertificate.name && savedCertificate.verification_code && savedCertificate.prepared_at) {
+      preparedInvitation.classList.remove('no-print');
+      wrap.append(form, paper, learning);
+      if (savedCertificate.prepared && savedCertificate.name && savedCertificate.prepared_at) {
         updatePaper(savedCertificate);
         paper.classList.remove('hidden');
+        learning.classList.remove('hidden');
         preparedInvitation.classList.remove('hidden');
         print.classList.remove('hidden');
         certStatus.textContent = 'Certificado preparado. Você pode imprimir ou salvar em PDF.';
