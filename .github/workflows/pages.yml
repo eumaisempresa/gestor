@@ -1,0 +1,48 @@
+name: Testar e publicar EU+ Gestor
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: github-pages
+    steps:
+      - name: Obter arquivos
+        uses: actions/checkout@v4
+      - name: Extrair pacote inicial
+        run: |
+          if [ -f gestor-release.zip ]; then
+            unzip -oq gestor-release.zip
+            rm gestor-release.zip
+          fi
+      - name: Validar trilha e portal
+        run: |
+          python3 scripts/build_curriculum.py
+          python3 -m unittest discover -s tests -v
+          node --test tests/test_progress.js
+          node --check app.js
+      - name: Registrar arquivos iniciais
+        run: |
+          if git ls-files --error-unmatch gestor-release.zip >/dev/null 2>&1; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add -A
+            git commit -m 'Adicionar portal e currículo EU+ Gestor'
+            git push origin HEAD:main
+          fi
+      - name: Configurar Pages
+        uses: actions/configure-pages@v5
+      - name: Preparar site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - name: Publicar no Pages
+        uses: actions/deploy-pages@v4
