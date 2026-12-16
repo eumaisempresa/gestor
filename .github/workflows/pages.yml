@@ -44,5 +44,7 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: .
+      - name: Aguardar metadados do artefato
+        run: sleep 20
       - name: Publicar no Pages
         uses: actions/deploy-pages@v4
