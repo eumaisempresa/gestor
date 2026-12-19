@@ -32,8 +32,9 @@ class PublicCatalogTests(unittest.TestCase):
                 self.assertIn(course["summary"], summary)
                 self.assertIn(label, summary)
         self.assertIn("Formação aberta, sem cobrança; certificado sem pagamento.", summary)
-        self.assertIn("10 minutos", summary)
-        self.assertIn("60 dias", summary)
+        self.assertIn("abre diretamente", summary)
+        self.assertIn("sem código de e-mail", summary)
+        self.assertIn("sem passe de 60 dias", summary)
 
 
 if __name__ == "__main__":

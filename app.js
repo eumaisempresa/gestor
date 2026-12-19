@@ -5,7 +5,8 @@
   const app = document.getElementById('app');
   const saveStatus = document.getElementById('save-status');
   let courses = [];
-  let accessMode = 'locked';
+  // Conteúdo aberto: cadastro e sincronização são opcionais e não controlam a navegação.
+  let accessMode = 'temporary';
   let accountIdentity = null;
   let state = emptyState();
 
@@ -763,21 +764,21 @@
           el('p', 'certificate-footnote', 'Este é um registro de conclusão de curso, não uma credencial acadêmica oficial. Não equivale a diploma, não implica credenciamento pelo MEC e não habilita ao exercício profissional.')
         );
       }
-      const show = actionButton('Preparar certificado', 'button button-primary', () => {
+      const consentLabel = el('label', 'euplus-consent-check');
+      const consent = document.createElement('input');
+      consent.type = 'checkbox';
+      consent.id = `certificate-consent-${course.course_id}`;
+      consent.checked = false;
+      const consentText = el('span', '', 'Li e concordo com o registro permanente do meu nome completo impresso, curso, data, código de verificação e status, e autorizo a emissão quando o serviço de validação estiver ativo.');
+      consentLabel.append(consent, consentText);
+      const show = actionButton('Emitir certificado', 'button button-primary', () => {
         const name = input.value.trim();
-        if (name.length < 3) { certStatus.textContent = 'Informe um nome com pelo menos 3 caracteres.'; input.focus(); return; }
-        const certificate = { name, prepared: true, prepared_at: new Date().toISOString(), verification_code: '' };
-        ensureObject(state, 'certificates')[course.course_id] = certificate;
-        persist('Nome do certificado salvo neste navegador.');
-        updatePaper(certificate);
-        paper.classList.remove('hidden');
-        learning.classList.remove('hidden');
-        preparedInvitation.classList.remove('hidden');
-        print.classList.remove('hidden');
-        certStatus.textContent = 'Certificado preparado. Use “Imprimir / salvar em PDF” para guardar uma cópia.';
+        if (name.length < 3 || name.split(/\s+/).filter(Boolean).length < 2) { certStatus.textContent = 'Informe o nome completo para solicitar o certificado.'; input.focus(); return; }
+        if (!consent.checked) { certStatus.textContent = 'Marque o consentimento explícito antes de emitir, imprimir ou exportar.'; return; }
+        certStatus.textContent = 'Emissão bloqueada: o serviço de validação precisa ser ativado antes de gerar, imprimir ou exportar um certificado.';
+        paper.classList.add('hidden'); learning.classList.add('hidden'); print.classList.add('hidden');
       });
       input.addEventListener('input', () => {
-        ensureObject(state, 'certificates')[course.course_id] = { name: input.value, prepared: false, verification_code: '' };
         paper.classList.add('hidden');
         learning.classList.add('hidden');
         preparedInvitation.classList.add('hidden');
@@ -785,14 +786,14 @@
         certStatus.textContent = '';
         persist();
       });
-      form.append(label, input, el('p', 'field-help', 'O nome é usado apenas nesta página e fica neste navegador.'), el('div', 'actions-row no-print'));
+      form.append(label, input, el('p', 'field-help', 'O cadastro é necessário para solicitar certificado, mas a emissão está bloqueada até o serviço de validação ser ativado.'), consentLabel, el('div', 'actions-row no-print'));
       form.querySelector('.actions-row').append(show, print);
       form.appendChild(certStatus);
       const preparedInvitation = contributionInvitation();
       preparedInvitation.classList.add('hidden');
       preparedInvitation.classList.remove('no-print');
       wrap.append(form, paper, learning);
-      if (savedCertificate.prepared && savedCertificate.name && savedCertificate.prepared_at) {
+      if (savedCertificate.prepared && savedCertificate.name && savedCertificate.prepared_at && false) {
         updatePaper(savedCertificate);
         paper.classList.remove('hidden');
         learning.classList.remove('hidden');
@@ -855,12 +856,6 @@
   }
 
   function render() {
-    if (accessMode === 'locked') {
-      const page = el('section', 'loading-panel');
-      page.append(el('p', 'eyebrow', document.title.split('—')[0].trim().toUpperCase()), el('h1', '', 'Confirme seu e-mail para acessar'), el('p', '', 'A trilha só será liberada depois da validação do código temporário enviado ao seu e-mail. Não haverá cobranças.'));
-      setMain(page);
-      return;
-    }
     if (!courses.length) {
       const page = el('section', 'loading-panel');
       page.append(el('p', 'eyebrow', 'EU+'), el('h1', '', 'Preparando sua trilha'), el('p', '', 'Os cursos e materiais estão sendo carregados.'));
@@ -910,7 +905,7 @@
   function updateAccountControls() {
     exportButton.hidden = accessMode !== 'account';
     clearButton.hidden = accessMode !== 'account';
-    saveStatus.textContent = accessMode === 'account' ? 'Seu andamento é associado à conta EU+ após o consentimento.' : accessMode === 'temporary' ? 'Andamento disponível apenas nesta sessão; não é salvo.' : 'Valide seu e-mail para acessar a trilha.';
+    saveStatus.textContent = accessMode === 'account' ? 'Cadastro ativo somente quando a sincronização for confirmada pelo serviço.' : 'Andamento disponível apenas nesta sessão; não há sincronização de backend ativa neste ambiente.';
   }
   exportButton.addEventListener('click', () => {
     const blob = new Blob([JSON.stringify({ exportedAt: new Date().toISOString(), app: 'EU+ Gestor', state: getLearningState() }, null, 2)], { type: 'application/json;charset=utf-8' });
@@ -1000,7 +995,8 @@
   window.addEventListener('euplus:access-mode-changed', (event) => {
     const detail = event.detail || {};
     if (detail.frontId && detail.frontId !== 'gestor') return;
-    const nextMode = detail.mode === 'account' || detail.mode === 'temporary' ? detail.mode : 'locked';
+    // Eventos de expiração/bloqueio nunca fecham conteúdo público nem rotas diretas.
+    const nextMode = detail.mode === 'account' ? 'account' : 'temporary';
     const nextIdentity = typeof detail.identityKey === 'string' ? detail.identityKey : '';
     if (accessMode === 'account' && nextMode !== 'account') {
       clearLearningState('A sessão da conta foi encerrada; o estado local foi limpo.');
@@ -1016,10 +1012,11 @@
     // a previously visible Book (or any other learning screen) in the main area.
     render();
     if (accessMode === 'account' && detail.isNewAccount === true) saveStatus.textContent = 'Andamento local pronto; sincronização da conta pendente.';
-    if (accessMode === 'temporary') saveStatus.textContent = 'Andamento disponível apenas nesta sessão; não é salvo.';
+    if (accessMode === 'temporary') saveStatus.textContent = 'Andamento disponível apenas nesta sessão; não há sincronização de backend ativa neste ambiente.';
     loadCurriculum();
   });
   updateAccountControls();
   render();
+  loadCurriculum();
   window.dispatchEvent(new CustomEvent('euplus:front-ready'));
 })();

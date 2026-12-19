@@ -19,6 +19,10 @@
     document: document
   }) : null;
 
+  function maskPublicName(value) {
+    return String(value || '').trim().split(/\s+/).filter(Boolean).map(function (part) { return part.slice(0, 1) + '***'; }).join(' ');
+  }
+
   var querySerial = new URLSearchParams(window.location.search).get('serial');
   if (querySerial) serialInput.value = querySerial.trim();
 
@@ -27,7 +31,7 @@
     var heading = document.createElement('h2');
     var details = document.createElement('dl');
     var pairs = [
-      ['Primeiro nome', certificate.firstName],
+      ['Nome (mascarado)', maskPublicName(certificate.firstName || certificate.name || certificate.printedName)],
       ['Frente', certificate.frontId],
       ['Curso', certificate.courseName],
       ['Data de conclusão', certificate.completedAt],

@@ -34,7 +34,7 @@ test('logout e expiração invalidam sem depender do reload', () => {
   const ui = fs.readFileSync(path.join(__dirname, '..', 'integrada', 'euplus-sync-ui.js'), 'utf8');
   assert.match(ui, /coordinator\.optOut\(\); client\.setOptIn\(false\)/);
   assert.match(ui, /coordinator\.optOut\(\);/);
-  assert.match(ui, /signalMode\('locked'/);
+  assert.match(ui, /signalMode\('locked'/); // somente expiração interna; app não fecha rotas públicas
   assert.match(ui, /store\.clear\(\)/);
   assert.match(ui, /clearSession/);
   assert.match(ui, /identityKey/);

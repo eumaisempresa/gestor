@@ -1,6 +1,6 @@
 # EU+ Gestor — versão para revisão
 
-Portal de aprendizagem para desenvolver competências de **direção, execução, desempenho e resultados no papel gerencial**. Esta é uma versão para revisão, sem conexão com backend.
+Portal de aprendizagem para desenvolver competências de **direção, execução, desempenho e resultados no papel gerencial**. Esta é uma versão para revisão, com conteúdo aberto e sem backend de conta, sincronização ou validação comprovadamente ativo.
 
 ## Proposta da trilha
 
@@ -12,9 +12,9 @@ O Curso 6 inclui uma autoavaliação educativa de preferências de liderança in
 
 ## Progresso e certificado
 
-O progresso, as respostas dos Books e as avaliações são salvos localmente neste navegador, em uma chave própria (`euplus.gestor.progress.v1`). Não há cadastro nem sincronização nesta versão. É possível baixar um backup JSON ou apagar os dados locais.
+O progresso, as respostas dos Books e as avaliações permanecem apenas na sessão em memória; cópias locais são opcionais. Não há backend de cadastro, sincronização ou expurgo ativo comprovado nesta versão. A referência de retenção para dados não permanentes é de 180 dias após a última atividade, mas este clone não afirma que o expurgo esteja sendo executado. É possível baixar um backup JSON ou apagar os dados locais.
 
-O certificado de cada curso só fica disponível depois dos sete testes formativos, das sete atividades do Book e da mini-prova; no curso de liderança, também é necessário concluir a autoavaliação de perfil. Os certificados são gerados localmente para registro pessoal e não têm verificação externa.
+O certificado só pode ser solicitado após os requisitos pedagógicos e consentimento explícito, desmarcado por padrão. A emissão, impressão e exportação permanecem bloqueadas neste clone porque não há serviço de validação ativo comprovado; nenhum registro permanente falso é criado.
 
 ## Abrir localmente
 
