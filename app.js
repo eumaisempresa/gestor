@@ -21,9 +21,9 @@
     if (accessMode === 'account') {
       // Progresso de conta só é persistido pelo servidor após consentimento e confirmação.
       // A chave histórica local não é associada a uma identidade verificada: não ler nem gravar nela.
-      saveStatus.textContent = message || 'Andamento atualizado nesta sessão; aguardando confirmação da conta.';
+      saveStatus.textContent = message || 'Andamento atualizado neste navegador; aguardando confirmação da conta.';
     } else {
-      saveStatus.textContent = accessMode === 'temporary' ? 'Andamento disponível apenas nesta sessão; cadastre-se para salvar na conta.' : 'Valide seu e-mail para acessar a trilha.';
+      saveStatus.textContent = accessMode === 'temporary' ? 'Andamento disponível neste navegador; o salvamento em conta exige cadastro e confirmação.' : 'Valide seu e-mail para acessar a trilha.';
     }
     dispatchLearningChange('persist');
   }
@@ -406,7 +406,7 @@
     appendOfficialSources(main, module.official_sources);
     if (module.leadership_profile_tool) main.appendChild(renderLeadershipProfile(course, module));
     const bookLabel = el('label', 'field-label', 'Registre no Book deste curso');
-    const bookHelp = el('p', 'field-help', `Mínimo de ${EUPlusProgress.MIN_BOOK_CHARS} caracteres. No acesso temporário, a resposta fica só nesta sessão; com conta e consentimento, é salva na conta. Você também pode imprimir ou salvar o Book em PDF.`);
+    const bookHelp = el('p', 'field-help', `Mínimo de ${EUPlusProgress.MIN_BOOK_CHARS} caracteres. A resposta fica neste dispositivo durante o acesso;  com conta e consentimento, é salva na conta. Você também pode imprimir ou salvar o Book em PDF.`);
     const bookArea = el('textarea', 'text-area');
     bookArea.id = 'book-answer';
     bookArea.value = bookValue(course.course_id, module.number);
@@ -557,7 +557,7 @@
   function renderBook(course) {
     const page = document.createElement('div');
     const heading = el('section', 'page-heading');
-    const bookDescription = course.book_description || 'Este caderno reúne suas respostas dos sete módulos e ajuda a transformar aprendizados em ações de gestão. No acesso temporário, elas ficam só nesta sessão; com conta e consentimento, são salvas na conta. Você também pode imprimir ou salvar em PDF.';
+    const bookDescription = course.book_description || 'Este caderno reúne suas respostas dos sete módulos e ajuda a transformar aprendizados em ações de gestão. As respostas ficam neste dispositivo durante o acesso; com conta e consentimento, podem ser salvas na conta. Você também pode imprimir ou salvar em PDF.';
     heading.append(el('p', 'eyebrow', `EU+ GESTOR · BOOK DO CURSO`), el('h1', '', course.title), el('p', '', bookDescription), el('p', 'field-help', `Cada resposta de módulo precisa ter pelo menos ${EUPlusProgress.MIN_BOOK_CHARS} caracteres para contar como atividade concluída.`));
     const actions = el('div', 'heading-actions no-print');
     actions.append(actionButton('Imprimir / salvar em PDF', 'button button-primary', () => window.print()), link('Voltar ao curso', `#curso/${course.course_id}`));
@@ -905,7 +905,7 @@
   function updateAccountControls() {
     exportButton.hidden = accessMode !== 'account';
     clearButton.hidden = accessMode !== 'account';
-    saveStatus.textContent = accessMode === 'account' ? 'Cadastro ativo somente quando a sincronização for confirmada pelo serviço.' : 'Andamento disponível apenas nesta sessão; não há sincronização de backend ativa neste ambiente.';
+    saveStatus.textContent = accessMode === 'account' ? 'Cadastro ativo somente quando a sincronização for confirmada pelo serviço.' : 'Andamento disponível neste navegador; não há salvamento em conta confirmado.';
   }
   exportButton.addEventListener('click', () => {
     const blob = new Blob([JSON.stringify({ exportedAt: new Date().toISOString(), app: 'EU+ Gestor', state: getLearningState() }, null, 2)], { type: 'application/json;charset=utf-8' });
@@ -936,7 +936,7 @@
     document.querySelectorAll('.print-value-source').forEach((field) => field.classList.remove('print-value-source'));
   });
   window.addEventListener('hashchange', () => {
-    if (saveStatus.textContent.includes('Teste aprovado')) saveStatus.textContent = accessMode === 'account' ? 'Seu andamento está associado à sua conta.' : 'Andamento disponível apenas nesta sessão.';
+    if (saveStatus.textContent.includes('Teste aprovado')) saveStatus.textContent = accessMode === 'account' ? 'Seu andamento está associado à sua conta.' : 'Andamento disponível neste dispositivo durante o acesso.';
     render();
   });
   let curriculumLoading = false;
@@ -1011,8 +1011,8 @@
     // Render again after committing the new mode so logout/expiration cannot leave
     // a previously visible Book (or any other learning screen) in the main area.
     render();
-    if (accessMode === 'account' && detail.isNewAccount === true) saveStatus.textContent = 'Andamento local pronto; sincronização da conta pendente.';
-    if (accessMode === 'temporary') saveStatus.textContent = 'Andamento disponível apenas nesta sessão; não há sincronização de backend ativa neste ambiente.';
+    if (accessMode === 'account' && detail.isNewAccount === true) saveStatus.textContent = 'Andamento local pronto; confirmação do salvamento em conta pendente.';
+    if (accessMode === 'temporary') saveStatus.textContent = 'Andamento disponível neste navegador; não há salvamento em conta confirmado.';
     loadCurriculum();
   });
   updateAccountControls();

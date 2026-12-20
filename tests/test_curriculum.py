@@ -136,7 +136,7 @@ class CurriculumTests(unittest.TestCase):
         self.assertIn("registro em 22/09/2020", index)
         self.assertNotIn("EU+ Empresa ·", index)
         self.assertNotIn("CRA: ______", index)
-        self.assertIn("backend", index.lower())
+        self.assertIn("não há salvamento em conta confirmado", index.lower())
 
     def test_site_keeps_local_storage_namespace_and_certificate_rules(self):
         app = (ROOT / "app.js").read_text(encoding="utf-8")
@@ -170,7 +170,7 @@ class CurriculumTests(unittest.TestCase):
         self.assertNotIn("google.script.run", app)
         self.assertNotIn("euplus.negocio.progress.v1", app)
         self.assertNotIn("euplus.empreender", app)
-        self.assertIn("backend", index.lower())
+        self.assertIn("não há salvamento em conta confirmado", index.lower())
 
     def test_compiled_manifest_and_70_module_files_exist(self):
         manifest = json.loads((ROOT / "data" / "cursos.json").read_text(encoding="utf-8"))

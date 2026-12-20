@@ -59,8 +59,8 @@ test('app permanece aberto e não aceita bloqueio executável por evento DOM', (
   emitUiAccessMode(window, { mode: 'account', frontId: FRONT_ID, identityKey: 'A' });
   assert.equal(bridge.replaceLearningState(stateWithMarker('logout')), true);
   emitUiAccessMode(window, { mode: 'locked', frontId: FRONT_ID, expiresAt: 'expired' });
-  assert.equal(bridge.getMode(), 'temporary');
-  assert.match(window.document.getElementById('save-status').textContent, /backend ativa/);
+	assert.equal(bridge.getMode(), 'temporary');
+	assert.match(window.document.getElementById('save-status').textContent, /não há salvamento em conta confirmado/);
 
   dom.window.close();
 });
@@ -73,8 +73,8 @@ test('logout/expiração bloqueia visualmente Book ativo e navegação direta', 
   // Simula a tela que estava aberta antes de sair, sem depender do carregamento da rede.
   window.document.getElementById('app').innerHTML = '<article><h1>Book do curso</h1><textarea>texto privado</textarea></article>';
   emitUiAccessMode(window, { mode: 'locked', frontId: FRONT_ID, expiresAt: 'expired' });
-  const main = window.document.getElementById('app');
-  assert.doesNotMatch(main.textContent, /Confirme seu e-mail para acessar/);
-  assert.match(window.document.getElementById('save-status').textContent, /backend ativa/);
+	const main = window.document.getElementById('app');
+	assert.doesNotMatch(main.textContent, /Confirme seu e-mail para acessar/);
+	assert.match(window.document.getElementById('save-status').textContent, /não há salvamento em conta confirmado/);
   dom.window.close();
 });
