@@ -236,7 +236,7 @@
       card.append(top, el('h3', '', course.title), el('p', '', course.summary), el('p', 'course-workload', `Dedicação estimada: ${workloadLabel(course.workload)}`));
       const mini = el('div', 'progress-mini');
       const profileStatus = progress.profileToolsTotal ? ` · ${progress.profileTools}/${progress.profileToolsTotal} perfil` : '';
-      const activityStatus = progress.complete ? 'Todas as atividades concluídas · certificado liberado' : `${progress.books}/7 atividades do Book${profileStatus} · mini-prova ${progress.assessment ? 'concluída' : 'pendente'}`;
+      const activityStatus = progress.complete ? 'Atividades concluídas. O certificado ainda não está disponível para emissão.' : `${progress.books}/7 atividades do Book${profileStatus} · mini-prova ${progress.assessment ? 'concluída' : 'pendente'}`;
       mini.append(progressBar(Math.round(progress.modules / progress.total * 100), `Progresso em ${course.title}`), el('p', 'progress-label', activityStatus));
       card.append(mini, link(progress.complete ? 'Revisar curso' : 'Abrir curso →', `#curso/${course.course_id}`, 'button button-secondary'));
       grid.appendChild(card);
@@ -708,7 +708,7 @@
     req.append(el('h2', '', 'Requisitos'), el('p', '', `${progress.modules} de 7 testes de módulo aprovados.`), el('p', '', `${progress.books} de 7 atividades do Book preenchidas.`));
     if (progress.profileToolsTotal) req.append(el('p', '', `${progress.profileTools} de ${progress.profileToolsTotal} autoavaliação de perfil concluída.`));
     req.append(el('p', '', `Mini-prova aplicada: ${progress.assessment ? 'concluída' : 'pendente'}.`));
-    const status = el('p', progress.complete ? 'feedback' : 'feedback error', progress.complete ? 'Requisitos concluídos nesta trilha. Informe o nome que deseja exibir para preparar o certificado.' : 'Continue pelo curso: aprove os sete testes, preencha as sete atividades do Book, conclua as autoavaliações previstas e finalize a mini-prova aplicada.');
+    const status = el('p', progress.complete ? 'feedback' : 'feedback error', progress.complete ? 'Atividades concluídas. O certificado ainda não está disponível para emissão.' : 'Continue pelo curso: aprove os sete testes, preencha as sete atividades do Book, conclua as autoavaliações previstas e finalize a mini-prova aplicada.');
     req.appendChild(status);
     wrap.append(heading, req);
     if (progress.complete) {
