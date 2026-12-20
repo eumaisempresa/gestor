@@ -186,7 +186,8 @@
 
   function setMain(content) {
     app.replaceChildren(content);
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    if (location.hash && location.hash !== '#trilha') app.scrollIntoView({ block: 'start', behavior: 'smooth' });
+    else window.scrollTo({ top: 0, behavior: 'smooth' });
     app.focus({ preventScroll: true });
   }
 
@@ -563,6 +564,7 @@
     const page = document.createElement('div');
     const heading = el('section', 'page-heading');
     const bookDescription = course.book_description || 'Este caderno reúne suas respostas dos sete módulos e ajuda a transformar aprendizados em ações de gestão. As respostas ficam neste dispositivo durante o acesso; com conta e consentimento, podem ser salvas na conta. Você também pode imprimir ou salvar em PDF.';
+    heading.classList.add('no-print');
     heading.append(el('p', 'eyebrow', `EU+ GESTOR · BOOK DO CURSO`), el('h1', '', course.title), el('p', '', bookDescription), el('p', 'field-help', `Cada resposta de módulo precisa ter pelo menos ${EUPlusProgress.MIN_BOOK_CHARS} caracteres para contar como atividade concluída.`));
     const actions = el('div', 'heading-actions no-print');
     actions.append(actionButton('Imprimir / salvar em PDF', 'button button-primary', () => window.print()), link('Voltar ao curso', `#curso/${course.course_id}`));
