@@ -16,7 +16,7 @@
   <script src="integrada/euplus-course-progress.js?v=20261216e" defer></script>
   <script src="integrada/euplus-sync-ui.js?v=20261219" defer></script>
   <script src="integrada/euplus-legacy-recovery.js?v=20261216e" defer></script>
-  <script src="euplus-sync-adapter.js?v=20261216e" data-front-id="gestor" defer></script>
+  <script src="euplus-sync-adapter.js?v=20261222-progress-copy" data-front-id="gestor" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#app">Pular para o conteúdo</a>
@@ -53,8 +53,8 @@
       <p class="public-course-access"><strong>Formação aberta, sem cobrança; certificado sem pagamento.</strong> O conteúdo abre diretamente, sem código de e-mail e sem passe de 60 dias. Este é um modo temporário: respostas e andamento podem ser perdidos ao recarregar ou fechar a página. Cadastro é opcional, mas esta versão não confirma salvamento em conta. Você pode imprimir ou salvar os Books em PDF pelo botão disponível. Atualizações por e-mail têm opt-in separado.</p>
     </div>
   </section>
-  <div id="progress-notice" class="save-strip" aria-live="polite" role="status" aria-label="Aviso sobre o andamento"><span id="save-status">Conteúdo aberto. Nesta versão, o andamento, as respostas e os Books ficam somente na memória desta página: não são gravados em localStorage, não sincronizam com servidor e podem desaparecer ao recarregar ou fechar. Também não acompanham troca de navegador, perfil, dispositivo ou navegação privada. Use “Baixar cópia” quando disponível ou imprima/salve em PDF antes de sair.</span><button id="export-backup" type="button" class="text-button" hidden>Baixar cópia</button><button id="clear-data" type="button" class="text-button" hidden>Apagar cópia local</button></div>
-  <aside class="access-note" aria-label="Aviso sobre o andamento">Conteúdo aberto. Nesta versão, o andamento, as respostas e os Books ficam somente na memória desta página: não são gravados em localStorage, não sincronizam com servidor e podem desaparecer ao recarregar ou fechar. Também não acompanham troca de navegador, perfil, dispositivo ou navegação privada. Use “Baixar cópia” quando disponível ou imprima/salve em PDF antes de sair. O conteúdo e a navegação permanecem abertos; este aviso não impede sair.</aside>
+  <div id="progress-notice" class="save-strip" aria-live="polite" role="status" aria-label="Aviso sobre o andamento"><span id="save-status">Seu progresso ainda não está sendo salvo na sua conta. Se fechar ou recarregar esta página, as respostas podem se perder.</span><button id="export-backup" type="button" class="text-button" hidden>Baixar cópia</button><button id="clear-data" type="button" class="text-button" hidden>Apagar cópia local</button></div>
+  <aside class="access-note" aria-label="Aviso sobre o andamento">Seu progresso ainda não está sendo salvo na sua conta. Se fechar ou recarregar esta página, as respostas podem se perder. O conteúdo e a navegação permanecem abertos; este aviso não impede sair.</aside>
   <section id="euplus-legacy-recovery" data-euplus-legacy-recovery hidden aria-label="Recuperação manual do andamento legado"></section>
   <section id="euplus-sync-root" aria-label="Cadastro opcional e sincronização"></section>
   <main id="app" tabindex="-1">

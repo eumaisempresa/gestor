@@ -7,7 +7,7 @@
     if (!rootNode || rootNode.dataset.mounted === 'true') return;
     if (!enabled) {
       rootNode.dataset.mounted = 'true';
-      rootNode.innerHTML = '<section class="euplus-sync-panel euplus-access-panel" aria-labelledby="euplus-sync-title"><p class="euplus-eyebrow">EU+ · acesso aberto</p><h2 id="euplus-sync-title">Cadastro opcional</h2><p>O conteúdo está aberto sem código por e-mail e sem passe de 60 dias. O andamento fica neste navegador; não há salvamento em conta confirmado para criar conta ou retomar progresso.</p><p>Salvar progresso e trabalhos em conta dependerá de cadastro opcional com consentimento explícito quando a integração estiver disponível; atualizações e novidades exigem opt-in separado.</p></section>';
+      rootNode.innerHTML = '<section class="euplus-sync-panel euplus-access-panel" aria-labelledby="euplus-sync-title"><p class="euplus-eyebrow">EU+ · acesso aberto</p><h2 id="euplus-sync-title">Cadastro opcional</h2><p>O conteúdo está aberto sem código por e-mail e sem passe de 60 dias. Seu progresso ainda não está sendo salvo na sua conta. Se fechar ou recarregar esta página, as respostas podem se perder.</p><p>Salvar progresso e trabalhos em conta dependerá de cadastro opcional com consentimento explícito quando a integração estiver disponível; atualizações e novidades exigem opt-in separado.</p></section>';
       return;
     }
     if (!root.EUPlusSyncUI || !root.EUPlusCourseClient || !root.EUPlusFrontStagingBridge) return;

@@ -15,6 +15,7 @@ function loadUi() {
   const { window } = dom;
   window.confirm = () => true;
   window.scrollTo = () => {};
+  window.HTMLElement.prototype.scrollIntoView = () => {};
   // The access-mode transitions are synchronous; curriculum loading is deliberately inert here.
   window.fetch = () => new Promise(() => {});
   window.eval(fs.readFileSync(path.join(ROOT, 'progress.js'), 'utf8'));
@@ -54,13 +55,13 @@ test('app permanece aberto e não aceita bloqueio executável por evento DOM', (
   emitUiAccessMode(window, { mode: 'temporary', frontId: FRONT_ID });
   assert.equal(bridge.getMode(), 'temporary');
   assert.equal(Object.keys(bridge.getLearningState().modules).length, 0, 'entrada temporária não conserva estado de conta');
-  assert.match(window.document.getElementById('save-status').textContent, /apenas nesta sessão/);
+  assert.equal(window.document.getElementById('save-status').textContent, 'Seu progresso ainda não está sendo salvo na sua conta. Se fechar ou recarregar esta página, as respostas podem se perder.');
 
   emitUiAccessMode(window, { mode: 'account', frontId: FRONT_ID, identityKey: 'A' });
   assert.equal(bridge.replaceLearningState(stateWithMarker('logout')), true);
   emitUiAccessMode(window, { mode: 'locked', frontId: FRONT_ID, expiresAt: 'expired' });
 	assert.equal(bridge.getMode(), 'temporary');
-	assert.match(window.document.getElementById('save-status').textContent, /não há salvamento em conta confirmado/);
+	assert.match(window.document.getElementById('save-status').textContent, /Seu progresso ainda não está sendo salvo na sua conta/);
 
   dom.window.close();
 });
@@ -75,6 +76,6 @@ test('logout/expiração bloqueia visualmente Book ativo e navegação direta', 
   emitUiAccessMode(window, { mode: 'locked', frontId: FRONT_ID, expiresAt: 'expired' });
 	const main = window.document.getElementById('app');
 	assert.doesNotMatch(main.textContent, /Confirme seu e-mail para acessar/);
-	assert.match(window.document.getElementById('save-status').textContent, /não há salvamento em conta confirmado/);
+	assert.match(window.document.getElementById('save-status').textContent, /Seu progresso ainda não está sendo salvo na sua conta/);
   dom.window.close();
 });

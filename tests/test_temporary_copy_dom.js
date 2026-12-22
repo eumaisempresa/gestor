@@ -23,10 +23,9 @@ function loadApp() {
 
 test('strings públicas descrevem modo temporário, perda potencial e PDF sem prometer conta', () => {
   assert.match(indexSource, /modo temporário/i);
-  assert.match(indexSource, /recarregar ou fechar a página pode fazer .* se perderem/i);
+  assert.match(indexSource, /respostas e andamento podem ser perdidos ao recarregar ou fechar a página/i);
   assert.match(indexSource, /imprimir ou salvar .*PDF/i);
-  assert.match(appSource, /Esta versão não confirma salvamento em conta/);
-  assert.match(appSource, /recarregar ou fechar a página pode fazer os dados se perderem/);
+  assert.match(appSource, /Seu progresso ainda não está sendo salvo na sua conta\. Se fechar ou recarregar esta página, as respostas podem se perder\./);
   assert.doesNotMatch(appSource, /com conta e consentimento, (?:é|podem ser) salva/);
   assert.match(indexSource, /app\.js\?v=20261222-temporary-copy/);
 });
@@ -35,8 +34,7 @@ test('modo temporário começa sem dados e um novo DOM após reload não recuper
   const first = loadApp();
   const firstBridge = first.window.EUPlusFrontStagingBridge;
   assert.equal(firstBridge.getMode(), 'temporary');
-  assert.match(first.window.document.getElementById('save-status').textContent, /modo temporário/i);
-  assert.match(first.window.document.getElementById('save-status').textContent, /recarregar ou fechar/i);
+  assert.equal(first.window.document.getElementById('save-status').textContent, 'Seu progresso ainda não está sendo salvo na sua conta. Se fechar ou recarregar esta página, as respostas podem se perder.');
   assert.equal(firstBridge.replaceLearningState({
     modules: {},
     books: { 'curso-01': { '1': 'rascunho temporário' } },

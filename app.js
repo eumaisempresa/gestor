@@ -23,7 +23,7 @@
       // A chave histórica local não é associada a uma identidade verificada: não ler nem gravar nela.
       saveStatus.textContent = message || 'Andamento atualizado neste navegador; aguardando confirmação da conta.';
     } else {
-      saveStatus.textContent = accessMode === 'temporary' ? 'Conteúdo aberto. Nesta versão, o andamento, as respostas e os Books ficam somente na memória desta página: não são gravados em localStorage, não sincronizam com servidor e podem desaparecer ao recarregar ou fechar. Também não acompanham troca de navegador, perfil, dispositivo ou navegação privada. Use “Baixar cópia” quando disponível ou imprima/salve em PDF antes de sair.' : 'Valide seu e-mail para acessar a trilha.';
+      saveStatus.textContent = accessMode === 'temporary' ? 'Seu progresso ainda não está sendo salvo na sua conta. Se fechar ou recarregar esta página, as respostas podem se perder.' : 'Valide seu e-mail para acessar a trilha.';
     }
     dispatchLearningChange('persist');
   }
@@ -911,7 +911,7 @@
   function updateAccountControls() {
     exportButton.hidden = accessMode !== 'account';
     clearButton.hidden = accessMode !== 'account';
-    saveStatus.textContent = accessMode === 'account' ? 'Cadastro ativo somente quando a sincronização for confirmada pelo serviço.' : 'Conteúdo aberto. Nesta versão, o andamento, as respostas e os Books ficam somente na memória desta página: não são gravados em localStorage, não sincronizam com servidor e podem desaparecer ao recarregar ou fechar. Também não acompanham troca de navegador, perfil, dispositivo ou navegação privada. Use “Baixar cópia” quando disponível ou imprima/salve em PDF antes de sair.';
+    saveStatus.textContent = accessMode === 'account' ? 'Cadastro ativo somente quando a sincronização for confirmada pelo serviço.' : 'Seu progresso ainda não está sendo salvo na sua conta. Se fechar ou recarregar esta página, as respostas podem se perder.';
   }
   exportButton.addEventListener('click', () => {
     const blob = new Blob([JSON.stringify({ exportedAt: new Date().toISOString(), app: 'EU+ Gestor', state: getLearningState() }, null, 2)], { type: 'application/json;charset=utf-8' });
@@ -942,7 +942,7 @@
     document.querySelectorAll('.print-value-source').forEach((field) => field.classList.remove('print-value-source'));
   });
   window.addEventListener('hashchange', () => {
-    if (saveStatus.textContent.includes('Teste aprovado')) saveStatus.textContent = accessMode === 'account' ? 'Seu andamento está associado à sua conta.' : 'Conteúdo aberto. Nesta versão, o andamento, as respostas e os Books ficam somente na memória desta página: não são gravados em localStorage, não sincronizam com servidor e podem desaparecer ao recarregar ou fechar. Também não acompanham troca de navegador, perfil, dispositivo ou navegação privada. Use “Baixar cópia” quando disponível ou imprima/salve em PDF antes de sair.';
+    if (saveStatus.textContent.includes('Teste aprovado')) saveStatus.textContent = accessMode === 'account' ? 'Seu andamento está associado à sua conta.' : 'Seu progresso ainda não está sendo salvo na sua conta. Se fechar ou recarregar esta página, as respostas podem se perder.';
     render();
   });
   let curriculumLoading = false;
@@ -1018,7 +1018,7 @@
     // a previously visible Book (or any other learning screen) in the main area.
     render();
     if (accessMode === 'account' && detail.isNewAccount === true) saveStatus.textContent = 'Andamento local pronto; confirmação do salvamento em conta pendente.';
-    if (accessMode === 'temporary') saveStatus.textContent = 'Conteúdo aberto. Nesta versão, o andamento, as respostas e os Books ficam somente na memória desta página: não são gravados em localStorage, não sincronizam com servidor e podem desaparecer ao recarregar ou fechar. Também não acompanham troca de navegador, perfil, dispositivo ou navegação privada. Use “Baixar cópia” quando disponível ou imprima/salve em PDF antes de sair.';
+    if (accessMode === 'temporary') saveStatus.textContent = 'Seu progresso ainda não está sendo salvo na sua conta. Se fechar ou recarregar esta página, as respostas podem se perder.';
     loadCurriculum();
   });
   updateAccountControls();
