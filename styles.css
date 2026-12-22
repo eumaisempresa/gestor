@@ -97,3 +97,9 @@
 .public-course-hours{grid-column:3;grid-row:1;color:var(--muted);font-size:.78rem;white-space:nowrap}
 .public-course-access{margin:1rem 0 0;padding:.85rem 1rem;border-left:4px solid var(--gold);border-radius:0 9px 9px 0;background:#f4ecd8;color:#20364a;font-size:.9rem;line-height:1.55}
 @media(max-width:760px){.public-course-list{grid-template-columns:1fr}.public-course-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.public-course-stats span{text-align:center}.public-course-list li{min-height:54px}}
+/* Mobile: mantém a navegação do cabeçalho dentro da largura disponível. */
+@media (max-width: 600px) {
+  .topbar { height: auto; min-height: 76px; padding-top: .75rem; padding-bottom: .75rem; flex-wrap: wrap; }
+  .main-nav { flex: 1 1 100%; max-width: 100%; justify-content: flex-end; flex-wrap: wrap; gap: .25rem; }
+  .main-nav a { padding: .4rem .55rem; font-size: .82rem; }
+}
