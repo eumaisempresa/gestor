@@ -212,7 +212,7 @@
     const finishedCourses = courses.filter((course) => courseProgress(course).complete).length;
     const stat = el('aside', 'hero-stat');
     stat.setAttribute('aria-label', 'Resumo da jornada');
-    stat.append(el('strong', '', '10'), el('span', '', 'cursos para desenvolver direção, execução e resultados no papel gerencial'), el('small', '', `${finishedCourses} de 10 cursos com requisitos do certificado concluídos · ${totalPassed} de ${totalModules} testes aprovados`));
+    stat.append(el('strong', '', '10'), el('span', '', 'cursos para desenvolver direção, execução e resultados no papel gerencial'), el('small', '', `${finishedCourses} de 10 cursos com avaliação final aprovada · ${totalPassed} de ${totalModules} testes formativos`));
     inner.append(heroCopy, stat);
     hero.appendChild(inner);
     page.appendChild(hero);
@@ -222,7 +222,7 @@
     const totalText = el('strong', '', `${totalPassed} de ${totalModules} testes de módulo aprovados`);
     const percent = totalModules ? Math.round((totalPassed / totalModules) * 100) : 0;
     overviewTop.append(totalText, el('span', '', `${percent}% da trilha`));
-    summary.append(overviewTop, progressBar(percent, 'Progresso total dos testes de módulo'), el('p', 'progress-label', 'Cada curso inclui uma mini-prova aplicada. A emissão de certificados está bloqueada até que o serviço de validação seja ativado e testado.'));
+    summary.append(overviewTop, progressBar(percent, 'Progresso total dos testes formativos'), el('p', 'progress-label', 'Testes, Book e atividades apoiam a aprendizagem, mas não são exigências do certificado. A emissão permanece indisponível enquanto o serviço de validação estiver desligado.'));
     page.appendChild(summary);
 
     const content = el('div', 'content-wrap');
@@ -237,7 +237,7 @@
       card.append(top, el('h3', '', course.title), el('p', '', course.summary), el('p', 'course-workload', `Dedicação estimada: ${workloadLabel(course.workload)}`));
       const mini = el('div', 'progress-mini');
       const profileStatus = progress.profileToolsTotal ? ` · ${progress.profileTools}/${progress.profileToolsTotal} perfil` : '';
-      const activityStatus = progress.complete ? 'Atividades concluídas. O certificado ainda não está disponível para emissão.' : `${progress.books}/7 atividades do Book${profileStatus} · mini-prova ${progress.assessment ? 'concluída' : 'pendente'}`;
+      const activityStatus = progress.complete ? 'Avaliação final aprovada. Emissão indisponível nesta versão.' : `Avaliação final ${progress.assessmentScore}% · mínimo 70%${profileStatus ? ` · ${profileStatus.slice(3)}` : ''}`;
       mini.append(progressBar(Math.round(progress.modules / progress.total * 100), `Progresso em ${course.title}`), el('p', 'progress-label', activityStatus));
       card.append(mini, link(progress.complete ? 'Revisar curso' : 'Abrir curso →', `#curso/${course.course_id}`, 'button button-secondary'));
       grid.appendChild(card);
@@ -271,7 +271,7 @@
     const wrap = el('div', 'content-wrap narrow');
     const percent = Math.round(progress.modules / progress.total * 100);
     const summary = el('section', 'panel');
-    summary.append(el('div', 'overview-top'), progressBar(percent, `Progresso em ${course.title}`), el('p', 'progress-label', `${progress.modules} de 7 testes aprovados · ${progress.books} de 7 atividades do Book preenchidas${progress.profileToolsTotal ? ` · ${progress.profileTools} de ${progress.profileToolsTotal} autoavaliação de perfil` : ''} · mini-prova ${progress.assessment ? 'concluída' : 'pendente'}`), el('p', 'field-help', 'Estimativa calculada pelas atividades guiadas, cerca de 5 minutos por microaula e teste e 45 minutos para a mini-prova. O tempo real varia com a aplicação ao contexto de trabalho.'));
+    summary.append(el('div', 'overview-top'), progressBar(progress.assessmentScore, `Avaliação final em ${course.title}`), el('p', 'progress-label', `Avaliação final: ${progress.assessmentScore}% · mínimo 70%${progress.assessment ? ' · aprovada' : ' · pendente'} · ${progress.modules} de 7 testes formativos`), el('p', 'field-help', 'Book, quizzes, atividades e autoavaliação de perfil são apoios opcionais de aprendizagem e não condicionam o certificado. A avaliação final usa a rubrica desta tela; a emissão permanece indisponível nesta versão.'));
     wrap.appendChild(summary);
     wrap.appendChild(sectionHeading('SETE PASSOS', 'Escolha um módulo e aplique à sua gestão', 'Leia a microaula, experimente a atividade e responda ao teste. Suas anotações ficam no Book deste curso.'));
     const list = el('div', 'module-list');
@@ -428,7 +428,7 @@
     const legend = el('legend', '', module.quiz.question);
     fieldset.appendChild(legend);
     const saved = moduleState(course.course_id, module.number);
-    const pendingNotice = el('p', 'status-line pending-test-notice', 'Teste do módulo pendente. Você pode avançar sem concluí-lo; os testes dos módulos são exigidos apenas para elegibilidade ao certificado.');
+    const pendingNotice = el('p', 'status-line pending-test-notice', 'Teste formativo pendente. Você pode avançar sem concluí-lo; quizzes, Book e atividades não são exigências do certificado.');
     pendingNotice.setAttribute('role', 'note');
     pendingNotice.hidden = saved.passed === true;
     EUPlusProgress.shuffleQuizOptions(module.quiz.options).forEach(({ text, originalIndex }) => {
@@ -659,23 +659,24 @@
     panel.appendChild(rubric);
     const status = el('p', 'status-line');
     status.setAttribute('role', 'status');
-    const savedRubricComplete = course.final_assessment.rubric.every((_, index) => saved.rubric?.[String(index)] === true);
+    const rubricScore = Math.round((course.final_assessment.rubric.filter((_, index) => saved.rubric?.[String(index)] === true).length / course.final_assessment.rubric.length) * 100);
     const savedValid = saved.completed === true
       && EUPlusProgress.hasMinimumText(saved.text, EUPlusProgress.MIN_ASSESSMENT_CHARS)
       && EUPlusProgress.hasMinimumText(saved.justification, EUPlusProgress.MIN_ASSESSMENT_JUSTIFICATION_CHARS)
-      && savedRubricComplete;
-    status.textContent = savedValid ? 'Mini-prova concluída nesta trilha.' : saved.completed ? 'Suas respostas anteriores foram preservadas; complete novamente os mínimos de texto e a rubrica para validar a conclusão.' : 'Para concluir, escreva a entrega e a justificativa com os mínimos indicados e marque os critérios que atende.';
+      && rubricScore >= 70;
+    status.textContent = savedValid ? `Avaliação final: ${rubricScore}% (aprovada; mínimo 70%).` : saved.completed ? `Suas respostas anteriores foram preservadas; pontuação atual ${rubricScore}%. Alcance pelo menos 70% e mantenha os mínimos de texto.` : `Pontuação atual: ${rubricScore}%. Para aprovação, alcance pelo menos 70% na rubrica e mantenha os mínimos de texto.`;
     const finish = actionButton(savedValid ? 'Atualizar conclusão' : 'Concluir mini-prova', 'button button-primary', () => {
       const text = panel.querySelector(`#assessment-${course.course_id}`).value.trim();
       const justification = panel.querySelector(`#assessment-justification-${course.course_id}`).value.trim();
       const checks = Array.from(rubric.querySelectorAll('input[type="checkbox"]'));
       if (!EUPlusProgress.hasMinimumText(text, EUPlusProgress.MIN_ASSESSMENT_CHARS)) { status.textContent = `A entrega precisa ter pelo menos ${EUPlusProgress.MIN_ASSESSMENT_CHARS} caracteres.`; panel.querySelector(`#assessment-${course.course_id}`).focus(); return; }
       if (!EUPlusProgress.hasMinimumText(justification, EUPlusProgress.MIN_ASSESSMENT_JUSTIFICATION_CHARS)) { status.textContent = `A justificativa precisa ter pelo menos ${EUPlusProgress.MIN_ASSESSMENT_JUSTIFICATION_CHARS} caracteres.`; panel.querySelector(`#assessment-justification-${course.course_id}`).focus(); return; }
-      if (checks.some((input) => !input.checked)) { status.textContent = 'Revise os critérios e marque os que sua entrega atende antes de concluir.'; return; }
+      const score = Math.round((checks.filter((input) => input.checked).length / checks.length) * 100);
+      if (score < 70) { status.textContent = `Pontuação ${score}%. Marque critérios suficientes para alcançar pelo menos 70%.`; return; }
       const assessment = ensureObject(state, 'assessments');
       assessment[course.course_id] = { ...assessment[course.course_id], text, justification, completed: true };
       persist('Mini-prova concluída e salva neste navegador.');
-      status.textContent = 'Mini-prova concluída. Para liberar o certificado, aprove os sete testes, preencha as atividades do Book e conclua as autoavaliações previstas.';
+      status.textContent = `Avaliação final concluída com ${score}%. O certificado permanece indisponível enquanto a integração estiver desligada.`;
       renderAssessment(course);
     });
     panel.append(status, finish);
@@ -704,12 +705,10 @@
     const wrap = el('div', 'certificate-wrap');
     const progress = courseProgress(course);
     const heading = el('div', 'no-print');
-    heading.append(el('p', 'eyebrow', 'EU+ GESTOR · RECONHECIMENTO'), el('h1', '', 'Certificado de conclusão'), el('p', '', `Para liberar o certificado de ${course.title}, aprove os sete testes, preencha as sete atividades do Book, conclua as autoavaliações previstas e a mini-prova aplicada.`));
+    heading.append(el('p', 'eyebrow', 'EU+ GESTOR · RECONHECIMENTO'), el('h1', '', 'Certificado de conclusão'), el('p', '', `Para solicitar o certificado de ${course.title}, alcance pelo menos 70% na avaliação final. Book, quizzes, atividades e autoavaliação de perfil são opcionais.`));
     const req = el('section', 'panel');
-    req.append(el('h2', '', 'Requisitos'), el('p', '', `${progress.modules} de 7 testes de módulo aprovados.`), el('p', '', `${progress.books} de 7 atividades do Book preenchidas.`));
-    if (progress.profileToolsTotal) req.append(el('p', '', `${progress.profileTools} de ${progress.profileToolsTotal} autoavaliação de perfil concluída.`));
-    req.append(el('p', '', `Mini-prova aplicada: ${progress.assessment ? 'concluída' : 'pendente'}.`));
-    const status = el('p', progress.complete ? 'feedback' : 'feedback error', progress.complete ? 'Atividades concluídas. O certificado ainda não está disponível para emissão.' : 'Continue pelo curso: aprove os sete testes, preencha as sete atividades do Book, conclua as autoavaliações previstas e finalize a mini-prova aplicada.');
+    req.append(el('h2', '', 'Requisito'), el('p', '', `Avaliação final: ${progress.assessmentScore}% · mínimo 70%.`), el('p', '', 'Book, quizzes, atividades e autoavaliação de perfil não são exigências.'));
+    const status = el('p', progress.complete ? 'feedback' : 'feedback error', progress.complete ? 'Avaliação final aprovada. A emissão, impressão e exportação permanecem indisponíveis enquanto a integração de validação estiver desligada.' : 'Conclua a avaliação final e alcance pelo menos 70% na rubrica. A emissão permanece indisponível enquanto a integração estiver desligada.');
     req.appendChild(status);
     wrap.append(heading, req);
     if (progress.complete) {
@@ -763,7 +762,7 @@
           el('p', '', 'concluiu a jornada de aprendizagem do curso'),
           el('p', 'certificate-course', course.title),
           el('p', 'certificate-workload', `Carga horária estimada: ${workloadLabel(course.workload)}`),
-          el('p', 'certificate-note', 'Concluiu os sete módulos, testes formativos, atividades de Book e a mini-prova aplicada à gestão.'),
+          el('p', 'certificate-note', 'Alcançou o mínimo de 70% na avaliação final da trilha.'),
           el('p', 'certificate-date', `Data de conclusão registrada: ${completedDate}`),
           signatures,
           verification,
@@ -778,13 +777,15 @@
       consent.checked = false;
       const consentText = el('span', '', 'Li e concordo com o registro permanente do meu nome completo impresso, curso, data, código de verificação e status, e autorizo a emissão quando o serviço de validação estiver ativo.');
       consentLabel.append(consent, consentText);
-      const show = actionButton('Emitir certificado', 'button button-primary', () => {
+      const show = actionButton('Emissão indisponível nesta versão', 'button button-secondary', () => {
         const name = input.value.trim();
         if (name.length < 3 || name.split(/\s+/).filter(Boolean).length < 2) { certStatus.textContent = 'Informe o nome completo para solicitar o certificado.'; input.focus(); return; }
         if (!consent.checked) { certStatus.textContent = 'Marque o consentimento explícito antes de emitir, imprimir ou exportar.'; return; }
         certStatus.textContent = 'Emissão bloqueada: o serviço de validação precisa ser ativado antes de gerar, imprimir ou exportar um certificado.';
         paper.classList.add('hidden'); learning.classList.add('hidden'); print.classList.add('hidden');
       });
+      show.disabled = true;
+      certStatus.textContent = 'A emissão depende de cadastro autenticado e do serviço de validação; ambos ainda estão indisponíveis nesta versão.';
       input.addEventListener('input', () => {
         paper.classList.add('hidden');
         learning.classList.add('hidden');
@@ -793,7 +794,7 @@
         certStatus.textContent = '';
         persist();
       });
-      form.append(label, input, el('p', 'field-help', 'O cadastro é necessário para solicitar certificado, mas a emissão está bloqueada até o serviço de validação ser ativado.'), consentLabel, el('div', 'actions-row no-print'));
+      form.append(label, input, el('p', 'field-help', 'O cadastro autenticado, o consentimento de emissão e o serviço de validação são necessários; a emissão permanece indisponível nesta versão.'), consentLabel, el('div', 'actions-row no-print'));
       form.querySelector('.actions-row').append(show, print);
       form.appendChild(certStatus);
       const preparedInvitation = contributionInvitation();

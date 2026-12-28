@@ -19,8 +19,13 @@
     document: document
   }) : null;
 
-  function maskPublicName(value) {
-    return String(value || '').trim().split(/\s+/).filter(Boolean).map(function (part) { return part.slice(0, 1) + '***'; }).join(' ');
+  function validFirstName(value) {
+    return typeof value === 'string' && /^[\p{L}][\p{L}'’-]{0,79}$/u.test(value.trim());
+  }
+  function validIsoDate(value) {
+    if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
+    var date = new Date(value + 'T00:00:00Z');
+    return !Number.isNaN(date.getTime()) && date.toISOString().slice(0, 10) === value;
   }
 
   var querySerial = new URLSearchParams(window.location.search).get('serial');
@@ -31,11 +36,8 @@
     var heading = document.createElement('h2');
     var details = document.createElement('dl');
     var pairs = [
-      ['Nome (mascarado)', maskPublicName(certificate.firstName || certificate.name || certificate.printedName)],
-      ['Frente', certificate.frontId],
-      ['Curso', certificate.courseName],
-      ['Data de conclusão', certificate.completedAt],
-      ['Código', certificate.serial]
+      ['Primeiro nome', certificate.firstName],
+      ['Data de conclusão', certificate.date]
     ];
     heading.textContent = 'Registro ativo encontrado';
     pairs.forEach(function (pair) {
@@ -76,7 +78,7 @@
     status.textContent = 'Consultando o registro…';
     try {
       var response = await transport.request('mfValidateCourseCertificate', { serial: serial });
-      if (!response || response.valid !== true) {
+      if (!response || response.valid !== true || !validFirstName(response.firstName) || !validIsoDate(response.date)) {
         status.textContent = 'Nenhum registro ativo corresponde a esse código. Confira os caracteres e tente novamente.';
         return;
       }

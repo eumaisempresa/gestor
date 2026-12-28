@@ -31,6 +31,17 @@ function fullState(courseId = 'curso-01') {
   };
 }
 
+function assessmentState(courseId = 'curso-01', checked = 3) {
+  return {
+    assessments: { [courseId]: {
+      completed: true,
+      text: 'Entrega aplicada: ' + 'x'.repeat(160),
+      justification: 'Justificativa: ' + 'y'.repeat(90),
+      rubric: Object.fromEntries(Array.from({ length: 3 }, (_, i) => [String(i), i < checked])),
+    } },
+  };
+}
+
 test('mínimos de texto contam caracteres após remover espaços externos', () => {
   assert.equal(MIN_BOOK_CHARS, 80);
   assert.equal(MIN_ASSESSMENT_CHARS, 150);
@@ -40,19 +51,20 @@ test('mínimos de texto contam caracteres após remover espaços externos', () =
   assert.equal(hasMinimumText('   ', 1), false);
 });
 
-test('certificado só é liberado após 7 testes, 7 Books válidos, mini-prova escrita e rubrica completa', () => {
+test('certificado é elegível com avaliação final aprovada, sem exigir testes ou Books', () => {
   const result = courseProgress(course, fullState());
-  assert.deepEqual(result, { modules: 7, books: 7, total: 7, assessment: true, profileTools: 0, profileToolsTotal: 0, complete: true });
+  assert.deepEqual(result, { modules: 7, books: 7, total: 7, assessment: true, assessmentScore: 100, profileTools: 0, profileToolsTotal: 0, complete: true });
+  assert.equal(courseProgress(course, assessmentState()).complete, true);
 });
 
-test('autoavaliação de perfil pendente impede o certificado do curso de liderança', () => {
+test('autoavaliação de perfil é opcional para o certificado do curso de liderança', () => {
   const leadershipCourse = {
     course_id: 'curso-06',
     modules: Array.from({ length: 7 }, (_, i) => ({ number: i + 1, ...(i === 0 ? { leadership_profile_tool: { questions: [] } } : {}) })),
     final_assessment: course.final_assessment,
   };
   const state = fullState('curso-06');
-  assert.equal(courseProgress(leadershipCourse, state).complete, false);
+  assert.equal(courseProgress(leadershipCourse, state).complete, true);
   state.modules['curso-06']['1'].profile_complete = true;
   const result = courseProgress(leadershipCourse, state);
   assert.equal(result.profileTools, 1);
@@ -60,21 +72,21 @@ test('autoavaliação de perfil pendente impede o certificado do curso de lidera
   assert.equal(result.complete, true);
 });
 
-test('um teste pendente impede a conclusão', () => {
+test('um teste pendente não impede a conclusão da avaliação final', () => {
   const state = fullState();
   state.modules['curso-01']['7'].passed = false;
-  assert.equal(courseProgress(course, state).complete, false);
+  assert.equal(courseProgress(course, state).complete, true);
 });
 
-test('Book abaixo de 80 caracteres preserva o texto, mas não conta como concluído', () => {
+test('Book abaixo de 80 caracteres preserva o texto, mas não impede a conclusão', () => {
   const state = fullState();
   state.books['curso-01']['4'] = 'Resposta antiga preservada';
   const result = courseProgress(course, state);
   assert.equal(result.books, 6);
-  assert.equal(result.complete, false);
+  assert.equal(result.complete, true);
 });
 
-test('mini-prova incompleta, resposta curta ou rubrica incompleta impede a conclusão', () => {
+test('avaliação final incompleta, texto curto ou abaixo de 70% impede a conclusão', () => {
   const state = fullState();
   state.assessments['curso-01'].completed = false;
   assert.equal(courseProgress(course, state).complete, false);
@@ -89,6 +101,12 @@ test('mini-prova incompleta, resposta curta ou rubrica incompleta impede a concl
   assert.equal(courseProgress(course, state).complete, false);
 });
 
+test('pontuação final abaixo de 70% não libera o certificado', () => {
+  const result = courseProgress(course, assessmentState('curso-01', 2));
+  assert.equal(result.assessmentScore, 67);
+  assert.equal(result.complete, false);
+});
+
 test('embaralhar opções mantém texto e índice canônico associados', () => {
   const options = ['distrator A', 'resposta correta', 'distrator B', 'distrator C'];
   const answerIndex = 1;
@@ -99,13 +117,13 @@ test('embaralhar opções mantém texto e índice canônico associados', () => {
   assert.equal(shuffled.find((option) => option.originalIndex === answerIndex).text, options[answerIndex]);
 });
 
-test('Continuar aponta para o próximo módulo pendente, mini-prova ou volume final', () => {
+test('Continuar aponta para a avaliação final pendente ou volume final', () => {
   assert.equal(nextPendingStep([course], {}), null);
   const state = {
     modules: { 'curso-01': { '1': { passed: true } } },
     books: { 'curso-01': { '1': 'x'.repeat(80) } },
   };
-  assert.deepEqual(nextPendingStep([course], state), { href: '#curso/curso-01/modulo/2', title: 'Curso para teste · módulo 2 (teste)' });
+  assert.deepEqual(nextPendingStep([course], state), { href: '#prova/curso-01', title: 'Curso para teste · avaliação final (0% · mínimo 70%)' });
   state.modules['curso-01'] = Object.fromEntries(Array.from({ length: 7 }, (_, i) => [String(i + 1), { passed: true }]));
   state.books['curso-01'] = Object.fromEntries(Array.from({ length: 7 }, (_, i) => [String(i + 1), 'x'.repeat(80)]));
   assert.equal(nextPendingStep([course], state).href, '#prova/curso-01');

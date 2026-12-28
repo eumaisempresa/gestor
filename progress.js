@@ -37,10 +37,13 @@
     const savedAssessment = state.assessments?.[courseId] || {};
     const criteria = Array.isArray(course.final_assessment?.rubric) ? course.final_assessment.rubric : [];
     const rubricComplete = criteria.length > 0 && criteria.every((_, index) => savedAssessment.rubric?.[String(index)] === true);
+    const rubricScore = criteria.length
+      ? Math.round((criteria.filter((_, index) => savedAssessment.rubric?.[String(index)] === true).length / criteria.length) * 100)
+      : 0;
     const assessment = savedAssessment.completed === true
       && hasMinimumText(savedAssessment.text, MIN_ASSESSMENT_CHARS)
       && hasMinimumText(savedAssessment.justification, MIN_ASSESSMENT_JUSTIFICATION_CHARS)
-      && rubricComplete;
+      && rubricScore >= 70;
     const profileToolModules = modules.filter((module) => module.leadership_profile_tool);
     const profileToolsTotal = profileToolModules.length;
     const profileTools = profileToolModules.filter((module) => state.modules?.[courseId]?.[String(module.number)]?.profile_complete === true).length;
@@ -50,9 +53,10 @@
       books: completedBooks,
       total: modules.length,
       assessment,
+      assessmentScore: rubricScore,
       profileTools,
       profileToolsTotal,
-      complete: modules.length > 0 && passedModules === modules.length && completedBooks === modules.length && profileTools === profileToolsTotal && assessment,
+      complete: modules.length > 0 && assessment,
     };
   }
 
@@ -68,16 +72,7 @@
     for (const course of Array.isArray(courses) ? courses : []) {
       const progress = courseProgress(course, state);
       if (progress.complete) continue;
-      for (const module of Array.isArray(course.modules) ? course.modules : []) {
-        const savedModule = state.modules?.[course.course_id]?.[String(module.number)] || {};
-        const bookComplete = hasMinimumText(state.books?.[course.course_id]?.[String(module.number)], MIN_BOOK_CHARS);
-        const profileComplete = !module.leadership_profile_tool || savedModule.profile_complete === true;
-        if (savedModule.passed !== true || !bookComplete || !profileComplete) {
-          const pending = savedModule.passed !== true ? 'teste' : !bookComplete ? 'Book' : 'autoavaliação';
-          return { href: `#curso/${course.course_id}/modulo/${module.number}`, title: `${course.title} · módulo ${module.number} (${pending})` };
-        }
-      }
-      return { href: `#prova/${course.course_id}`, title: `${course.title} · mini-prova` };
+      return { href: `#prova/${course.course_id}`, title: `${course.title} · avaliação final (${progress.assessmentScore}% · mínimo 70%)` };
     }
     return { href: '#volume', title: 'volume final da trilha' };
   }
