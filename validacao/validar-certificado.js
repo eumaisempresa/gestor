@@ -14,78 +14,91 @@
     enabled: true,
     bridgeUrl: bridgeUrl,
     bridgeOrigin: bridgeOrigin,
-    timeoutMs: 12000,
+    timeoutMs: 15000,
     window: window,
     document: document
   }) : null;
 
-  function validFirstName(value) {
-    return typeof value === 'string' && /^[\p{L}][\p{L}'’-]{0,79}$/u.test(value.trim());
+  function isObject(value) {
+    return value !== null && typeof value === 'object' && !Array.isArray(value);
+  }
+  function hasExactKeys(value, expected) {
+    var actual = Object.keys(value).sort();
+    return actual.length === expected.length && actual.every(function (key, index) {
+      return key === expected[index];
+    });
   }
   function validIsoDate(value) {
     if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
-    var date = new Date(value + 'T00:00:00Z');
-    return !Number.isNaN(date.getTime()) && date.toISOString().slice(0, 10) === value;
+    var parts = value.split('-').map(Number);
+    var date = new Date(Date.UTC(parts[0], parts[1] - 1, parts[2]));
+    return date.getUTCFullYear() === parts[0] &&
+      date.getUTCMonth() === parts[1] - 1 &&
+      date.getUTCDate() === parts[2];
   }
-
-  var querySerial = new URLSearchParams(window.location.search).get('serial');
-  if (querySerial) serialInput.value = querySerial.trim();
-
+  function parsePublicResponse(raw) {
+    if (!isObject(raw) || typeof raw.valid !== 'boolean') return null;
+    if (raw.valid === false) return hasExactKeys(raw, ['valid']) ? { valid: false } : null;
+    if (!hasExactKeys(raw, ['date', 'firstName', 'valid'])) return null;
+    if (typeof raw.firstName !== 'string' || raw.firstName.trim() !== raw.firstName ||
+        !/^[\p{L}][\p{L}'’-]{0,79}$/u.test(raw.firstName) || !validIsoDate(raw.date)) return null;
+    return { valid: true, firstName: raw.firstName, date: raw.date };
+  }
+  function clearResult() {
+    resultBox.replaceChildren();
+    resultBox.hidden = true;
+  }
   function showResult(certificate) {
     resultBox.replaceChildren();
     var heading = document.createElement('h2');
     var details = document.createElement('dl');
-    var pairs = [
-      ['Primeiro nome', certificate.firstName],
-      ['Data de conclusão', certificate.date]
-    ];
     heading.textContent = 'Registro ativo encontrado';
-    pairs.forEach(function (pair) {
+    [['Primeiro nome', certificate.firstName], ['Data de conclusão', certificate.date]].forEach(function (pair) {
       var term = document.createElement('dt');
       var value = document.createElement('dd');
       term.textContent = pair[0];
-      value.textContent = String(pair[1] || '');
+      value.textContent = pair[1];
       details.append(term, value);
     });
     var explanation = document.createElement('p');
     explanation.className = 'notice';
-    explanation.textContent = 'O código corresponde a um registro interno de conclusão mantido pelas Trilhas EU+. Esta confirmação não equivale a diploma oficial ou credencial oficial.';
+    explanation.textContent = 'A consulta confirmou somente o primeiro nome e a data autorizados para exibição pública. Isso não constitui diploma ou credencial oficial.';
     resultBox.append(heading, details, explanation);
     resultBox.hidden = false;
   }
 
-  if (!ready) {
+  if (!ready || !transport || !transport.enabled) {
     button.disabled = true;
-    status.textContent = 'A consulta pública permanece publicada, mas está sem conexão à ponte multifrente. Nenhuma consulta foi enviada.';
+    status.textContent = 'A consulta pública está temporariamente indisponível. Nenhum dado identificável será exibido sem autorização pública separada.';
   } else {
-    status.textContent = 'Informe o código e consulte o registro público.';
+    status.textContent = 'Informe o código para consultar o registro público.';
   }
 
   form.addEventListener('submit', async function (event) {
     event.preventDefault();
+    clearResult();
     if (!transport || !transport.enabled) {
-      status.textContent = 'A ponte segura ainda não está configurada; a consulta não foi enviada.';
+      status.textContent = 'A consulta pública está temporariamente indisponível.';
       return;
     }
-    var serial = serialInput.value.trim().toUpperCase();
-    if (!/^EU-[A-Z0-9]{2,8}-[A-F0-9]{32}$/.test(serial)) {
-      resultBox.hidden = true;
-      status.textContent = 'O código deve ter o formato EU-XXX seguido de 32 caracteres hexadecimais.';
+    var serial = String(serialInput.value || '').trim().toUpperCase();
+    if (!/^[A-Z0-9-]{12,80}$/.test(serial)) {
+      status.textContent = 'Confira o código impresso no certificado e tente novamente.';
+      serialInput.focus();
       return;
     }
     button.disabled = true;
-    resultBox.hidden = true;
     status.textContent = 'Consultando o registro…';
     try {
-      var response = await transport.request('mfValidateCourseCertificate', { serial: serial });
-      if (!response || response.valid !== true || !validFirstName(response.firstName) || !validIsoDate(response.date)) {
-        status.textContent = 'Nenhum registro ativo corresponde a esse código. Confira os caracteres e tente novamente.';
+      var certificate = parsePublicResponse(await transport.request('mfValidateCourseCertificate', { serial: serial }));
+      if (!certificate || certificate.valid !== true) {
+        status.textContent = 'Nenhum registro público autorizado corresponde a esse código.';
         return;
       }
-      showResult(response);
+      showResult(certificate);
       status.textContent = 'Consulta concluída.';
     } catch (error) {
-      status.textContent = 'Não foi possível consultar agora: ' + String(error && error.message || error).slice(0, 300);
+      status.textContent = 'Não foi possível concluir a consulta agora. Tente novamente mais tarde.';
     } finally {
       button.disabled = false;
     }
