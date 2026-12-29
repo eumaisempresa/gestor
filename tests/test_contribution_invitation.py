@@ -20,14 +20,19 @@ class ContributionInvitationTests(unittest.TestCase):
         self.assertEqual(1, self.app.count(OFFICIAL))
 
     def test_invitation_is_shown_after_a_passed_mini_exam(self):
-        self.assertIn('if (courseProgress(course).assessment)', self.app)
-        self.assertIn('panel.appendChild(invitation)', self.app)
+        self.assertIn('if (savedValid)', self.app)
+        self.assertIn('contributionInvitation()', self.app)
 
     def test_prepared_certificate_includes_printable_learning_record_and_actions(self):
         self.assertIn('certificate-learning', self.app)
-        self.assertIn('learning.appendChild(preparedInvitation)', self.app)
-        self.assertIn("preparedInvitation.classList.remove('no-print')", self.app)
-        self.assertIn("preparedInvitation.classList.remove('hidden')", self.app)
+        self.assertIn("const learning = el('section', 'certificate-learning print-document hidden')", self.app)
+        self.assertIn("const allowedIssueKeys = new Set(['issued', 'replayed', 'printedName', 'verificationCode', 'issuedAt', 'displayRevocationToken', 'operationalLink'])", self.app)
+        self.assertIn("issued.issued !== true", self.app)
+        self.assertIn("issued.replayed !== undefined && typeof issued.replayed !== 'boolean'", self.app)
+        self.assertIn("issued.operationalLink !== undefined && typeof issued.operationalLink !== 'string'", self.app)
+        self.assertIn("typeof displayToken === 'string' && (!displayToken.trim() || /^[a-f0-9]{64}$/i.test(displayToken.trim()))", self.app)
+        self.assertIn("issued.verificationCode", self.app)
+        self.assertNotIn('preparedInvitation', self.app)
         self.assertIn('.certificate-learning .contribution-actions .button{display:inline-flex!important}', self.css)
         self.assertIn('break-before:page', self.css)
 

@@ -40,7 +40,8 @@ test('convidado, sessão não registrada e consentimento ausente permanecem bloq
 
 test('emissão habilitada envia somente identidade, curso e consentimento, sem progresso ou nota', () => {
   assert.match(source, /settings\.certificateEnabled !== true/);
-  assert.match(source, /Object\.assign\(coursePayload\(courseId\), \{ printedName: fullName, certificateConsent: true \}\)/);
+  assert.match(source, /Object\.assign\(coursePayload\(courseId\), \{ printedName: fullName \}\)/);
+  assert.doesNotMatch(source, /printedName: fullName, certificateConsent/);
   assert.doesNotMatch(source, /saveCourseProgress\(courseId, clean\)/);
   assert.doesNotMatch(source, /progress: clean/);
   assert.doesNotMatch(source, /certificateEvidenceComplete/);
@@ -53,4 +54,60 @@ test('curso inválido, nome incompleto e consentimento explícito são precondi�
   await rejected(c.issueCourseCertificate('', 'Ana Silva', true), 'courseId');
   await rejected(c.issueCourseCertificate('curso-01', 'Ana', true), 'nome completo');
   await rejected(c.issueCourseCertificate('curso-01', 'Ana Silva', false), 'Consentimento explícito');
+});
+
+test('interface separa aceite dos termos de exibição pública e não simula persistência V23', () => {
+  const app = fs.readFileSync(path.join(ROOT, 'app.js'), 'utf8');
+  assert.match(app, /data-certificate-terms-consent/);
+  assert.match(app, /data-certificate-display-consent/);
+  assert.match(app, /opcional para exibição pública/);
+  assert.match(app, /displayRevocationToken/);
+  assert.match(app, /avaliação final oficial/);
+  assert.match(app, /issued\.issued !== true/);
+  assert.match(app, /issued\.verificationCode/);
+  assert.doesNotMatch(app, /issued\.serial/);
+  assert.match(source, /startFinalAssessment|submitFinalAssessment|setCertificateConsent|setCertificateDisplayConsent|getCourseCertificationStatus/);
+});
+
+test('recusa, falha de persistência e ausência de V23 não são convertidas em sucesso local', async () => {
+  const app = fs.readFileSync(path.join(ROOT, 'app.js'), 'utf8');
+  const disabled = client();
+  disabled.setOptIn(true);
+  await rejected(disabled.issueCourseCertificate('curso-01', 'Ana Silva', true), 'indisponível');
+  assert.match(app, /paper\.classList\.add\('hidden'\)/);
+  assert.match(app, /Nada foi emitido|nada foi emitido/);
+  assert.match(app, /submitted !== true|submitted\.submitted !== true/);
+  assert.doesNotMatch(app, /preparedInvitation/);
+  assert.match(source, /mfSetCertificateConsent|mfSetCertificateDisplayConsent|mfGetCourseCertificationStatus|mfStartFinalAssessment|mfSubmitFinalAssessment/);
+});
+
+test('consentimento público começa desmarcado, é separado e não é pré-requisito oculto de emissão', () => {
+  const app = fs.readFileSync(path.join(ROOT, 'app.js'), 'utf8');
+  assert.match(app, /consent\.checked = false/);
+  assert.match(app, /displayConsent\.checked = false/);
+  assert.match(app, /data-certificate-terms-consent/);
+  assert.match(app, /data-certificate-display-consent/);
+  assert.match(app, /if \(!consent\.checked\)/);
+  assert.doesNotMatch(app, /if \(!consent\.checked \|\| !displayConsent\.checked\)/);
+});
+
+test('elegibilidade exige cadastro autenticado e aceite explícito, sem confiar no estado local', async () => {
+  const missingAccount = client({ certificateEnabled: true });
+  missingAccount.setOptIn(true);
+  await rejected(missingAccount.issueCourseCertificate('curso-01', 'Ana Silva', true), 'Cadastro autenticado');
+  const unverified = client({ certificateEnabled: true });
+  unverified.setOptIn(true);
+  unverified.setSessionToken('session', { emailVerified: false });
+  await rejected(unverified.issueCourseCertificate('curso-01', 'Ana Silva', true), 'Cadastro autenticado');
+  const missingConsent = client({ certificateEnabled: true });
+  missingConsent.setOptIn(true);
+  missingConsent.setSessionToken('session', { emailVerified: true });
+  await rejected(missingConsent.issueCourseCertificate('curso-01', 'Ana Silva', false), 'Consentimento explícito');
+});
+
+test('resposta manipulada ou genérica da ponte não é aceita como resposta positiva', () => {
+  assert.match(source, /if \(data\.ok === true\) item\.resolve\(data\.result\)/);
+  assert.match(source, /else item\.reject\(new Error\(cleanString\(data\.error && data\.error\.message \|\| data\.error/);
+  assert.doesNotMatch(source, /item\.resolve\(data\.result \|\| \{\}/);
+  assert.doesNotMatch(source, /item\.resolve\(\{\s*success:\s*true/);
 });

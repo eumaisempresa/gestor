@@ -25,6 +25,18 @@
       normalizeLegacy: function (value) { return bridge.normalizeLegacy(value); }
     });
     var client = root.EUPlusCourseClient.createClient({ enabled: enabled, bridgeUrl: root.EUPlusMF_BRIDGE_URL, bridgeOrigin: root.EUPlusMF_BRIDGE_ORIGIN, frontId: frontId, consent: false, certificateEnabled: root.EUPlusMF_CERTIFICATE_ENABLED === true });
+    if (root.EUPlusMF_CERTIFICATE_ENABLED === true) {
+      root.EUPlusCertificateClient = {
+        hasSession: function () { return typeof client.getSessionToken === 'function' && Boolean(client.getSessionToken()); },
+        getSessionToken() { return typeof client.getSessionToken === 'function' ? client.getSessionToken() : null; },
+        setCertificateConsent: function (value) { return client.setCertificateConsent(value); },
+        setCertificateDisplayConsent: function (value) { return client.setCertificateDisplayConsent(value); },
+        getCourseCertificationStatus: function (courseId) { return client.getCourseCertificationStatus(courseId); },
+        startFinalAssessment: function (courseId) { return client.startFinalAssessment(courseId); },
+        submitFinalAssessment: function (courseId, attemptToken, fields) { return client.submitFinalAssessment(courseId, attemptToken, fields); },
+        issueCourseCertificate: function (courseId, printedName) { return client.issueCourseCertificate(courseId, printedName, true); }
+      };
+    }
     var mounted = root.EUPlusSyncUI.mount({
       root: rootNode,
       client: client,

@@ -41,6 +41,7 @@
       ? Math.round((criteria.filter((_, index) => savedAssessment.rubric?.[String(index)] === true).length / criteria.length) * 100)
       : 0;
     const assessment = savedAssessment.completed === true
+      && savedAssessment.serverSubmitted === true
       && hasMinimumText(savedAssessment.text, MIN_ASSESSMENT_CHARS)
       && hasMinimumText(savedAssessment.justification, MIN_ASSESSMENT_JUSTIFICATION_CHARS)
       && rubricScore >= 70;

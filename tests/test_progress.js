@@ -27,6 +27,7 @@ function fullState(courseId = 'curso-01') {
       text: 'Entrega aplicada: ' + 'x'.repeat(160),
       justification: 'Justificativa: ' + 'y'.repeat(90),
       rubric: { '0': true, '1': true, '2': true },
+      serverSubmitted: true,
     } },
   };
 }
@@ -38,6 +39,7 @@ function assessmentState(courseId = 'curso-01', checked = 3) {
       text: 'Entrega aplicada: ' + 'x'.repeat(160),
       justification: 'Justificativa: ' + 'y'.repeat(90),
       rubric: Object.fromEntries(Array.from({ length: 3 }, (_, i) => [String(i), i < checked])),
+      serverSubmitted: true,
     } },
   };
 }
