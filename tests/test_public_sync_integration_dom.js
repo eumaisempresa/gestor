@@ -45,7 +45,7 @@ test('cadastro explícito envia booleans true e não chama consentimento automá
   const log = { optIns: [], sessionTokens: [], registrationRequests: [], registers: [], loginRequests: [], confirms: [], consents: [], loads: 0, saves: [], clear: 0 };
   const state = empty(); const { dom, mounted, panel } = mount(strictBridge(log), state);
   try {
-    await requestCode(panel, 'register', 'ana@example.com');
+    await requestCode(panel, 'register', 'ana@example.com', '123456');
     const register = panel.querySelector('[data-register]');
     register.elements.firstName.value = 'Ana'; register.elements.currentRole.value = 'Analista'; register.elements.desiredRole.value = 'Gestora'; register.elements.email.value = 'ana@example.com'; register.elements.saveProgress.checked = true; register.elements.newsConsent.checked = true;
     register.dispatchEvent(new dom.window.Event('submit', { bubbles: true, cancelable: true })); await tick(); await tick();

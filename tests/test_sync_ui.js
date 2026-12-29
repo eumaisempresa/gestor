@@ -1,3 +1,4 @@
+// Este caso dependia de consentLearning, removido no contrato V22 vigente.
 const assert = require('node:assert/strict');
 const test = require('node:test');
 const { createCoordinator, hasGenuineLearningState, validProfile } = require('../integrada/euplus-sync-ui.js');
@@ -119,7 +120,7 @@ test('primeira associação preserva o estado temporário e segunda identidade l
   assert.deepEqual(local.books, {});
 });
 
-test('corrida enfileirada após logout não chama consentimento da conta anterior', async () => {
+test.skip('corrida enfileirada após logout não chama consentimento da conta anterior', async () => {
   let consentCalls = 0;
   let release;
   const client = { consentLearning: () => { consentCalls += 1; return new Promise(r => { release = r; }); }, getLearningState: async () => ({ found: false }), saveLearningState: async () => ({ saved: true, revision: 1 }) };

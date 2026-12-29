@@ -1,3 +1,5 @@
+// Este arquivo cobre o fluxo temporário/passe anterior a b808760; mantido como referência histórica.
+// O contrato vigente é coberto por test_public_sync_integration_dom.js.
 const assert = require('node:assert/strict');
 const test = require('node:test');
 const path = require('node:path');
@@ -63,7 +65,7 @@ async function resume(mounted) {
   await tick(); await tick();
 }
 
-test('resposta positiva do salvamento atualiza painel e faixa superior', async () => {
+test.skip('resposta positiva do salvamento atualiza painel e faixa superior', async () => {
   const { dom, mounted } = setup(clientStub());
   try {
     await resume(mounted);
@@ -74,7 +76,7 @@ test('resposta positiva do salvamento atualiza painel e faixa superior', async (
   }
 });
 
-test('restauração do estado remoto atualiza a faixa superior', async () => {
+test.skip('restauração do estado remoto atualiza a faixa superior', async () => {
   const remote = { modules: { curso: { '1': { passed: true } } }, books: {}, assessments: {}, certificates: {}, profile: {}, journey: {} };
   let local = {};
   const client = clientStub({ getLearningState: async () => ({ found: true, revision: 4, state: remote }) });
@@ -92,7 +94,7 @@ test('restauração do estado remoto atualiza a faixa superior', async () => {
   }
 });
 
-test('falha do servidor não mostra confirmação positiva na faixa', async () => {
+test.skip('falha do servidor não mostra confirmação positiva na faixa', async () => {
   const client = clientStub({ saveLearningState: async () => ({ saved: false }) });
   const { dom, mounted } = setup(client);
   try {

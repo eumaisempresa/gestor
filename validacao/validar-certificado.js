@@ -92,7 +92,7 @@
     try {
       var certificate = parsePublicResponse(await transport.request('mfValidateCourseCertificate', { serial: serial }));
       if (!certificate || certificate.valid !== true) {
-        status.textContent = 'Nenhum registro público autorizado corresponde a esse código.';
+        status.textContent = 'Nenhum registro ativo ou público autorizado corresponde a esse código.';
         return;
       }
       showResult(certificate);

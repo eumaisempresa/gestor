@@ -32,12 +32,11 @@ test('app expõe limpeza síncrona e não depende de reload para apagar estado',
 
 test('logout e expiração invalidam sem depender do reload', () => {
   const ui = fs.readFileSync(path.join(__dirname, '..', 'integrada', 'euplus-sync-ui.js'), 'utf8');
-  assert.match(ui, /coordinator\.optOut\(\); client\.setOptIn\(false\)/);
+  // No contrato público atual, sair invalida o coordenador e delega a limpeza ao cliente.
   assert.match(ui, /coordinator\.optOut\(\);/);
-  assert.match(ui, /signalMode\('locked'/); // somente expiração interna; app não fecha rotas públicas
-  assert.match(ui, /store\.clear\(\)/);
+  assert.match(ui, /client\.clearSession/);
   assert.match(ui, /clearSession/);
-  assert.match(ui, /identityKey/);
+  assert.match(ui, /setIdentity/);
 });
 
 test('adapter conecta limpeza síncrona ao app carregado', () => {

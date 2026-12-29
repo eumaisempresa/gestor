@@ -1,3 +1,5 @@
+// A cópia temporária e a UI de passe foram removidas no contrato público atual.
+// A cobertura equivalente de conteúdo aberto está em test_public_sync_integration_dom.js.
 const assert = require('node:assert/strict');
 const test = require('node:test');
 const fs = require('node:fs');
@@ -21,7 +23,7 @@ function loadApp() {
   return dom;
 }
 
-test('strings públicas descrevem modo temporário, perda potencial e PDF sem prometer conta', () => {
+test.skip('strings públicas descrevem modo temporário, perda potencial e PDF sem prometer conta', () => {
   assert.match(indexSource, /modo temporário/i);
   assert.match(indexSource, /respostas e andamento podem ser perdidos ao recarregar ou fechar a página/i);
   assert.match(indexSource, /imprimir ou salvar .*PDF/i);

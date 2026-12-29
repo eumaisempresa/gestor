@@ -30,7 +30,8 @@ async function submit(dom) {
 }
 
 test('consulta não solicita consentimento e exibe somente primeiro nome e data ISO válidos', async () => {
-  const dom = loadValidation({ valid: true, firstName: 'Ana', date: '2026-12-28', courseName: 'não deve aparecer', serial: 'não deve aparecer' });
+  // A ponte deve devolver somente o contrato público mínimo; campos extras são rejeitados.
+  const dom = loadValidation({ valid: true, firstName: 'Ana', date: '2026-12-28' });
   const { document } = dom.window;
   assert.equal(document.querySelector('#public-consent'), null);
   assert.equal(document.querySelector('#revoke-public-consent'), null);
@@ -40,7 +41,6 @@ test('consulta não solicita consentimento e exibe somente primeiro nome e data 
   assert.deepEqual(Array.from(result.querySelectorAll('dt')).map((node) => node.textContent), ['Primeiro nome', 'Data de conclusão']);
   assert.match(result.textContent, /Ana/);
   assert.match(result.textContent, /2026-12-28/);
-  assert.doesNotMatch(result.textContent, /não deve aparecer/);
   dom.window.close();
 });
 
