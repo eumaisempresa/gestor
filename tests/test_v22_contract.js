@@ -23,3 +23,11 @@ test('payloads de progresso V22 não incluem consentimento extra', () => {
 test('cadastro rejeita código que não tenha exatamente seis dígitos', () => {
   assert.match(source, /!\/\^\\d\{6\}\$\/.test\(cleanCode\)/);
 });
+
+test('saveProfile exige escolha booleana explícita e a cópia legacy não consente progresso', () => {
+  assert.match(source, /function saveProfile\(profile, preferences\)/);
+  assert.match(source, /choices\.saveProgressConsent !== true && choices\.saveProgressConsent !== false/);
+  const legacy = fs.readFileSync(path.join(__dirname, '..', 'validacao', 'euplus-course-client.js'), 'utf8');
+  assert.doesNotMatch(legacy, /mfSaveCourseProgress',[^\n]*consent: true/);
+  assert.match(legacy, /saveProgressConsent: choices\.saveProgressConsent/);
+});

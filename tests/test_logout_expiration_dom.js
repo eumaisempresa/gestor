@@ -1,170 +1,75 @@
-// Este arquivo cobre o fluxo temporário/passe anterior a b808760; mantido como referência histórica.
-// O contrato vigente é coberto por test_public_sync_integration_dom.js.
 const assert = require('node:assert/strict');
 const test = require('node:test');
+const fs = require('node:fs');
+const path = require('node:path');
 const { JSDOM } = require('jsdom');
 const ui = require('../integrada/euplus-sync-ui.js');
-const { createClient } = require('../integrada/euplus-course-client.js');
-
-const FRONT_ID = 'gestor';
-const future = new Date(Date.now() + 86400000).toISOString();
-const past = new Date(Date.now() - 86400000).toISOString();
-function clientStub(overrides = {}) {
-  let optedIn = false;
-  return {
-    isEnabled: true,
-    setOptIn: (value) => { optedIn = value; },
-    isOptedIn: () => optedIn,
-    clearSession: () => { clientStub.cleared += 1; },
-    validateCourseAccess: overrides.validateCourseAccess || (() => Promise.resolve({ valid: true, expiresAt: future })),
-    resumeAccount: () => Promise.resolve({ accountId: 'account-a', expiresAt: future }),
-    getContactMaterialsConsent: () => Promise.resolve({ consented: false }),
-    consentLearning: () => Promise.resolve(),
-    getLearningState: () => Promise.resolve({ found: false }),
-    saveLearningState: () => Promise.resolve({ saved: true, revision: 1 }),
-    ...overrides,
-  };
+const clientApi = require('../integrada/euplus-course-client.js');
+const ROOT = path.join(__dirname, '..');
+function loadApp() {
+  const dom = new JSDOM('<!doctype html><main id="app"></main><p id="save-status"></p><button id="export-backup"></button><button id="clear-data"></button>', { url: 'http://localhost/gestor/', runScripts: 'outside-only' });
+  dom.window.scrollTo = () => {}; dom.window.HTMLElement.prototype.scrollIntoView = () => {}; dom.window.fetch = () => new Promise(() => {});
+  dom.window.eval(fs.readFileSync(path.join(ROOT, 'progress.js'), 'utf8'));
+  dom.window.eval(fs.readFileSync(path.join(ROOT, 'integrada/euplus-course-progress.js'), 'utf8'));
+  dom.window.eval(fs.readFileSync(path.join(ROOT, 'app.js'), 'utf8'));
+  return dom;
 }
-clientStub.cleared = 0;
-function setup(storage, client) {
-  const dom = new JSDOM('<!doctype html><section id="root"></section>', { url: 'http://localhost/' + FRONT_ID + '/' });
-  const mounted = ui.mount({ root: dom.window.document.getElementById('root'), storage, frontId: FRONT_ID, client, title: 'EU+' });
-  return { dom, mounted };
-}
-const tick = () => new Promise((resolve) => setImmediate(resolve));
+const empty = () => ({ modules: {}, books: {}, assessments: {}, certificates: {}, profile: {}, journey: {} });
 
-test.skip('logout com cliente real desativa opt-in antes de limpar a sessão sem lançar', () => {
-  const client = createClient({ frontId: FRONT_ID, enabled: false });
-  const calls = [];
-  const setOptIn = client.setOptIn;
-  const clearSession = client.clearSession;
-  client.setOptIn = (value) => { calls.push('setOptIn:' + value); return setOptIn(value); };
-  client.clearSession = () => { calls.push('clearSession'); return clearSession(); };
-  client.setOptIn(true);
-  client.setSessionToken('session-token', { accountId: 'account-a' });
-  const storage = new MapStorage();
-  storage.set(ui.ACCESS_KEY_PREFIX + FRONT_ID, JSON.stringify({ frontId: FRONT_ID, accessToken: 'token-a', expiresAt: future }));
-  const { dom, mounted } = setup(storage, client);
-  assert.doesNotThrow(() => mounted.panel.querySelector('[data-action="logout"]').click());
-  assert.deepEqual(calls, ['setOptIn:true', 'setOptIn:false', 'clearSession']);
-  assert.equal(client.isOptedIn(), false);
-  assert.equal(client.getSessionToken(), '');
-  assert.equal(client.getAccountState(), null);
-  assert.throws(() => client.getLearningState(), /Opt-in explícito/);
-  assert.equal(storage.get(ui.ACCESS_KEY_PREFIX + FRONT_ID), null);
-  mounted.destroy(); dom.window.close();
-});
-
-test.skip('logout DOM remove passe, bloqueia, invalida sessão e não permite retomar após reload', async () => {
-  const storage = new MapStorage();
-  storage.set(ui.ACCESS_KEY_PREFIX + FRONT_ID, JSON.stringify({ frontId: FRONT_ID, accessToken: 'token-a', expiresAt: future }));
-  const client = clientStub();
-  const { dom, mounted } = setup(storage, client);
-  await tick();
-  mounted.panel.querySelector('[data-action="resume"]').click();
-  await tick();
-  mounted.panel.querySelector('[data-action="logout"]').click();
-  assert.equal(storage.get(ui.ACCESS_KEY_PREFIX + FRONT_ID), null);
-  assert.equal(clientStub.cleared > 0, true);
-  assert.match(mounted.panel.querySelector('[data-status]').textContent, /novo código/);
-  mounted.destroy();
-  const second = setup(storage, client);
-  await tick();
-  assert.equal(second.mounted.panel.querySelector('[data-action="resume"]').hidden, true);
-  second.mounted.destroy();
+test('logout público não desativa conteúdo nem chama fluxo de passe', () => {
+  const dom = loadApp();
+  assert.equal(dom.window.EUPlusFrontStagingBridge.getMode(), 'temporary');
+  assert.doesNotMatch(dom.window.document.getElementById('app').textContent, /código de acesso|passe de 60 dias/i);
+  assert.doesNotMatch(fs.readFileSync(path.join(ROOT, 'app.js'), 'utf8'), /requestCourseAccessCode/);
   dom.window.close();
-  second.dom.window.close();
 });
 
-test.skip('expiração inequívoca limpa passe sem chamar validação; falha transitória preserva passe', async () => {
-  const expiredStorage = new MapStorage();
-  expiredStorage.set(ui.ACCESS_KEY_PREFIX + FRONT_ID, JSON.stringify({ frontId: FRONT_ID, accessToken: 'expired', expiresAt: past }));
-  let expiredCalls = 0;
-  const expired = setup(expiredStorage, clientStub({ validateCourseAccess: () => { expiredCalls += 1; return Promise.reject(new Error('rede')); } }));
-  await tick();
-  assert.equal(expiredCalls, 0);
-  assert.equal(expiredStorage.get(ui.ACCESS_KEY_PREFIX + FRONT_ID), null);
-  expired.mounted.destroy(); expired.dom.window.close();
-
-  const networkStorage = new MapStorage();
-  networkStorage.set(ui.ACCESS_KEY_PREFIX + FRONT_ID, JSON.stringify({ frontId: FRONT_ID, accessToken: 'keep', expiresAt: future }));
-  const network = setup(networkStorage, clientStub({ validateCourseAccess: () => Promise.reject(new Error('falha de rede')) }));
-  await tick();
-  assert.notEqual(networkStorage.get(ui.ACCESS_KEY_PREFIX + FRONT_ID), null);
-  assert.match(network.mounted.panel.querySelector('[data-status]').textContent, /Não foi possível validar/);
-  network.mounted.destroy(); network.dom.window.close();
+test('sessão V22 encerrada retorna à UI aberta e não restaura identidade anterior', () => {
+  const dom = loadApp(); const bridge = dom.window.EUPlusFrontStagingBridge;
+  dom.window.dispatchEvent(new dom.window.CustomEvent('euplus:access-mode-changed', { detail: { mode: 'account', frontId: 'gestor', identityKey: 'account-a' } }));
+  assert.equal(bridge.replaceLearningState({ ...empty(), modules: { aula: { concluida: true } } }), true);
+  dom.window.dispatchEvent(new dom.window.CustomEvent('euplus:access-mode-changed', { detail: { mode: 'temporary', frontId: 'gestor' } }));
+  assert.equal(JSON.stringify(bridge.getLearningState()), JSON.stringify(empty()));
+  assert.match(dom.window.document.getElementById('save-status').textContent, /podem se perder/);
+  dom.window.close();
 });
 
-class MapStorage {
-  constructor() { this.data = new Map(); }
-  getItem(key) { return this.data.has(key) ? this.data.get(key) : null; }
-  setItem(key, value) { this.data.set(key, String(value)); }
-  removeItem(key) { this.data.delete(key); }
-  get(key) { return this.getItem(key); }
-  set(key, value) { this.setItem(key, value); }
-}
-
-
-test.skip('expiração ativa limpa passe enquanto a aba fica aberta e restaura o formulário', async () => {
-  const storage = new MapStorage();
-  const soon = new Date(Date.now() + 20).toISOString();
-  storage.set(ui.ACCESS_KEY_PREFIX + FRONT_ID, JSON.stringify({ frontId: FRONT_ID, accessToken: 'soon', expiresAt: soon }));
-  const { dom, mounted } = setup(storage, clientStub({ validateCourseAccess: () => Promise.resolve({ valid: true, expiresAt: soon }) }));
-  await new Promise((resolve) => setTimeout(resolve, 45));
-  assert.equal(storage.get(ui.ACCESS_KEY_PREFIX + FRONT_ID), null);
-  assert.equal(mounted.panel.querySelector('[data-send]').hidden, false);
-  assert.equal(mounted.panel.querySelector('[data-options]').hidden, true);
-  assert.match(mounted.panel.querySelector('[data-status]').textContent, /expirou/);
-  mounted.destroy(); dom.window.close();
+test('expiração/stale de modo não reativa acesso após retorno público', () => {
+  const dom = loadApp(); const bridge = dom.window.EUPlusFrontStagingBridge;
+  dom.window.dispatchEvent(new dom.window.CustomEvent('euplus:access-mode-changed', { detail: { mode: 'account', frontId: 'gestor', identityKey: 'a' } }));
+  dom.window.dispatchEvent(new dom.window.CustomEvent('euplus:access-mode-changed', { detail: { mode: 'temporary', frontId: 'gestor' } }));
+  dom.window.dispatchEvent(new dom.window.CustomEvent('euplus:access-mode-changed', { detail: { mode: 'locked', frontId: 'gestor', expiresAt: 'expired' } }));
+  assert.equal(bridge.getMode(), 'temporary');
+  assert.match(dom.window.document.getElementById('save-status').textContent, /não está sendo salvo/);
+  dom.window.close();
 });
 
-test.skip('focus revalida deadline após suspensão e resposta atrasada não reativa acesso', async () => {
-  const storage = new MapStorage();
-  const soon = new Date(Date.now() + 500).toISOString();
-  storage.set(ui.ACCESS_KEY_PREFIX + FRONT_ID, JSON.stringify({ frontId: FRONT_ID, accessToken: 'pending', expiresAt: soon }));
+test('destroy da ponte de UI não cria persistência nem altera modo temporário', () => {
+  const dom = loadApp(); const bridge = dom.window.EUPlusFrontStagingBridge;
+  bridge.replaceLearningState({ ...empty(), books: { curso: { '1': 'rascunho' } } });
+  dom.window.close();
+  const second = loadApp();
+  assert.equal(second.window.EUPlusFrontStagingBridge.getMode(), 'temporary');
+  assert.equal(JSON.stringify(second.window.EUPlusFrontStagingBridge.getLearningState()), JSON.stringify(empty()));
+  second.window.close();
+});
+
+test('resposta stale do coordinator após opt-out não confirma salvamento', async () => {
   let release;
-  const client = clientStub({ validateCourseAccess: () => new Promise((resolve) => { release = resolve; }) });
-  const { dom, mounted } = setup(storage, client);
-  await tick();
-  await new Promise((resolve) => setTimeout(resolve, 550));
-  dom.window.dispatchEvent(new dom.window.Event('focus'));
-  assert.equal(storage.get(ui.ACCESS_KEY_PREFIX + FRONT_ID), null);
-  release({ valid: true, expiresAt: new Date(Date.now() + 86400000).toISOString() });
-  await tick();
-  assert.equal(mounted.panel.querySelector('[data-options]').hidden, true);
-  assert.equal(mounted.panel.querySelector('[data-send]').hidden, false);
-  mounted.destroy(); dom.window.close();
+  const c = ui.createCoordinator({ client: { getLearningState: async () => ({ found: false }), saveLearningState: () => new Promise((r) => { release = r; }) }, getState: empty });
+  c.optIn(); const pending = c.syncAll(); await new Promise((r) => setImmediate(r)); c.optOut(); release({ saved: true, revision: 1 });
+  assert.deepEqual(await pending, { stale: true }); c.close();
 });
 
-test.skip('destroy remove deadline sem alterar passe remanescente', async () => {
-  const storage = new MapStorage();
-  const later = new Date(Date.now() + 35).toISOString();
-  storage.set(ui.ACCESS_KEY_PREFIX + FRONT_ID, JSON.stringify({ frontId: FRONT_ID, accessToken: 'later', expiresAt: later }));
-  const { dom, mounted } = setup(storage, clientStub());
-  mounted.destroy();
-  await new Promise((resolve) => setTimeout(resolve, 50));
-  assert.notEqual(storage.get(ui.ACCESS_KEY_PREFIX + FRONT_ID), null);
-  dom.window.close();
+test('resposta stale de restauração não muta estado após logout', async () => {
+  let state = empty(); let release;
+  const c = ui.createCoordinator({ client: { getLearningState: async () => ({ found: true, revision: 2, state: { ...empty(), modules: { remoto: { ok: true } } } }), saveLearningState: async () => ({ saved: true }) }, getState: () => state, replaceState: (next, current) => new Promise((resolve) => { release = () => { if (current()) state = next; resolve(true); }; }) });
+  c.optIn(); const pending = c.syncAll(); await new Promise((r) => setImmediate(r)); c.optOut(); release();
+  assert.deepEqual(await pending, { stale: true }); assert.deepEqual(state, empty()); c.close();
 });
 
-
-test.skip('callback tardio de consentimento após logout não altera a UI bloqueada', async () => {
-  const storage = new MapStorage();
-  storage.set(ui.ACCESS_KEY_PREFIX + FRONT_ID, JSON.stringify({ frontId: FRONT_ID, accessToken: 'token-a', expiresAt: future }));
-  let releaseConsent;
-  const client = clientStub({
-    getContactMaterialsConsent: () => new Promise((resolve) => { releaseConsent = resolve; }),
-    setContactMaterialsConsent: () => new Promise((resolve) => { releaseConsent = resolve; }),
-  });
-  const { dom, mounted } = setup(storage, client);
-  await tick();
-  mounted.panel.querySelector('[data-action="resume"]').click();
-  await tick();
-  mounted.panel.querySelector('[data-action="save-news"]').click();
-  mounted.panel.querySelector('[data-action="logout"]').click();
-  releaseConsent({ consented: true });
-  await tick();
-  assert.match(mounted.panel.querySelector('[data-status]').textContent, /novo código/);
-  assert.equal(mounted.panel.querySelector('[data-send]').hidden, false);
-  mounted.destroy(); dom.window.close();
+test('cliente V22 inicia sem opt-in e bloqueia qualquer sincronização automática', async () => {
+  const client = clientApi.createClient({ enabled: false, frontId: 'gestor' });
+  assert.equal(client.isOptedIn(), false);
+  assert.throws(() => client.getLearningState(), /Opt-in explícito/);
 });

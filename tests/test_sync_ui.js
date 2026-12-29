@@ -120,20 +120,13 @@ test('primeira associação preserva o estado temporário e segunda identidade l
   assert.deepEqual(local.books, {});
 });
 
-test.skip('corrida enfileirada após logout não chama consentimento da conta anterior', async () => {
-  let consentCalls = 0;
-  let release;
-  const client = { consentLearning: () => { consentCalls += 1; return new Promise(r => { release = r; }); }, getLearningState: async () => ({ found: false }), saveLearningState: async () => ({ saved: true, revision: 1 }) };
-  const c = require('../integrada/euplus-sync-ui.js').createCoordinator({ client, getState: () => empty });
-  c.optIn();
-  const first = c.syncAll();
-  await new Promise(r => setImmediate(r));
-  const second = c.syncAll();
-  c.optOut();
-  release();
-  assert.deepEqual(await first, { stale: true });
-  assert.deepEqual(await second, { stale: true });
-  assert.equal(consentCalls, 1);
+test('corrida enfileirada após logout não confirma salvamento da conta anterior', async () => {
+  let release; let calls = 0;
+  const client = { getLearningState: async () => ({ found: false }), saveLearningState: () => { calls += 1; return new Promise((resolve) => { release = resolve; }); } };
+  const c = createCoordinator({ client, getState: () => empty }); c.optIn();
+  const first = c.syncAll(); const second = c.syncAll();
+  await new Promise((r) => setImmediate(r)); c.optOut(); release({ saved: true, revision: 1 });
+  assert.deepEqual(await first, { stale: true }); assert.deepEqual(await second, { stale: true }); assert.equal(calls, 1); c.close();
 });
 
 

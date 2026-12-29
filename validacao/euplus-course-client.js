@@ -248,16 +248,18 @@
     function requestEmailCode(email) { return call('mfRequestEmailCode', { email: cleanString(email, 254), sessionToken }); }
     function confirmEmailCode(email, code) { const generation = sessionGeneration; return call('mfConfirmEmailCode', { email: cleanString(email, 254), code: cleanString(code, 12), sessionToken }).then((result) => rememberAccount(result, generation)); }
     function load() { const generation = sessionGeneration; return call('mfLoad', { sessionToken }).then((result) => rememberAccount(result, generation)); }
-    function saveProfile(profile) {
+    function saveProfile(profile, preferences) {
       const clean = whitelistProfile(profile);
       if (!clean.email || !clean.firstName || !clean.currentRole || !clean.desiredRole) throw new Error('firstName, currentRole, desiredRole e email são obrigatórios; whatsapp é opcional.');
       if (!accountState || accountState.emailVerified !== true || clean.email.toLowerCase() !== cleanString(accountState.email, 254).toLowerCase()) throw new Error('Confirme o e-mail da conta antes de salvar o perfil; ele deve coincidir com o e-mail verificado.');
-      return call('mfSaveStudentProfile', { sessionToken, frontId: settings.frontId, profile: clean, consent: true });
+      const choices = object(preferences);
+      if (choices.saveProgressConsent !== true && choices.saveProgressConsent !== false) throw new Error('Escolha explicitamente se deseja salvar o andamento.');
+      return call('mfSaveStudentProfile', { sessionToken, frontId: settings.frontId, profile: clean, saveProgressConsent: choices.saveProgressConsent, newsConsent: choices.newsConsent === true });
     }
     function getProfile() { return call('mfGetStudentProfile', { sessionToken, frontId: settings.frontId }); }
     function saveCourseProgress(courseId, progress) {
       const base = coursePayload(courseId);
-      return call('mfSaveCourseProgress', Object.assign(base, { progress: whitelistProgress(progress), consent: true }));
+      return call('mfSaveCourseProgress', Object.assign(base, { progress: whitelistProgress(progress) }));
     }
     function getCourseProgress(courseId) { return call('mfGetCourseProgress', coursePayload(courseId)); }
     function issueCourseCertificate(courseId, derivedMarkers) {
