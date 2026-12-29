@@ -24,7 +24,7 @@
       replaceState: function (value, isCurrent) { return bridge.replaceLearningState(value, isCurrent); },
       normalizeLegacy: function (value) { return bridge.normalizeLegacy(value); }
     });
-    var client = root.EUPlusCourseClient.createClient({ enabled: enabled, bridgeUrl: root.EUPlusMF_BRIDGE_URL, bridgeOrigin: root.EUPlusMF_BRIDGE_ORIGIN, frontId: frontId, consent: false });
+    var client = root.EUPlusCourseClient.createClient({ enabled: enabled, bridgeUrl: root.EUPlusMF_BRIDGE_URL, bridgeOrigin: root.EUPlusMF_BRIDGE_ORIGIN, frontId: frontId, consent: false, certificateEnabled: root.EUPlusMF_CERTIFICATE_ENABLED === true });
     var mounted = root.EUPlusSyncUI.mount({
       root: rootNode,
       client: client,

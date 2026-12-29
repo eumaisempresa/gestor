@@ -98,16 +98,6 @@
     if (source.gestorProfileComplete === true) result.gestorProfileComplete = true;
     return result;
   }
-  function certificateEvidenceComplete(progress) {
-    const modules = Object.keys(progress.modulos || {}), books = Object.keys(progress.books || {}), exam = progress.avaliacoes && progress.avaliacoes['mini-prova'];
-    return modules.length > 0 && books.length === modules.length
-      && books.every((id) => progress.books[id] && typeof progress.books[id].text === 'string' && progress.books[id].text.length >= 80)
-      && typeof progress.booksText === 'string' && progress.booksText.length >= 80
-      && typeof progress.evidences === 'string' && progress.evidences.length >= 80
-      && exam && exam.concluida === true && typeof exam.answer === 'string' && exam.answer.length >= 150
-      && typeof exam.justification === 'string' && exam.justification.length >= 80
-      && Number.isFinite(exam.score) && exam.score >= 70;
-  }
   function validCourse(courseId) { return cleanString(courseId, 120).length > 0; }
   function payloadBase(sessionToken, frontId, courseId) {
     return { sessionToken: cleanString(sessionToken, 240), frontId: cleanString(frontId, 40), courseId: cleanString(courseId, 120) };
@@ -256,7 +246,7 @@
   }
 
   function createClient(options) {
-    const settings = Object.assign({ enabled: false, bridgeUrl: '', frontId: '', sessionToken: '', consent: false }, options || {});
+    const settings = Object.assign({ enabled: false, bridgeUrl: '', frontId: '', sessionToken: '', consent: false, certificateEnabled: false }, options || {});
     if (!validFront(settings.frontId)) throw new Error('frontId deve ser uma das cinco frentes EU+: empreender, negocio, gestor, vida ou missao.');
     const transport = createTransport(settings);
     let optIn = settings.consent === true;
@@ -335,25 +325,18 @@
       if (JSON.stringify(cleanState).length > 18000) return Promise.reject(new Error('Estado de aprendizagem excede o limite de 18000 caracteres.'));
       return call('mfSaveLearningState', { sessionToken, frontId: settings.frontId, expectedRevision: expectedRevision == null ? 0 : expectedRevision, state: cleanState });
     }
-    function issueCourseCertificate(courseId, printedName, certificateConsent, progress) {
+    function issueCourseCertificate(courseId, printedName, certificateConsent) {
+      if (settings.certificateEnabled !== true) return Promise.reject(new Error('Emissão de certificado indisponível nesta versão.'));
+      if (!sessionToken || !accountState || accountState.emailVerified !== true) return Promise.reject(new Error('Cadastro autenticado necessário para emitir o certificado.'));
+      if (!validCourse(courseId)) return Promise.reject(new Error('courseId obrigatório.'));
       const fullName = cleanString(printedName, 120);
       if (certificateConsent !== true) return Promise.reject(new Error('Consentimento explícito do certificado necessário.'));
       if (fullName.split(/\s+/).filter(Boolean).length < 2) return Promise.reject(new Error('Informe o nome completo para o certificado.'));
-      if (!progress || typeof progress !== 'object') return Promise.reject(new Error('Prova de progresso ausente; certificado bloqueado.'));
-      let clean;
-      try { clean = whitelistProgress(progress); } catch (error) { return Promise.reject(error); }
-      if (!certificateEvidenceComplete(clean)) return Promise.reject(new Error('Certificado bloqueado: conclua todos os módulos, Books, evidências e a mini-prova com pelo menos 70%.'));
-      return saveCourseProgress(courseId, clean).then(() => call(API_ROUTE_BY_METHOD.issueCourseCertificate, Object.assign(coursePayload(courseId), { printedName: fullName, certificateConsent: true })));
+      // O backend deve validar a avaliação final e a nota mínima; o navegador não envia progresso/nota.
+      return call(API_ROUTE_BY_METHOD.issueCourseCertificate, Object.assign(coursePayload(courseId), { printedName: fullName, certificateConsent: true }));
     }
-    function issueGuestCourseCertificate(courseId, printedName, accessToken, progress, certificateConsent) {
-      const fullName = cleanString(printedName, 120), token = cleanString(accessToken, 4096);
-      if (certificateConsent !== true) return Promise.reject(new Error('Consentimento explícito do certificado necessário.'));
-      if (fullName.split(/\s+/).filter(Boolean).length < 2) return Promise.reject(new Error('Informe o nome completo para o certificado.'));
-      if (!token || !validCourse(courseId)) return Promise.reject(new Error('Passe de acesso e curso válidos são necessários.'));
-      let clean;
-      try { clean = whitelistProgress(progress); } catch (error) { return Promise.reject(error); }
-      if (!certificateEvidenceComplete(clean)) return Promise.reject(new Error('Certificado bloqueado: conclua todos os módulos, Books, evidências e a mini-prova com pelo menos 70%.'));
-      return transport.request(API_ROUTE_BY_METHOD.issueGuestCourseCertificate, { accessToken: token, frontId: settings.frontId, courseId: cleanString(courseId, 120), printedName: fullName, progress: clean, certificateConsent: true });
+    function issueGuestCourseCertificate() {
+      return Promise.reject(new Error('Cadastro autenticado necessário para emitir o certificado.'));
     }
     function validateCourseCertificate(serial) { return call('mfValidateCourseCertificate', { serial: cleanString(serial, 120) }); }
     function deleteMultiFrontData(confirmation) {
