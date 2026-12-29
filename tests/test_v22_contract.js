@@ -24,10 +24,11 @@ test('cadastro rejeita código que não tenha exatamente seis dígitos', () => {
   assert.match(source, /!\/\^\\d\{6\}\$\/.test\(cleanCode\)/);
 });
 
-test('saveProfile exige escolha booleana explícita e a cópia legacy não consente progresso', () => {
-  assert.match(source, /function saveProfile\(profile, preferences\)/);
-  assert.match(source, /choices\.saveProgressConsent !== true && choices\.saveProgressConsent !== false/);
-  const legacy = fs.readFileSync(path.join(__dirname, '..', 'validacao', 'euplus-course-client.js'), 'utf8');
-  assert.doesNotMatch(legacy, /mfSaveCourseProgress',[^\n]*consent: true/);
-  assert.match(legacy, /saveProgressConsent: choices\.saveProgressConsent/);
+test('saveProfile não inventa rota sem consentimento e a validação pública é somente leitura', () => {
+  assert.match(source, /function saveProfile\(\) \{\n      return Promise\.reject\(new Error\('Atualização de perfil não está disponível nesta integração V22\.'\)\);\n    \}/);
+  assert.doesNotMatch(source, /call\('mfSaveStudentProfile'/);
+  const validation = fs.readFileSync(path.join(__dirname, '..', 'validacao', 'euplus-course-client.js'), 'utf8');
+  assert.match(validation, /const VALIDATION_ACTION = 'mfValidateCourseCertificate'/);
+  assert.match(validation, /if \(action !== VALIDATION_ACTION\)/);
+  assert.doesNotMatch(validation, /saveProfile|saveCourseProgress|saveLearningState|issueCourseCertificate|mfConsentLearning|mfSaveStudentProfile|mfSaveCourseProgress|mfSaveLearningState|mfIssueCourseCertificate/);
 });
