@@ -10,6 +10,7 @@ const INDEX = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
 const UPDATED_SCRIPTS = [
   'progress.js',
   'app.js',
+  'euplus-mf-config.js',
   'integrada/euplus-course-client.js',
   'integrada/euplus-course-progress.js',
   'integrada/euplus-sync-ui.js',

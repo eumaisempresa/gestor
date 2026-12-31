@@ -249,6 +249,7 @@
 
   function renderHome() {
     const page = document.createElement('div');
+    const certificateEnabled = window.EUPlusMF_CERTIFICATE_ENABLED === true;
     const hero = el('section', 'hero');
     const inner = el('div', 'hero-inner');
     const heroCopy = document.createElement('div');
@@ -278,7 +279,7 @@
     const totalText = el('strong', '', `${totalPassed} de ${totalModules} testes de módulo aprovados`);
     const percent = totalModules ? Math.round((totalPassed / totalModules) * 100) : 0;
     overviewTop.append(totalText, el('span', '', `${percent}% da trilha`));
-    summary.append(overviewTop, progressBar(percent, 'Progresso total dos testes formativos'), el('p', 'progress-label', 'Testes, Book e atividades apoiam a aprendizagem, mas não são exigências do certificado. A emissão permanece indisponível enquanto o serviço de validação estiver desligado.'));
+    summary.append(overviewTop, progressBar(percent, 'Progresso total dos testes formativos'), el('p', 'progress-label', certificateEnabled ? 'Testes, Book e atividades apoiam a aprendizagem, mas não são exigências do certificado. A emissão depende de cadastro autenticado, consentimento e aprovação na avaliação final oficial.' : 'Testes, Book e atividades apoiam a aprendizagem, mas não são exigências do certificado. A emissão permanece indisponível enquanto o serviço de validação estiver desligado.'));
     page.appendChild(summary);
 
     const content = el('div', 'content-wrap');
@@ -307,7 +308,7 @@
       card.append(top, el('h3', '', course.title), el('p', '', course.summary), el('p', 'course-workload', `Dedicação estimada: ${workloadLabel(course.workload)}`));
       const mini = el('div', 'progress-mini');
       const profileStatus = progress.profileToolsTotal ? ` · ${progress.profileTools}/${progress.profileToolsTotal} perfil` : '';
-      const activityStatus = progress.complete ? 'Avaliação final aprovada. Emissão indisponível nesta versão.' : `Avaliação final ${progress.assessmentScore}% · mínimo 70%${profileStatus ? ` · ${profileStatus.slice(3)}` : ''}`;
+      const activityStatus = progress.complete ? (certificateEnabled ? 'Avaliação final aprovada. Consulte os requisitos para solicitar o certificado.' : 'Avaliação final aprovada. Emissão indisponível nesta versão.') : `Avaliação final ${progress.assessmentScore}% · mínimo 70%${profileStatus ? ` · ${profileStatus.slice(3)}` : ''}`;
       const modulePercent = progress.total ? Math.round(progress.modules / progress.total * 100) : 0;
       mini.append(progressBar(modulePercent, `Progresso em ${course.title}`), el('p', 'progress-label', activityStatus));
       card.append(mini, link(progress.complete ? 'Revisar curso' : 'Abrir curso →', courseHref, 'button button-secondary'));
@@ -328,6 +329,7 @@
 
   function renderCourse(course) {
     const progress = courseProgress(course);
+    const certificateEnabled = window.EUPlusMF_CERTIFICATE_ENABLED === true;
     const page = document.createElement('div');
     const heading = el('section', 'page-heading');
     heading.append(el('p', 'eyebrow', `EU+ GESTOR · ${course.course_id.replace('curso-', 'CURSO ')}`), el('h1', '', course.title), el('p', '', course.summary), el('p', '', course.objective));
@@ -335,14 +337,14 @@
     meta.append(el('span', 'pill', '7 módulos'), el('span', 'pill', '1 teste por módulo'), el('span', 'pill', 'Book preenchível'), el('span', 'pill', 'Mini-prova aplicada'), el('span', 'pill', `Dedicação estimada ${workloadLabel(course.workload)}`));
     heading.appendChild(meta);
     const actions = el('div', 'heading-actions no-print');
-    actions.append(link('Abrir o Book do curso', `#book/${course.course_id}`), link('Certificado indisponível nesta versão', `#certificado/${course.course_id}`), link('Voltar à trilha', '#trilha'));
+    actions.append(link('Abrir o Book do curso', `#book/${course.course_id}`), link(certificateEnabled ? 'Solicitar certificado' : 'Certificado indisponível nesta versão', `#certificado/${course.course_id}`), link('Voltar à trilha', '#trilha'));
     heading.appendChild(actions);
     page.appendChild(heading);
 
     const wrap = el('div', 'content-wrap narrow');
     const percent = progress.total ? Math.round(progress.modules / progress.total * 100) : 0;
     const summary = el('section', 'panel');
-    summary.append(el('div', 'overview-top'), progressBar(progress.assessmentScore, `Avaliação final em ${course.title}`), el('p', 'progress-label', `Avaliação final: ${progress.assessmentScore}% · mínimo 70%${progress.assessment ? ' · aprovada' : ' · pendente'} · ${progress.modules} de 7 testes formativos`), el('p', 'field-help', 'Book, quizzes, atividades e autoavaliação de perfil são apoios opcionais de aprendizagem e não condicionam o certificado. A avaliação final usa a rubrica desta tela; a emissão permanece indisponível nesta versão.'));
+    summary.append(el('div', 'overview-top'), progressBar(progress.assessmentScore, `Avaliação final em ${course.title}`), el('p', 'progress-label', `Avaliação final: ${progress.assessmentScore}% · mínimo 70%${progress.assessment ? ' · aprovada' : ' · pendente'} · ${progress.modules} de 7 testes formativos`), el('p', 'field-help', certificateEnabled ? 'Book, quizzes, atividades e autoavaliação de perfil são apoios opcionais de aprendizagem e não condicionam o certificado. A avaliação final usa a rubrica desta tela; a emissão depende da avaliação final oficial, cadastro autenticado e consentimento.' : 'Book, quizzes, atividades e autoavaliação de perfil são apoios opcionais de aprendizagem e não condicionam o certificado. A avaliação final usa a rubrica desta tela; a emissão permanece indisponível nesta versão.'));
     wrap.appendChild(summary);
     wrap.appendChild(sectionHeading('SETE PASSOS', 'Escolha um módulo e aplique à sua gestão', 'Leia a microaula, experimente a atividade e responda ao teste. Suas anotações ficam no Book deste curso.'));
     const list = el('div', 'module-list');
