@@ -1134,18 +1134,22 @@
     clearLearningState: clearLearningState,
     replaceLearningState: replaceLearningState,
     getMode: function () { return accessMode; },
+    getAccountIdentity: function () { return accountIdentity || ''; },
+    getIdentityGeneration: function () { return identityGeneration; },
     normalizeLegacy: normalizeLegacyState
   };
   // O adapter de emissão entrega o retorno bruto aqui; o segredo nunca é
   // devolvido ao chamador nem persistido no estado de aprendizagem.
   window.EUPlusCertificateDelivery = {
-    receiveIssueResult: function (result) {
+    receiveIssueResult: function (result, courseId, issuedForIdentity, issuedAtGeneration) {
       // Uma entrega sem emissão pendente pode ser simulada/manualmente; já uma
       // emissão pendente só pode entregar na mesma identidade e geração.
       if (discardNextCertificateDelivery) {
         discardNextCertificateDelivery = false;
         return false;
       }
+      if (issuedAtGeneration !== undefined && issuedAtGeneration !== identityGeneration) return false;
+      if (issuedForIdentity && (accessMode !== 'account' || issuedForIdentity !== accountIdentity)) return false;
       if (pendingCertificateIssue && !issueContextIsCurrent(pendingCertificateIssue)) return false;
       const accepted = rememberRevocationCredential(result);
       if (accepted && location.hash.startsWith('#certificado/')) render();

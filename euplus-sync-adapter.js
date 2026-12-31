@@ -41,8 +41,10 @@
       var issue = client[method];
       client[method] = function () {
         var courseId = arguments[0];
+        var issuanceIdentity = bridge.getAccountIdentity ? bridge.getAccountIdentity() : '';
+        var issuanceGeneration = bridge.getIdentityGeneration ? bridge.getIdentityGeneration() : undefined;
         return issue.apply(client, arguments).then(function (result) {
-          if (root.EUPlusCertificateDelivery && typeof root.EUPlusCertificateDelivery.receiveIssueResult === 'function') root.EUPlusCertificateDelivery.receiveIssueResult(result, courseId);
+          if (root.EUPlusCertificateDelivery && typeof root.EUPlusCertificateDelivery.receiveIssueResult === 'function') root.EUPlusCertificateDelivery.receiveIssueResult(result, courseId, issuanceIdentity, issuanceGeneration);
           return result;
         });
       };
