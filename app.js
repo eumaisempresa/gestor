@@ -912,6 +912,29 @@
     const input = el('input', 'text-input'); input.id = label.htmlFor; input.type = 'text'; input.autocomplete = 'name';
     const savedCertificate = state.certificates[course.course_id] || {}; input.value = savedCertificate.printedName || savedCertificate.name || '';
     const certStatus = el('p', 'status-line');
+    function officialAssessmentStatus(remote) {
+      const finalAssessment = remote && remote.finalAssessment;
+      if (!remote || remote.courseId !== course.course_id || !finalAssessment || finalAssessment.submitted !== true) return 'A prova oficial ainda não foi iniciada.';
+      if (typeof finalAssessment.score !== 'number' || !Number.isFinite(finalAssessment.score) || finalAssessment.score < 0 || finalAssessment.score > 100) return 'O servidor devolveu um resultado oficial inválido; a emissão permanece bloqueada.';
+      if (finalAssessment.passed === true && finalAssessment.complete === true) return `Prova oficial aprovada pelo servidor: ${finalAssessment.score}%. O nome e o aceite explícito ainda são necessários para emitir.`;
+      return `Resultado oficial recebido do servidor: ${finalAssessment.score}%. A prova oficial ainda não foi aprovada.`;
+    }
+    function refreshOfficialAssessmentStatus() {
+      if (!enabled || !enabled.hasSession() || typeof enabled.getCourseCertificationStatus !== 'function') return;
+      certStatus.className = 'status-line';
+      certStatus.textContent = 'Consultando o resultado oficial da prova…';
+      status.textContent = 'Consultando o resultado oficial da prova…';
+      Promise.resolve(enabled.getCourseCertificationStatus(course.course_id)).then((remote) => {
+        const message = officialAssessmentStatus(remote);
+        certStatus.textContent = message;
+        status.textContent = message;
+      }).catch(() => {
+        certStatus.className = 'feedback error';
+        const message = 'Não foi possível consultar o resultado oficial da prova agora.';
+        certStatus.textContent = message;
+        status.textContent = message;
+      });
+    }
     const consentLabel = el('label', 'euplus-consent-check'); const consent = document.createElement('input'); consent.type = 'checkbox'; consent.checked = false; consent.setAttribute('data-certificate-terms-consent', 'true');
     consentLabel.append(consent, el('span', '', 'Li e concordo com os termos de emissão expressamente e autorizo o registro permanente do nome, curso, data, código e status após validação oficial.'));
     const displayLabel = el('label', 'euplus-consent-check'); const displayConsent = document.createElement('input'); displayConsent.type = 'checkbox'; displayConsent.checked = false; displayConsent.setAttribute('data-certificate-display-consent', 'true');
@@ -973,6 +996,7 @@
     if (!enabled) issue.disabled = true;
     form.append(label, input, el('p', 'field-help', 'A avaliação oficial usa a entrega e a rubrica já apresentadas no curso. O curso local, Book e progresso não substituem resposta server-side.'), consentLabel, displayLabel, el('p', 'field-help', 'A exibição pública não é requisito de certificado e nenhum campo de exibição é incluído na saída privada.'), el('div', 'actions-row no-print'));
     form.querySelector('.actions-row').append(issue, print); form.appendChild(certStatus); wrap.append(form, paper, learning);
+    refreshOfficialAssessmentStatus();
     const nav = el('div', 'actions-row no-print'); nav.append(link('Voltar ao curso', `#curso/${course.course_id}`), link('Voltar à trilha', '#trilha')); wrap.appendChild(nav);
     wrap.appendChild(privateCredentialPanel());
     page.appendChild(wrap); setMain(page);
@@ -1154,7 +1178,10 @@
       if (issuedForIdentity && (accessMode !== 'account' || issuedForIdentity !== accountIdentity)) return false;
       if (pendingCertificateIssue && !issueContextIsCurrent(pendingCertificateIssue)) return false;
       const accepted = rememberRevocationCredential(result);
-      if (accepted && location.hash.startsWith('#certificado/')) render();
+      // O adapter entrega a resposta antes de o handler terminar de validar e
+      // apresentar o certificado. Recriar a página aqui desanexa o formulário
+      // e faz a emissão confirmada desaparecer; o handler atualiza o DOM vivo.
+      if (accepted && !pendingCertificateIssue && location.hash.startsWith('#certificado/')) render();
       return accepted;
     }
   };

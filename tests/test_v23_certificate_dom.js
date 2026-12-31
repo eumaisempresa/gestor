@@ -116,3 +116,20 @@ test('DOM Gestor rejeita token de display malformado e data inválida', async ()
     dom.window.close();
   }
 });
+
+test('DOM Gestor preserva emissão quando entrega de credencial ocorre antes do handler terminar', async () => {
+  const deliveryToken = 'e'.repeat(64);
+  const deliveredIssue = { ...issueResponse, verificationCode: 'TESTE-GESTOR-DELIVERY', displayRevocationToken: deliveryToken };
+  const { dom, calls } = await setup({ issue: deliveredIssue });
+  const win = dom.window;
+  win.EUPlusCertificateClient.issueCourseCertificate = async (id, name) => {
+    calls.push(['issue', id, name]);
+    win.EUPlusCertificateDelivery.receiveIssueResult(deliveredIssue, id, '', undefined);
+    return deliveredIssue;
+  };
+  await issueWithConsent(win);
+  assert.match(win.document.querySelector('.certificate-paper').textContent, /TESTE-GESTOR-DELIVERY/);
+  assert.match(win.document.body.textContent, /Certificado emitido/);
+  assert.equal(win.document.querySelector('[data-certificate-terms-consent]').checked, true);
+  dom.window.close();
+});
