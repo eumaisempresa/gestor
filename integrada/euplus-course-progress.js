@@ -70,10 +70,8 @@
         if (/^\d+$/.test(id) && entry[key] === true) out[String(Number(id))] = { [key]: true };
       }); return out;
     }
-    const assessments = {}; Object.keys(object(source.avaliacoes)).forEach((id) => {
-      if (id === 'mini-prova' && object(source.avaliacoes[id]).concluida === true) assessments[id] = { concluida: true };
-    });
-    const result = { modulos: flags(source.modulos, 'concluido'), books: flags(source.books, 'concluido'), avaliacoes: assessments };
+    // A avaliação fica no estado local; mfProgress_ não aceita avaliacoes neste endpoint.
+    const result = { modulos: flags(source.modulos, 'concluido'), books: flags(source.books, 'concluido') };
     if (source.gestorProfileComplete === true) result.gestorProfileComplete = true;
     return result;
   }
