@@ -12,6 +12,11 @@
   // Credenciais privadas de revogação ficam somente em memória nesta aba.
   // Nunca entram no estado de aprendizagem, URL, exportação ou mensagens de log.
   let privateRevocationCredentials = [];
+  // Emissões assíncronas ficam vinculadas à identidade que as iniciou. A geração
+  // invalida retornos atrasados depois de logout ou troca de conta.
+  let identityGeneration = 0;
+  let pendingCertificateIssue = null;
+  let discardNextCertificateDelivery = false;
   // A tentativa oficial vive no servidor, mas seus controles vivem nesta tela.
   // Uma restauração assíncrona do progresso não pode destruir esse fechamento.
   let activeOfficialAttempt = null;
@@ -62,6 +67,18 @@
     const token = issuedRevocationCredential(result).trim().toLowerCase();
     if (token && !privateRevocationCredentials.includes(token)) privateRevocationCredentials = [...privateRevocationCredentials, token];
     return Boolean(token);
+  }
+  function invalidateIdentityScopedCertificateData() {
+    privateRevocationCredentials = [];
+    if (pendingCertificateIssue) discardNextCertificateDelivery = true;
+    pendingCertificateIssue = null;
+    identityGeneration += 1;
+  }
+  function issueContextIsCurrent(context) {
+    return Boolean(context)
+      && context.generation === identityGeneration
+      && context.mode === accessMode
+      && context.identity === accountIdentity;
   }
   function sanitizeLearningState(snapshot) {
     const clean = cloneLearningState(snapshot);
@@ -910,13 +927,17 @@
       if (!certificateConsentSaved) { certStatus.textContent = 'Aguarde a confirmação remota do consentimento de emissão antes de solicitar o certificado.'; return; }
       if (displayConsent.checked && !displayConsentSaved) { certStatus.textContent = 'Aguarde a confirmação remota do consentimento de exibição antes de solicitar o certificado.'; return; }
       if (!enabled.hasSession()) { certStatus.textContent = 'Sessão autenticada necessária.'; return; }
+      const issueContext = { generation: identityGeneration, mode: accessMode, identity: accountIdentity };
+      pendingCertificateIssue = issueContext;
       issue.disabled = true; print.classList.add('hidden'); paper.classList.add('hidden'); learning.classList.add('hidden');
       try {
         certStatus.textContent = 'Confirmando elegibilidade remota…';
         const remote = await enabled.getCourseCertificationStatus(course.course_id);
+        if (!issueContextIsCurrent(issueContext)) throw new Error('A sessão mudou; a emissão atrasada foi descartada.');
         const finalAssessment = remote && remote.finalAssessment;
         if (!remote || remote.courseId !== course.course_id || remote.eligible !== true || remote.certificateConsent !== true || !finalAssessment || finalAssessment.submitted !== true || finalAssessment.complete !== true || finalAssessment.passed !== true || typeof finalAssessment.score !== 'number' || !Number.isFinite(finalAssessment.score) || finalAssessment.score < 70 || finalAssessment.score > 100) throw new Error('Elegibilidade remota incompleta; emissão bloqueada.');
         const issued = await enabled.issueCourseCertificate(course.course_id, name);
+        if (!issueContextIsCurrent(issueContext)) throw new Error('A sessão mudou; a emissão atrasada foi descartada.');
         const allowedIssueKeys = new Set(['issued', 'replayed', 'printedName', 'verificationCode', 'issuedAt', 'displayRevocationToken', 'operationalLink']);
         const displayToken = issued && issued.displayRevocationToken;
         const validDisplayToken = displayToken === undefined || displayToken === null || (typeof displayToken === 'string' && (!displayToken.trim() || /^[a-f0-9]{64}$/i.test(displayToken.trim())));
@@ -926,8 +947,13 @@
         state.certificates[course.course_id] = certificate; persist('Certificado emitido e confirmado pelo servidor.');
         paper.replaceChildren(el('div', 'certificate-mark', 'EU+'), el('h1', 'certificate-title', 'Certificado de Formação do Gestor'), el('p', 'certificate-name', issued.printedName), el('p', 'certificate-course', course.title), el('p', 'certificate-date', `Data de emissão: ${new Date(issued.issuedAt).toLocaleDateString('pt-BR')}`), el('p', 'certificate-verification', `Código de verificação: ${issued.verificationCode}`));
         learning.replaceChildren(); paper.classList.remove('hidden'); print.classList.remove('hidden'); certStatus.textContent = 'Certificado emitido. Impressão disponível; exibição pública continua independente.';
-      } catch (error) { certStatus.textContent = error.message || 'Não foi possível concluir a emissão; nada foi emitido.'; }
-      finally { issue.disabled = false; }
+      } catch (error) {
+        if (issueContextIsCurrent(issueContext)) certStatus.textContent = error.message || 'Não foi possível concluir a emissão; nada foi emitido.';
+      }
+      finally {
+        if (pendingCertificateIssue === issueContext) pendingCertificateIssue = null;
+        issue.disabled = false;
+      }
     });
     consent.addEventListener('change', async () => {
       if (!enabled) { consent.checked = false; return; }
@@ -1044,6 +1070,7 @@
   const clearButton = document.getElementById('clear-data');
   function clearLearningState(reason) {
     state = emptyState();
+    invalidateIdentityScopedCertificateData();
     if (reason) saveStatus.textContent = reason;
     render();
     dispatchLearningChange('identity-clear', true);
@@ -1113,6 +1140,13 @@
   // devolvido ao chamador nem persistido no estado de aprendizagem.
   window.EUPlusCertificateDelivery = {
     receiveIssueResult: function (result) {
+      // Uma entrega sem emissão pendente pode ser simulada/manualmente; já uma
+      // emissão pendente só pode entregar na mesma identidade e geração.
+      if (discardNextCertificateDelivery) {
+        discardNextCertificateDelivery = false;
+        return false;
+      }
+      if (pendingCertificateIssue && !issueContextIsCurrent(pendingCertificateIssue)) return false;
       const accepted = rememberRevocationCredential(result);
       if (accepted && location.hash.startsWith('#certificado/')) render();
       return accepted;
