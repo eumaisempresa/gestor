@@ -17,8 +17,8 @@ async function rejected(promise, message) {
   await assert.rejects(promise, new RegExp(message));
 }
 
-test('configuração real mantém certificado explicitamente desabilitado e adapter não ativa por ausência', () => {
-  assert.match(config, /EUPlusMF_CERTIFICATE_ENABLED\s*=\s*false/);
+test('configuração real mantém certificado explicitamente habilitado e adapter só ativa pela flag', () => {
+  assert.match(config, /EUPlusMF_CERTIFICATE_ENABLED\s*=\s*true/);
   assert.match(adapter, /certificateEnabled:\s*root\.EUPlusMF_CERTIFICATE_ENABLED\s*===\s*true/);
   assert.match(source, /certificateEnabled:\s*false/);
 });

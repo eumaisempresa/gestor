@@ -7,6 +7,6 @@
   // O conteúdo continua público; somente cadastro/sincronização opcionais usam a ponte.
   root.EUPlusMF_PUBLIC_ENABLED = true;
   root.EUPlusMF_STAGING_ENABLED = true;
-  // Emissão exige ativação explícita e validação server-side; permanece indisponível até prova de backend ativo.
-  root.EUPlusMF_CERTIFICATE_ENABLED = false;
+  // Emissão exige ativação explícita, consentimento e validação server-side.
+  root.EUPlusMF_CERTIFICATE_ENABLED = true;
 })(window);

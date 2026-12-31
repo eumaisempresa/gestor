@@ -65,10 +65,10 @@ test('cliente real oferece revogação sem sessão e falha fechado com ponte des
   assert.equal(client.getSessionToken(), '');
 });
 
-test('contrato preserva gate falso e não inclui credencial em exportação', () => {
+test('contrato preserva gate explícito e não inclui credencial em exportação', () => {
   const config = read('euplus-mf-config.js');
   const app = read('app.js');
-  assert.match(config, /EUPlusMF_CERTIFICATE_ENABLED\s*=\s*false/);
+  assert.match(config, /EUPlusMF_CERTIFICATE_ENABLED\s*=\s*true/);
   assert.match(app, /getLearningState\(\)/);
   assert.match(app, /delete certificate\.displayRevocationToken/);
   assert.match(app, /EUPlusCertificateDelivery/);
