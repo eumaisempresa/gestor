@@ -53,7 +53,9 @@ async function setup(overrides = {}) {
 }
 
 async function issueWithConsent(win) {
-  win.document.querySelector(`#certificate-name-${courseId}`).value = 'Pessoa Exemplo';
+  const name = win.document.querySelector(`#certificate-name-${courseId}`);
+  name.value = 'Pessoa Exemplo';
+  name.dispatchEvent(new win.Event('input', { bubbles: true }));
   const consent = win.document.querySelector('[data-certificate-terms-consent]');
   consent.checked = true;
   consent.dispatchEvent(new win.Event('change', { bubbles: true }));
@@ -61,6 +63,44 @@ async function issueWithConsent(win) {
   win.document.querySelector('.certificate-wrap button.button-primary').click();
   await tick(); await tick(); await tick();
 }
+
+test('DOM Gestor mantém Emitir desabilitado até nome completo e aceite explícito confirmado', async () => {
+  const { dom, win } = await setup();
+  const issue = win.document.querySelector('.certificate-wrap button.button-primary');
+  const name = win.document.querySelector(`#certificate-name-${courseId}`);
+  const consent = win.document.querySelector('[data-certificate-terms-consent]');
+  assert.equal(issue.disabled, true);
+  name.value = 'Pessoa';
+  name.dispatchEvent(new win.Event('input', { bubbles: true }));
+  assert.equal(issue.disabled, true);
+  name.value = 'Pessoa Exemplo';
+  name.dispatchEvent(new win.Event('input', { bubbles: true }));
+  assert.equal(issue.disabled, true);
+  consent.checked = true;
+  consent.dispatchEvent(new win.Event('change', { bubbles: true }));
+  await tick(); await tick();
+  assert.equal(issue.disabled, false);
+  consent.checked = false;
+  consent.dispatchEvent(new win.Event('change', { bubbles: true }));
+  await tick(); await tick();
+  assert.equal(issue.disabled, true);
+  dom.window.close();
+});
+
+test('DOM Gestor mantém Emitir desabilitado sem elegibilidade oficial válida', async () => {
+  const { dom, win } = await setup({ status: { courseId, eligible: false, certificateConsent: true, finalAssessment: { submitted: true, complete: true, passed: true, score: 85 } } });
+  const issue = win.document.querySelector('.certificate-wrap button.button-primary');
+  const name = win.document.querySelector(`#certificate-name-${courseId}`);
+  const consent = win.document.querySelector('[data-certificate-terms-consent]');
+  name.value = 'Pessoa Exemplo';
+  name.dispatchEvent(new win.Event('input', { bubbles: true }));
+  consent.checked = true;
+  consent.dispatchEvent(new win.Event('change', { bubbles: true }));
+  await tick(); await tick();
+  assert.equal(issue.disabled, true);
+  assert.equal(win.document.querySelector('.certificate-paper').classList.contains('hidden'), true);
+  dom.window.close();
+});
 
 test('DOM Gestor aceita respostas V23 e não renderiza replay token nem operationalLink', async () => {
   const { dom, win, calls } = await setup();
@@ -81,7 +121,7 @@ test('DOM Gestor bloqueia emissão se a avaliação remota não está submetida;
   assert.ok(calls.some((call) => call[0] === 'status'));
   assert.equal(calls.some((call) => call[0] === 'issue'), false);
   assert.equal(calls.some((call) => call[0] === 'display-consent' && call[1] === true), false);
-  assert.match(win.document.querySelector('.certificate-wrap .status-line').textContent, /Elegibilidade remota incompleta/);
+  assert.equal(win.document.querySelector('.certificate-wrap button.button-primary').disabled, true);
   dom.window.close();
 });
 
