@@ -180,6 +180,46 @@
     return section;
   }
 
+  function renderIssuedCertificate(paper, learning, course, issued) {
+    const validationUrl = new URL('validar-certificado.html', window.location.href);
+    validationUrl.searchParams.set('serial', issued.verificationCode);
+    const codeBox = el('p');
+    codeBox.append(el('strong', '', 'Código de validação: '), el('span', '', issued.verificationCode));
+    const linkBox = el('p');
+    linkBox.append(el('strong', '', 'Validação pública: '), link('Consultar registro', validationUrl.href, 'certificate-validation-link'));
+    const verification = el('div', 'certificate-verification');
+    verification.append(codeBox, linkBox);
+    const signature = el('div', 'certificate-signature');
+    const image = document.createElement('img');
+    image.className = 'certificate-signature-image';
+    image.src = './assets/bruno-vieira-signature.png';
+    image.alt = 'Assinatura de Bruno Vieira';
+    signature.append(image, el('strong', '', 'Bruno Vieira'), el('span', '', 'Administrador · CRA-ES 28692'), el('span', '', 'Registro profissional em 22/09/2020'));
+    paper.replaceChildren(
+      el('div', 'certificate-watermark', 'EU+'),
+      el('div', 'certificate-mark', 'EU+'),
+      el('p', 'certificate-title', 'CERTIFICADO DE FORMAÇÃO DO GESTOR'),
+      el('h1', '', 'Certificado de Formação do Gestor'),
+      el('p', 'certificate-name', issued.printedName),
+      el('p', 'certificate-course', `Curso: ${course.title}`),
+      el('p', 'certificate-slogan', 'Formação EU+ Gestor · frente de desenvolvimento gerencial'),
+      el('p', 'certificate-note', `Concluiu a formação com carga horária estimada de ${workloadLabel(course.workload)}, conforme os dados curriculares desta trilha.`),
+      el('p', 'certificate-date', `Data de emissão: ${new Date(issued.issuedAt).toLocaleDateString('pt-BR')}`),
+      verification,
+      signature,
+      el('p', 'certificate-legal', 'Certificado emitido nos termos do art. 42 da Lei nº 9.394/1996 (LDB)'),
+      el('p', 'certificate-footnote', 'Este registro comprova a conclusão desta formação livre e não constitui diploma oficial, graduação, pós-graduação ou credencial profissional regulamentada.')
+    );
+    const rows = course.modules.map((module) => {
+      const row = el('div', 'certificate-learning-row');
+      row.append(el('strong', '', `Módulo ${module.number} · ${module.title}`), el('span', '', module.outcome));
+      return row;
+    });
+    const learningList = el('div', 'certificate-learning-list');
+    learningList.append(...rows);
+    learning.replaceChildren(el('h2', '', 'Aprendizagens registradas nesta formação'), el('p', 'certificate-learning-intro', course.summary), learningList, contributionInvitation());
+  }
+
   function sectionHeading(eyebrow, title, copy) {
     const header = el('div', 'section-head');
     const lead = document.createElement('div');
@@ -984,8 +1024,8 @@
         rememberRevocationCredential(issued);
         const certificate = { issued: true, verificationCode: issued.verificationCode, issuedAt: issued.issuedAt, printedName: issued.printedName };
         state.certificates[course.course_id] = certificate; persist('Certificado emitido e confirmado pelo servidor.');
-        paper.replaceChildren(el('div', 'certificate-mark', 'EU+'), el('h1', 'certificate-title', 'Certificado de Formação do Gestor'), el('p', 'certificate-name', issued.printedName), el('p', 'certificate-course', course.title), el('p', 'certificate-date', `Data de emissão: ${new Date(issued.issuedAt).toLocaleDateString('pt-BR')}`), el('p', 'certificate-verification', `Código de verificação: ${issued.verificationCode}`));
-        learning.replaceChildren(); paper.classList.remove('hidden'); print.classList.remove('hidden'); certStatus.textContent = 'Certificado emitido. Impressão disponível; exibição pública continua independente.';
+        renderIssuedCertificate(paper, learning, course, issued);
+        paper.classList.remove('hidden'); learning.classList.remove('hidden'); print.classList.remove('hidden'); certStatus.textContent = 'Certificado emitido. Impressão disponível; exibição pública continua independente.';
       } catch (error) {
         if (issueContextIsCurrent(issueContext)) certStatus.textContent = error.message || 'Não foi possível concluir a emissão; nada foi emitido.';
       }

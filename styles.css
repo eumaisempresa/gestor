@@ -118,3 +118,4 @@
 .certificate-disabled { border-top: 4px solid #c4a265; }
 
 .private-credential-panel{margin-top:1rem;border-top:4px solid #795b27}.private-credential-reveal{display:grid;gap:.7rem;margin:1rem 0}.private-credential-item{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;padding:.8rem;border:1px dashed #c4a265;border-radius:9px;background:#fffdf7}.private-credential-value{flex:1 1 100%;overflow-wrap:anywhere;color:#5f471c;font:600 .78rem/1.4 ui-monospace,SFMono-Regular,Menlo,monospace}
+.certificate-validation-link{color:var(--navy);font-weight:700;text-underline-offset:3px}.certificate-learning-intro{margin:.2rem 0 1rem;color:var(--muted);font-size:.82rem}.certificate-learning-list{display:grid;gap:.15rem}
