@@ -3,6 +3,11 @@
   'use strict';
   var script = document.currentScript, frontId = script && script.dataset.frontId, rootNode = document.getElementById('euplus-sync-root');
   var enabled = root.EUPlusMF_PUBLIC_ENABLED === true;
+  function hasLegacyKey(storage, key) {
+    if (!storage || typeof storage.key !== 'function') return false;
+    for (var index = 0; index < storage.length; index += 1) if (storage.key(index) === key) return true;
+    return false;
+  }
   function mount() {
     if (!rootNode || rootNode.dataset.mounted === 'true') return;
     if (!enabled) {
@@ -14,7 +19,8 @@
     rootNode.dataset.mounted = 'true';
     var bridge = root.EUPlusFrontStagingBridge;
     var legacyRoot = document.getElementById('euplus-legacy-recovery');
-    if (legacyRoot && root.EUPlusLegacyRecovery) root.EUPlusLegacyRecovery.mountLegacyRecovery({
+    var legacyKey = 'euplus.' + frontId + '.progress.v1';
+    if (legacyRoot && root.EUPlusLegacyRecovery && hasLegacyKey(root.localStorage, legacyKey)) root.EUPlusLegacyRecovery.mountLegacyRecovery({
       root: legacyRoot,
       frontId: frontId,
       storage: root.localStorage,
