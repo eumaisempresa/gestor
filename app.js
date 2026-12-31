@@ -696,7 +696,7 @@
       ? answers.length > 0 && answers.every((input) => input.value !== '' && Number.isInteger(Number(input.value)) && Number(input.value) >= 0 && Number(input.value) <= 10)
       : official && official.mode === 'executive'
         ? answers.length > 0 && answers.every((input) => input.checked)
-        : rubricInputs.length > 0 && rubricInputs.every((input) => input.dataset.touched === 'true');
+        : rubricInputs.length > 0 && rubricInputs.some((input) => input.checked);
     const canSubmit = () => Boolean(attempt && hasValidSession() && client.getSessionToken() === attempt.sessionToken
       && minimumText(textArea?.value, Number(official?.minTextChars) || 150)
       && minimumText(justificationArea?.value, Number(official?.minJustificationChars) || 80)
@@ -721,7 +721,7 @@
       if (!hasValidSession() || client.getSessionToken() !== attempt.sessionToken) { activeOfficialAttempt = null; attempt = null; setAttemptControls(false); status.textContent = 'A sessão mudou ou expirou. Inicie uma nova tentativa oficial.'; return; }
       if (!minimumText(text, Number(official.minTextChars) || 150)) { status.textContent = `A evidência textual precisa ter pelo menos ${Number(official.minTextChars) || 150} caracteres.`; textArea.focus(); return; }
       if (!minimumText(justification, Number(official.minJustificationChars) || 80)) { status.textContent = `A justificativa precisa ter pelo menos ${Number(official.minJustificationChars) || 80} caracteres.`; justificationArea.focus(); return; }
-      if (!responsesComplete()) { status.textContent = numericAnswers ? 'Preencha cada critério com uma nota inteira de 0 a 10.' : 'Preencha todos os critérios da autoavaliação antes de enviar.'; return; }
+      if (!responsesComplete()) { status.textContent = numericAnswers ? 'Preencha cada critério com uma nota inteira de 0 a 10.' : 'Marque pelo menos um critério da autoavaliação antes de enviar.'; return; }
       const fields = { text, justification };
       if (official.mode === 'executive' || numericAnswers) fields.answerOptionIndexes = answers.map((input) => Number(input.value));
       else fields.rubricSelections = rubricInputs.map((input) => input.checked);
@@ -736,6 +736,7 @@
         attempt = null; setAttemptControls(false); start.disabled = false;
         status.className = result.passed === true ? 'feedback' : 'feedback error';
         status.textContent = `Resultado oficial: ${result.score}%. ${result.passed === true ? 'Aprovada pelo servidor.' : 'Não aprovada pelo servidor.'}`;
+        if (result.passed === true) panel.appendChild(contributionInvitation());
       } catch (error) {
         // Falha de envio não invalida a tentativa nem apaga o rascunho.
         // Nenhum novo envio automático é disparado.

@@ -19,7 +19,7 @@ function fetchFixture(url) {
   });
 }
 
-async function setup(assessment) {
+async function setup(assessment, submissionResult = { submitted: true, score: 20, passed: false }) {
   const dom = new JSDOM('<!doctype html><p id="save-status"></p><button id="export-backup" hidden></button><button id="clear-data" hidden></button><section id="euplus-sync-root"></section><section id="euplus-legacy-recovery" hidden></section><main id="app" tabindex="-1"></main>', { url: 'https://trilhas.example/gestor/', runScripts: 'outside-only' });
   const win = dom.window;
   win.fetch = fetchFixture;
@@ -32,7 +32,7 @@ async function setup(assessment) {
     getSessionToken: () => sessionToken,
     getFinalAssessment: async () => assessment,
     startFinalAssessment: async () => ({ started: true, attemptToken: TOKEN, expiresAt: '2099-01-01T00:00:00Z' }),
-    submitFinalAssessment: async (courseId, attemptToken, fields) => { calls.push({ courseId, attemptToken, fields }); return { submitted: true, score: 20, passed: false }; }
+    submitFinalAssessment: async (courseId, attemptToken, fields) => { calls.push({ courseId, attemptToken, fields }); return submissionResult; }
   };
   win.eval(read('progress.js'));
   win.eval(read('integrada/euplus-course-progress.js'));
@@ -57,17 +57,14 @@ async function start(win) {
   return win.document.querySelector('button.button-primary');
 }
 
-test('prova booleana fica desabilitada até mínimos e todos os critérios serem preenchidos, sem exigir aprovação', async () => {
-  const { dom, win, calls } = await setup({ available: true, mode: 'boolean', title: 'Teste', rubric: ['A', 'B'], minTextChars: 150, minJustificationChars: 80 });
+test('prova booleana aceita avaliação parcial, mas bloqueia autoavaliação vazia', async () => {
+  const { dom, win, calls } = await setup({ available: true, mode: 'boolean', title: 'Teste', rubric: ['A', 'B', 'C'], minTextChars: 150, minJustificationChars: 80 });
   const finish = await start(win);
   assert.equal(finish.disabled, true);
   fillText(win);
   assert.equal(finish.disabled, true);
   const criteria = win.document.querySelectorAll('.rubric input[type="checkbox"]');
   criteria[0].click();
-  assert.equal(finish.disabled, true);
-  criteria[1].click();
-  criteria[1].click();
   assert.equal(finish.disabled, false);
   win.document.querySelectorAll('textarea')[0].value = 'curto';
   win.document.querySelectorAll('textarea')[0].dispatchEvent(new win.Event('input', { bubbles: true }));
@@ -77,7 +74,34 @@ test('prova booleana fica desabilitada até mínimos e todos os critérios serem
   finish.click();
   await tick();
   assert.equal(calls.length, 1);
-  assert.deepEqual(Array.from(calls[0].fields.rubricSelections), [true, false]);
+  assert.deepEqual(Array.from(calls[0].fields.rubricSelections), [true, false, false]);
+  dom.window.close();
+});
+
+test('prova booleana não permite envio sem nenhum critério marcado', async () => {
+  const { dom, win, calls } = await setup({ available: true, mode: 'boolean', title: 'Teste', rubric: ['A', 'B', 'C'], minTextChars: 150, minJustificationChars: 80 });
+  const finish = await start(win);
+  fillText(win);
+  assert.equal(finish.disabled, true);
+  finish.click();
+  await tick();
+  assert.equal(calls.length, 0);
+  dom.window.close();
+});
+
+test('aprovação oficial exibe convite de contribuição e compartilhamento com CTAs equivalentes', async () => {
+  const { dom, win } = await setup({ available: true, mode: 'boolean', title: 'Teste', rubric: ['A'], minTextChars: 150, minJustificationChars: 80 }, { submitted: true, score: 100, passed: true });
+  const finish = await start(win);
+  fillText(win);
+  win.document.querySelector('.rubric input[type="checkbox"]').click();
+  finish.click();
+  await tick();
+  const invitation = win.document.querySelector('.contribution-panel');
+  assert.ok(invitation);
+  assert.match(invitation.textContent, /Você recebeu aqui conteúdo de qualidade/);
+  assert.equal(invitation.querySelector('a').href, 'https://www.asaas.com/000/c/sn1pse2obv3fpi7w');
+  assert.equal(invitation.querySelectorAll('.button').length, 2);
+  assert.equal(invitation.querySelectorAll('.button.button-primary').length, 2);
   dom.window.close();
 });
 
