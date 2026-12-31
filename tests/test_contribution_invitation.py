@@ -19,9 +19,11 @@ class ContributionInvitationTests(unittest.TestCase):
     def test_official_copy_is_exact_and_appears_once_in_source(self):
         self.assertEqual(1, self.app.count(OFFICIAL))
 
-    def test_invitation_is_shown_after_a_passed_mini_exam(self):
-        self.assertIn('if (savedValid)', self.app)
+    def test_invitation_helper_remains_available_without_local_approval_gate(self):
+        self.assertIn('function contributionInvitation()', self.app)
         self.assertIn('contributionInvitation()', self.app)
+        self.assertNotIn('if (savedValid)', self.app)
+        self.assertIn('A contribuição é opcional e não condiciona acesso, andamento ou certificado.', self.app)
 
     def test_prepared_certificate_includes_printable_learning_record_and_actions(self):
         self.assertIn('certificate-learning', self.app)

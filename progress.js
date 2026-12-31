@@ -34,17 +34,11 @@
     const savedBookAnswers = state.books?.[courseId];
     const bookAnswers = savedBookAnswers && typeof savedBookAnswers === 'object' ? savedBookAnswers : {};
     const completedBooks = modules.filter((module) => hasMinimumText(bookAnswers[String(module.number)], MIN_BOOK_CHARS)).length;
-    const savedAssessment = state.assessments?.[courseId] || {};
-    const criteria = Array.isArray(course.final_assessment?.rubric) ? course.final_assessment.rubric : [];
-    const rubricComplete = criteria.length > 0 && criteria.every((_, index) => savedAssessment.rubric?.[String(index)] === true);
-    const rubricScore = criteria.length
-      ? Math.round((criteria.filter((_, index) => savedAssessment.rubric?.[String(index)] === true).length / criteria.length) * 100)
-      : 0;
-    const assessment = savedAssessment.completed === true
-      && savedAssessment.serverSubmitted === true
-      && hasMinimumText(savedAssessment.text, MIN_ASSESSMENT_CHARS)
-      && hasMinimumText(savedAssessment.justification, MIN_ASSESSMENT_JUSTIFICATION_CHARS)
-      && rubricScore >= 70;
+    // A aprovação e a nota da prova final são autoridade exclusiva do backend.
+    // O estado local pode conter rascunhos, mas nunca promove o curso nem calcula
+    // uma pontuação que pareça oficial.
+    const assessment = false;
+    const rubricScore = 0;
     const profileToolModules = modules.filter((module) => module.leadership_profile_tool);
     const profileToolsTotal = profileToolModules.length;
     const profileTools = profileToolModules.filter((module) => state.modules?.[courseId]?.[String(module.number)]?.profile_complete === true).length;

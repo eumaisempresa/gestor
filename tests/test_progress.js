@@ -53,10 +53,10 @@ test('mínimos de texto contam caracteres após remover espaços externos', () =
   assert.equal(hasMinimumText('   ', 1), false);
 });
 
-test('certificado é elegível com avaliação final aprovada, sem exigir testes ou Books', () => {
+test('estado local completo não promove certificado sem confirmação do backend', () => {
   const result = courseProgress(course, fullState());
-  assert.deepEqual(result, { modules: 7, books: 7, total: 7, assessment: true, assessmentScore: 100, profileTools: 0, profileToolsTotal: 0, complete: true });
-  assert.equal(courseProgress(course, assessmentState()).complete, true);
+  assert.deepEqual(result, { modules: 7, books: 7, total: 7, assessment: false, assessmentScore: 0, profileTools: 0, profileToolsTotal: 0, complete: false });
+  assert.equal(courseProgress(course, assessmentState()).complete, false);
 });
 
 test('autoavaliação de perfil é opcional para o certificado do curso de liderança', () => {
@@ -66,29 +66,29 @@ test('autoavaliação de perfil é opcional para o certificado do curso de lider
     final_assessment: course.final_assessment,
   };
   const state = fullState('curso-06');
-  assert.equal(courseProgress(leadershipCourse, state).complete, true);
+  assert.equal(courseProgress(leadershipCourse, state).complete, false);
   state.modules['curso-06']['1'].profile_complete = true;
   const result = courseProgress(leadershipCourse, state);
   assert.equal(result.profileTools, 1);
   assert.equal(result.profileToolsTotal, 1);
-  assert.equal(result.complete, true);
+  assert.equal(result.complete, false);
 });
 
-test('um teste pendente não impede a conclusão da avaliação final', () => {
+test('um teste pendente não altera a autoridade server-side da avaliação final', () => {
   const state = fullState();
   state.modules['curso-01']['7'].passed = false;
-  assert.equal(courseProgress(course, state).complete, true);
+  assert.equal(courseProgress(course, state).complete, false);
 });
 
-test('Book abaixo de 80 caracteres preserva o texto, mas não impede a conclusão', () => {
+test('Book abaixo de 80 caracteres preserva o texto, sem promover avaliação local', () => {
   const state = fullState();
   state.books['curso-01']['4'] = 'Resposta antiga preservada';
   const result = courseProgress(course, state);
   assert.equal(result.books, 6);
-  assert.equal(result.complete, true);
+  assert.equal(result.complete, false);
 });
 
-test('avaliação final incompleta, texto curto ou abaixo de 70% impede a conclusão', () => {
+test('rascunho de avaliação nunca é comprovação server-side', () => {
   const state = fullState();
   state.assessments['curso-01'].completed = false;
   assert.equal(courseProgress(course, state).complete, false);
@@ -103,9 +103,9 @@ test('avaliação final incompleta, texto curto ou abaixo de 70% impede a conclu
   assert.equal(courseProgress(course, state).complete, false);
 });
 
-test('pontuação final abaixo de 70% não libera o certificado', () => {
+test('pontuação local abaixo de 70% não libera o certificado', () => {
   const result = courseProgress(course, assessmentState('curso-01', 2));
-  assert.equal(result.assessmentScore, 67);
+  assert.equal(result.assessmentScore, 0);
   assert.equal(result.complete, false);
 });
 
@@ -130,7 +130,7 @@ test('Continuar aponta para a avaliação final pendente ou volume final', () =>
   state.books['curso-01'] = Object.fromEntries(Array.from({ length: 7 }, (_, i) => [String(i + 1), 'x'.repeat(80)]));
   assert.equal(nextPendingStep([course], state).href, '#prova/curso-01');
   const complete = fullState();
-  assert.deepEqual(nextPendingStep([course], complete), { href: '#volume', title: 'volume final da trilha' });
+  assert.deepEqual(nextPendingStep([course], complete), { href: '#prova/curso-01', title: 'Curso para teste · avaliação final (0% · mínimo 70%)' });
 });
 
 test('estado vazio não libera certificado nem mostra continuação; progresso em Books é reconhecido', () => {
