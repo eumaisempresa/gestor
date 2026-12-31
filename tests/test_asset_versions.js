@@ -4,7 +4,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const ROOT = path.join(__dirname, '..');
-const VERSION = '20261231-sync-assessment-2';
+const VERSION = '20261231-proof-controls-3';
 const INDEX = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
 
 const UPDATED_SCRIPTS = [

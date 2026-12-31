@@ -675,14 +675,26 @@
     let justificationArea;
     let answers = [];
     let rubricInputs = [];
+    let numericAnswers = false;
 
     const minimumText = (value, min) => typeof value === 'string' && value.trim().length >= min;
+    const hasValidSession = () => Boolean(client.hasSession && client.hasSession() && client.getSessionToken && client.getSessionToken());
+    const responsesComplete = () => numericAnswers
+      ? answers.length > 0 && answers.every((input) => input.value !== '' && Number.isInteger(Number(input.value)) && Number(input.value) >= 0 && Number(input.value) <= 10)
+      : official && official.mode === 'executive'
+        ? answers.length > 0 && answers.every((input) => input.checked)
+        : rubricInputs.length > 0 && rubricInputs.every((input) => input.dataset.touched === 'true');
+    const canSubmit = () => Boolean(attempt && hasValidSession() && client.getSessionToken() === attempt.sessionToken
+      && minimumText(textArea?.value, Number(official?.minTextChars) || 150)
+      && minimumText(justificationArea?.value, Number(official?.minJustificationChars) || 80)
+      && responsesComplete());
+    const refreshSubmitState = () => { if (finish) finish.disabled = !canSubmit(); };
     const setAttemptControls = (enabled) => {
-      if (finish) finish.disabled = !enabled;
       if (textArea) textArea.disabled = !enabled;
       if (justificationArea) justificationArea.disabled = !enabled;
       rubricInputs.forEach((input) => { input.disabled = !enabled; });
       answers.forEach((input) => { input.disabled = !enabled; });
+      refreshSubmitState();
     };
     const draft = state.assessments[course.course_id] || {};
     const saveDraft = () => {
@@ -693,13 +705,13 @@
     const submit = async () => {
       if (!attempt) { status.textContent = 'Inicie a tentativa oficial antes de enviar.'; return; }
       const text = textArea.value.trim(), justification = justificationArea.value.trim();
+      if (!hasValidSession() || client.getSessionToken() !== attempt.sessionToken) { attempt = null; setAttemptControls(false); status.textContent = 'A sessão mudou ou expirou. Inicie uma nova tentativa oficial.'; return; }
       if (!minimumText(text, Number(official.minTextChars) || 150)) { status.textContent = `A evidência textual precisa ter pelo menos ${Number(official.minTextChars) || 150} caracteres.`; textArea.focus(); return; }
       if (!minimumText(justification, Number(official.minJustificationChars) || 80)) { status.textContent = `A justificativa precisa ter pelo menos ${Number(official.minJustificationChars) || 80} caracteres.`; justificationArea.focus(); return; }
+      if (!responsesComplete()) { status.textContent = numericAnswers ? 'Preencha cada critério com uma nota inteira de 0 a 10.' : 'Preencha todos os critérios da autoavaliação antes de enviar.'; return; }
       const fields = { text, justification };
-      if (official.mode === 'executive') fields.answerOptionIndexes = answers.map((input) => Number(input.value));
+      if (official.mode === 'executive' || numericAnswers) fields.answerOptionIndexes = answers.map((input) => Number(input.value));
       else fields.rubricSelections = rubricInputs.map((input) => input.checked);
-      const currentToken = client.getSessionToken();
-      if (!currentToken || currentToken !== attempt.sessionToken) { attempt = null; setAttemptControls(false); status.textContent = 'A sessão mudou ou expirou. Inicie uma nova tentativa oficial.'; return; }
       finish.disabled = true; status.textContent = 'Enviando a avaliação oficial…';
       try {
         const result = await client.submitFinalAssessment(course.course_id, attempt.attemptToken, fields);
@@ -720,25 +732,35 @@
       if (!data || data.available !== true) throw new Error('A avaliação final oficial não está disponível para este curso.');
       official = data;
       panel.replaceChildren(el('p', 'eyebrow', 'CONTEÚDO OFICIAL'), el('h2', '', data.title || 'Avaliação final'), el('p', '', data.challenge || ''), el('p', '', data.deliverable ? `Entregável: ${data.deliverable}` : ''));
-      if (data.mode === 'executive' && Array.isArray(data.questions)) {
+      numericAnswers = data.mode === 'numeric';
+      if (numericAnswers && Array.isArray(data.rubric)) {
+        data.rubric.forEach((criterion) => {
+          const label = el('label', '');
+          const input = document.createElement('input');
+          input.type = 'number'; input.min = '0'; input.max = '10'; input.step = '1'; input.inputMode = 'numeric'; input.disabled = true;
+          input.addEventListener('input', refreshSubmitState);
+          label.append(input, el('span', '', typeof criterion === 'string' ? criterion : `${criterion.criterion || ''}${criterion.description ? `: ${criterion.description}` : ''}`));
+          panel.appendChild(label); answers.push(input);
+        });
+      } else if (data.mode === 'executive' && Array.isArray(data.questions)) {
         data.questions.forEach((question, index) => {
           const fieldset = document.createElement('fieldset');
           fieldset.appendChild(el('legend', '', question.prompt));
           (Array.isArray(question.options) ? question.options : []).forEach((option, optionIndex) => {
-            const label = el('label', 'quiz-option'); const input = document.createElement('input'); input.type = 'radio'; input.name = `final-${course.course_id}-${index}`; input.value = String(optionIndex); input.disabled = true; label.append(input, el('span', '', option.text || option)); fieldset.appendChild(label); answers.push(input);
+            const label = el('label', 'quiz-option'); const input = document.createElement('input'); input.type = 'radio'; input.name = `final-${course.course_id}-${index}`; input.value = String(optionIndex); input.disabled = true; input.addEventListener('change', refreshSubmitState); label.append(input, el('span', '', option.text || option)); fieldset.appendChild(label); answers.push(input);
           });
           panel.appendChild(fieldset);
         });
       }
-      const evidence = textAreaField('Evidência textual (mínimo oficial)', draft.text || '', 'Descreva sua entrega com evidências.', () => { attempt = null; saveDraft(); setAttemptControls(false); }, `assessment-${course.course_id}`);
-      textArea = evidence.querySelector('textarea'); textArea.disabled = true; evidence.appendChild(characterCounter(textArea, Number(data.minTextChars) || 150, 'Evidência textual')); panel.appendChild(evidence);
-      const just = textAreaField('Justificativa (mínimo oficial)', draft.justification || '', 'Explique suas escolhas e critérios.', () => { attempt = null; saveDraft(); setAttemptControls(false); }, `assessment-justification-${course.course_id}`);
-      justificationArea = just.querySelector('textarea'); justificationArea.disabled = true; just.appendChild(characterCounter(justificationArea, Number(data.minJustificationChars) || 80, 'Justificativa')); panel.appendChild(just);
-      if (data.mode !== 'executive') {
+      const evidence = textAreaField('Evidência textual (mínimo oficial)', draft.text || '', 'Descreva sua entrega com evidências.', () => { saveDraft(); refreshSubmitState(); }, `assessment-${course.course_id}`);
+      textArea = evidence.querySelector('textarea'); textArea.disabled = true; textArea.addEventListener('input', refreshSubmitState); evidence.appendChild(characterCounter(textArea, Number(data.minTextChars) || 150, 'Evidência textual')); panel.appendChild(evidence);
+      const just = textAreaField('Justificativa (mínimo oficial)', draft.justification || '', 'Explique suas escolhas e critérios.', () => { saveDraft(); refreshSubmitState(); }, `assessment-justification-${course.course_id}`);
+      justificationArea = just.querySelector('textarea'); justificationArea.disabled = true; justificationArea.addEventListener('input', refreshSubmitState); just.appendChild(characterCounter(justificationArea, Number(data.minJustificationChars) || 80, 'Justificativa')); panel.appendChild(just);
+      if (data.mode !== 'executive' && !numericAnswers) {
         panel.appendChild(el('h3', '', 'Critérios oficiais de autoavaliação'));
         panel.appendChild(el('p', 'field-help', 'Estas marcações são autoavaliação; a correção e a pontuação são definidas pelo backend oficial.'));
         const rubric = el('div', 'rubric');
-        (Array.isArray(data.rubric) ? data.rubric : []).forEach((criterion) => { const label = el('label', ''); const input = document.createElement('input'); input.type = 'checkbox'; input.disabled = true; label.append(input, el('span', '', typeof criterion === 'string' ? criterion : `${criterion.criterion || ''}${criterion.description ? `: ${criterion.description}` : ''}`)); rubric.appendChild(label); rubricInputs.push(input); });
+        (Array.isArray(data.rubric) ? data.rubric : []).forEach((criterion) => { const label = el('label', ''); const input = document.createElement('input'); input.type = 'checkbox'; input.disabled = true; input.addEventListener('change', () => { input.dataset.touched = 'true'; refreshSubmitState(); }); label.append(input, el('span', '', typeof criterion === 'string' ? criterion : `${criterion.criterion || ''}${criterion.description ? `: ${criterion.description}` : ''}`)); rubric.appendChild(label); rubricInputs.push(input); });
         panel.appendChild(rubric);
       }
       start = actionButton('Iniciar tentativa oficial', 'button button-secondary', async () => {
@@ -747,7 +769,9 @@
         try {
           const started = await client.startFinalAssessment(course.course_id);
           if (!started || started.started !== true || typeof started.attemptToken !== 'string' || !/^[a-f0-9]{64}$/i.test(started.attemptToken)) throw new Error('Resposta ambígua ao iniciar a tentativa; nada foi habilitado.');
-          attempt = { attemptToken: started.attemptToken, sessionToken: client.getSessionToken(), expiresAt: started.expiresAt };
+          const sessionToken = client.getSessionToken();
+          if (!sessionToken) throw new Error('Sessão autenticada necessária.');
+          attempt = { attemptToken: started.attemptToken, sessionToken, expiresAt: started.expiresAt };
           setAttemptControls(true); status.className = 'status-line'; status.textContent = 'Tentativa iniciada. O prazo oficial é de 15 minutos; envie antes de expirar.';
         } catch (error) { start.disabled = false; status.textContent = error?.message || 'Não foi possível iniciar a tentativa oficial.'; }
       });
