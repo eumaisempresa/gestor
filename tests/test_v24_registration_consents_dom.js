@@ -28,6 +28,22 @@ function setup() {
   return { dom, mounted, calls };
 }
 
+test('cadastro separa visualmente envio do código e confirmação do código', async () => {
+  const { dom, mounted, calls } = setup();
+  const panel = mounted.panel;
+  panel.querySelector('[data-action="register-start"]').click();
+  const codeForm = panel.querySelector('[data-code]');
+  assert.equal(codeForm.querySelector('[data-code-submit]').textContent, 'Enviar código');
+  assert.match(codeForm.querySelector('[data-code-step]').textContent, /Etapa 1.*envie/i);
+  codeForm.elements.email.value = 'Pessoa@Example.com';
+  codeForm.dispatchEvent(new dom.window.Event('submit', { bubbles: true, cancelable: true }));
+  await tick();
+  assert.equal(calls[0][0], 'otp');
+  assert.equal(codeForm.querySelector('[data-code-submit]').textContent, 'Confirmar código');
+  assert.match(codeForm.querySelector('[data-code-step]').textContent, /Etapa 2.*confirme/i);
+  dom.window.close();
+});
+
 test('cadastro mostra quatro opt-ins desmarcados, não bloqueia recusa e confirma emissão/display separadamente', async () => {
   const { dom, mounted, calls } = setup();
   const panel = mounted.panel;

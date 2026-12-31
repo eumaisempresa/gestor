@@ -102,3 +102,30 @@ test('prova numérica aceita 0, 5 e 10, rejeita vazio/fora da faixa e pode repro
   assert.equal(calls.length, 0);
   dom.window.close();
 });
+
+test('sincronização após preencher o primeiro campo mantém tentativa, dados e permite reprovação sem novo início', async () => {
+  const { dom, win, calls } = await setup({ available: true, mode: 'boolean', title: 'Teste', rubric: ['A', 'B'], minTextChars: 150, minJustificationChars: 80 });
+  const finish = await start(win);
+  const areas = win.document.querySelectorAll('textarea');
+  const firstDraft = 'x'.repeat(195);
+  areas[0].value = firstDraft;
+  areas[0].dispatchEvent(new win.Event('input', { bubbles: true }));
+  win.EUPlusFrontStagingBridge.replaceLearningState({ modules: {}, books: {}, assessments: {}, certificates: {}, profile: {}, journey: {} }, () => true);
+  assert.equal(win.document.querySelectorAll('textarea')[0].value, firstDraft);
+  assert.equal(win.document.querySelectorAll('textarea')[0].disabled, false);
+  assert.equal(win.document.querySelectorAll('textarea')[1].disabled, false);
+  assert.match(win.document.querySelector('[role="status"]').textContent, /Tentativa iniciada/);
+  const currentAreas = win.document.querySelectorAll('textarea');
+  currentAreas[1].value = 'y'.repeat(80);
+  currentAreas[1].dispatchEvent(new win.Event('input', { bubbles: true }));
+  win.document.querySelectorAll('.rubric input')[0].click();
+  win.document.querySelectorAll('.rubric input')[1].click();
+  assert.equal(finish.disabled, false);
+  finish.click();
+  await tick();
+  assert.equal(calls.length, 1);
+  assert.equal(calls[0].fields.text, firstDraft);
+  assert.deepEqual(Array.from(calls[0].fields.rubricSelections), [true, true]);
+  assert.match(win.document.querySelector('[role="status"]').textContent, /Não aprovada pelo servidor/);
+  dom.window.close();
+});

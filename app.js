@@ -9,6 +9,9 @@
   let accessMode = 'temporary';
   let accountIdentity = null;
   let state = emptyState();
+  // A tentativa oficial vive no servidor, mas seus controles vivem nesta tela.
+  // Uma restauração assíncrona do progresso não pode destruir esse fechamento.
+  let activeOfficialAttempt = null;
 
   const CONTRIBUTION_MESSAGE = 'Você recebeu aqui conteúdo de qualidade, do tipo que normalmente custaria alto. Nós disponibilizamos para você crescer, com o EU+ ao seu lado, sem colocar preço no valor do seu desenvolvimento. Se a gratidão pelo que aprendeu te move, faça uma contribuição voluntária pelo link. E compartilhe e divulgue nossas trilhas de formação, para que outras pessoas também recebam.';
 
@@ -62,6 +65,16 @@
       return false;
     }
     if (typeof isCurrent === 'function' && !isCurrent()) return false;
+    if (activeOfficialAttempt && location.hash === `#prova/${activeOfficialAttempt.courseId}`) {
+      const localAssessment = state.assessments?.[activeOfficialAttempt.courseId];
+      state = nextState;
+      if (localAssessment && typeof localAssessment === 'object') {
+        state.assessments[activeOfficialAttempt.courseId] = localAssessment;
+      }
+      // A prova ativa mantém DOM, attemptToken e dados digitados; a sincronização
+      // apenas atualiza o estado não relacionado à prova.
+      return true;
+    }
     state = nextState;
     render();
     return true;
@@ -705,7 +718,7 @@
     const submit = async () => {
       if (!attempt) { status.textContent = 'Inicie a tentativa oficial antes de enviar.'; return; }
       const text = textArea.value.trim(), justification = justificationArea.value.trim();
-      if (!hasValidSession() || client.getSessionToken() !== attempt.sessionToken) { attempt = null; setAttemptControls(false); status.textContent = 'A sessão mudou ou expirou. Inicie uma nova tentativa oficial.'; return; }
+      if (!hasValidSession() || client.getSessionToken() !== attempt.sessionToken) { activeOfficialAttempt = null; attempt = null; setAttemptControls(false); status.textContent = 'A sessão mudou ou expirou. Inicie uma nova tentativa oficial.'; return; }
       if (!minimumText(text, Number(official.minTextChars) || 150)) { status.textContent = `A evidência textual precisa ter pelo menos ${Number(official.minTextChars) || 150} caracteres.`; textArea.focus(); return; }
       if (!minimumText(justification, Number(official.minJustificationChars) || 80)) { status.textContent = `A justificativa precisa ter pelo menos ${Number(official.minJustificationChars) || 80} caracteres.`; justificationArea.focus(); return; }
       if (!responsesComplete()) { status.textContent = numericAnswers ? 'Preencha cada critério com uma nota inteira de 0 a 10.' : 'Preencha todos os critérios da autoavaliação antes de enviar.'; return; }
@@ -719,11 +732,14 @@
         const assessment = ensureObject(state, 'assessments');
         assessment[course.course_id] = { ...assessment[course.course_id], text, justification, serverSubmitted: true, serverScore: result.score, serverPassed: result.passed === true };
         persist('Resultado recebido da avaliação oficial.');
+        activeOfficialAttempt = null;
         attempt = null; setAttemptControls(false); start.disabled = false;
         status.className = result.passed === true ? 'feedback' : 'feedback error';
         status.textContent = `Resultado oficial: ${result.score}%. ${result.passed === true ? 'Aprovada pelo servidor.' : 'Não aprovada pelo servidor.'}`;
       } catch (error) {
-        attempt = null; setAttemptControls(false); start.disabled = false;
+        // Falha de envio não invalida a tentativa nem apaga o rascunho.
+        // Nenhum novo envio automático é disparado.
+        setAttemptControls(true); start.disabled = false;
         status.className = 'feedback error';
         status.textContent = error?.message || 'Não foi possível enviar a avaliação oficial. Nenhum novo envio automático foi feito.';
       }
@@ -772,6 +788,7 @@
           const sessionToken = client.getSessionToken();
           if (!sessionToken) throw new Error('Sessão autenticada necessária.');
           attempt = { attemptToken: started.attemptToken, sessionToken, expiresAt: started.expiresAt };
+          activeOfficialAttempt = { courseId: course.course_id, attemptToken: started.attemptToken };
           setAttemptControls(true); status.className = 'status-line'; status.textContent = 'Tentativa iniciada. O prazo oficial é de 15 minutos; envie antes de expirar.';
         } catch (error) { start.disabled = false; status.textContent = error?.message || 'Não foi possível iniciar a tentativa oficial.'; }
       });
