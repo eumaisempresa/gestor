@@ -9,6 +9,9 @@
   let accessMode = 'temporary';
   let accountIdentity = null;
   let state = emptyState();
+  // Credenciais privadas de revogação ficam somente em memória nesta aba.
+  // Nunca entram no estado de aprendizagem, URL, exportação ou mensagens de log.
+  let privateRevocationCredentials = [];
   // A tentativa oficial vive no servidor, mas seus controles vivem nesta tela.
   // Uma restauração assíncrona do progresso não pode destruir esse fechamento.
   let activeOfficialAttempt = null;
@@ -48,10 +51,33 @@
     }));
   }
 
+  function validRevocationCredential(value) { return typeof value === 'string' && /^[a-f0-9]{64}$/i.test(value.trim()); }
+  function issuedRevocationCredential(result) {
+    const source = result && typeof result === 'object' ? result : {};
+    const issued = source.issued && typeof source.issued === 'object' ? source.issued : {};
+    return [source.displayRevocationToken, issued.displayRevocationToken, source.revocationToken, source.revocationCredential]
+      .find(validRevocationCredential) || '';
+  }
+  function rememberRevocationCredential(result) {
+    const token = issuedRevocationCredential(result).trim().toLowerCase();
+    if (token && !privateRevocationCredentials.includes(token)) privateRevocationCredentials = [...privateRevocationCredentials, token];
+    return Boolean(token);
+  }
+  function sanitizeLearningState(snapshot) {
+    const clean = cloneLearningState(snapshot);
+    Object.values(clean.certificates || {}).forEach((certificate) => {
+      if (certificate && typeof certificate === 'object') {
+        delete certificate.displayRevocationToken;
+        delete certificate.revocationToken;
+        delete certificate.revocationCredential;
+      }
+    });
+    return clean;
+  }
   function getLearningState() {
     const snapshot = {};
     LEARNING_SECTIONS.forEach((section) => { snapshot[section] = cloneLearningState(state[section] || {}); });
-    return snapshot;
+    return sanitizeLearningState(snapshot);
   }
 
   function replaceLearningState(snapshot, isCurrent) {
@@ -67,7 +93,7 @@
     if (typeof isCurrent === 'function' && !isCurrent()) return false;
     if (activeOfficialAttempt && location.hash === `#prova/${activeOfficialAttempt.courseId}`) {
       const localAssessment = state.assessments?.[activeOfficialAttempt.courseId];
-      state = nextState;
+      state = sanitizeLearningState(nextState);
       if (localAssessment && typeof localAssessment === 'object') {
         state.assessments[activeOfficialAttempt.courseId] = localAssessment;
       }
@@ -75,7 +101,7 @@
       // apenas atualiza o estado não relacionado à prova.
       return true;
     }
-    state = nextState;
+    state = sanitizeLearningState(nextState);
     render();
     return true;
   }
@@ -800,6 +826,45 @@
     Promise.resolve().then(() => client.getFinalAssessment(course.course_id)).then(renderOfficial).catch((error) => { status.className = 'feedback error'; status.textContent = error?.message || 'Não foi possível carregar a avaliação oficial. Nenhuma nova chamada foi feita.'; });
   }
 
+  function privateCredentialPanel() {
+    const section = el('section', 'panel private-credential-panel no-print');
+    section.setAttribute('aria-labelledby', 'private-credential-title');
+    const title = el('h2', '', 'Revogar exibição pública dos certificados desta conta');
+    title.id = 'private-credential-title';
+    const status = el('p', 'status-line');
+    status.setAttribute('role', 'status');
+    section.append(title, el('p', '', 'As credenciais abaixo são privadas. Elas não são códigos públicos, não entram no progresso ou na exportação e não devem ser publicadas. Usar uma credencial revoga a exibição pública associada, sem apagar o certificado privado.'), el('p', 'field-help', 'Para usar depois, sem sessão ou vínculo de conta, digite a credencial no campo abaixo. O envio só ocorre por uma integração de revogação explicitamente conectada e validada.'));
+    const reveal = el('div', 'private-credential-reveal');
+    privateRevocationCredentials.forEach((token, index) => {
+      const item = el('div', 'private-credential-item');
+      const code = el('code', 'private-credential-value', token);
+      code.setAttribute('aria-label', `Credencial privada de revogação ${index + 1}`);
+      const copy = actionButton('Copiar credencial', 'button button-secondary', () => {
+        if (window.navigator.clipboard?.writeText) window.navigator.clipboard.writeText(token).then(() => { status.textContent = 'Credencial copiada. Guarde-a em local privado.'; }).catch(() => { status.textContent = 'Não foi possível copiar automaticamente; use o botão de baixar.'; });
+        else { window.prompt('Copie a credencial privada e guarde-a em local privado:', token); status.textContent = 'Credencial pronta para copiar. Não a publique.'; }
+      });
+      const download = actionButton('Baixar credencial', 'button button-secondary', () => {
+        const blob = new Blob([`${token}\n`], { type: 'text/plain;charset=utf-8' });
+        const url = URL.createObjectURL(blob); const anchor = document.createElement('a'); anchor.href = url; anchor.download = 'euplus-credencial-revogacao.txt'; anchor.click(); URL.revokeObjectURL(url);
+        status.textContent = 'Credencial baixada. Guarde o arquivo em local privado e não o compartilhe.';
+      });
+      item.append(code, copy, download); reveal.appendChild(item);
+    });
+    if (!privateRevocationCredentials.length) reveal.append(el('p', 'field-help', 'Nenhuma credencial está sendo exibida nesta tela. Ela só aparece após uma emissão que a devolva explicitamente.'));
+    const label = el('label', 'field-label', 'Credencial privada para usar depois');
+    const input = el('input', 'text-input'); input.type = 'password'; input.autocomplete = 'off'; input.maxLength = 64; input.spellcheck = false; input.id = 'revocation-credential-input'; label.htmlFor = input.id;
+    const revoke = actionButton('Revogar exibição pública', 'button button-secondary', () => {
+      const token = input.value.trim();
+      if (!validRevocationCredential(token)) { status.textContent = 'Informe uma credencial privada válida de 64 caracteres hexadecimais.'; input.focus(); return; }
+      const handler = window.EUPlusCertificateRevocationClient;
+      if (!handler || typeof handler.revokeCertificateDisplayByToken !== 'function') { status.textContent = 'A integração de revogação está desabilitada; a credencial não foi enviada.'; return; }
+      revoke.disabled = true;
+      Promise.resolve(handler.revokeCertificateDisplayByToken(token)).then((result) => { status.textContent = result && result.revoked === true ? 'Exibição pública revogada.' : 'A credencial não foi aceita; nada foi alterado.'; }).catch(() => { status.textContent = 'Não foi possível revogar agora; a credencial não foi registrada nesta página.'; }).finally(() => { revoke.disabled = false; });
+    });
+    section.append(reveal, label, input, revoke, status);
+    return section;
+  }
+
   function renderCertificate(course) {
     const page = document.createElement('div');
     const wrap = el('div', 'certificate-wrap');
@@ -815,7 +880,7 @@
       const disabledPanel = el('section', 'panel no-print certificate-disabled');
       disabledPanel.setAttribute('aria-live', 'polite');
       disabledPanel.append(el('h2', '', 'Certificação temporariamente indisponível'), el('p', '', 'O formulário de certificado fica oculto enquanto EUPlusMF_CERTIFICATE_ENABLED estiver desabilitado. Nenhum nome, consentimento ou solicitação será coletado por esta tela.'), link('Voltar ao curso', `#curso/${course.course_id}`, 'button button-secondary'));
-      wrap.appendChild(disabledPanel);
+      wrap.append(disabledPanel, privateCredentialPanel());
       const nav = el('div', 'actions-row no-print');
       nav.appendChild(link('Voltar à trilha', '#trilha'));
       wrap.appendChild(nav);
@@ -856,7 +921,8 @@
         const displayToken = issued && issued.displayRevocationToken;
         const validDisplayToken = displayToken === undefined || displayToken === null || (typeof displayToken === 'string' && (!displayToken.trim() || /^[a-f0-9]{64}$/i.test(displayToken.trim())));
         if (!issued || typeof issued !== 'object' || Object.keys(issued).some((key) => !allowedIssueKeys.has(key)) || issued.issued !== true || (issued.replayed !== undefined && typeof issued.replayed !== 'boolean') || (issued.operationalLink !== undefined && typeof issued.operationalLink !== 'string') || typeof issued.verificationCode !== 'string' || !issued.verificationCode.trim() || typeof issued.issuedAt !== 'string' || !issued.issuedAt.trim() || !Number.isFinite(Date.parse(issued.issuedAt)) || typeof issued.printedName !== 'string' || !issued.printedName.trim() || !validDisplayToken) throw new Error('Emissão não confirmada pelo servidor.');
-        const certificate = { issued: true, verificationCode: issued.verificationCode, issuedAt: issued.issuedAt, printedName: issued.printedName, ...(typeof displayToken === 'string' && displayToken.trim() ? { displayRevocationToken: displayToken.trim() } : {}) };
+        rememberRevocationCredential(issued);
+        const certificate = { issued: true, verificationCode: issued.verificationCode, issuedAt: issued.issuedAt, printedName: issued.printedName };
         state.certificates[course.course_id] = certificate; persist('Certificado emitido e confirmado pelo servidor.');
         paper.replaceChildren(el('div', 'certificate-mark', 'EU+'), el('h1', 'certificate-title', 'Certificado de Formação do Gestor'), el('p', 'certificate-name', issued.printedName), el('p', 'certificate-course', course.title), el('p', 'certificate-date', `Data de emissão: ${new Date(issued.issuedAt).toLocaleDateString('pt-BR')}`), el('p', 'certificate-verification', `Código de verificação: ${issued.verificationCode}`));
         learning.replaceChildren(); paper.classList.remove('hidden'); print.classList.remove('hidden'); certStatus.textContent = 'Certificado emitido. Impressão disponível; exibição pública continua independente.';
@@ -880,6 +946,7 @@
     form.append(label, input, el('p', 'field-help', 'A avaliação oficial usa a entrega e a rubrica já apresentadas no curso. O curso local, Book e progresso não substituem resposta server-side.'), consentLabel, displayLabel, el('p', 'field-help', 'A exibição pública não é requisito de certificado e nenhum campo de exibição é incluído na saída privada.'), el('div', 'actions-row no-print'));
     form.querySelector('.actions-row').append(issue, print); form.appendChild(certStatus); wrap.append(form, paper, learning);
     const nav = el('div', 'actions-row no-print'); nav.append(link('Voltar ao curso', `#curso/${course.course_id}`), link('Voltar à trilha', '#trilha')); wrap.appendChild(nav);
+    wrap.appendChild(privateCredentialPanel());
     page.appendChild(wrap); setMain(page);
   }
 
@@ -1041,6 +1108,15 @@
     replaceLearningState: replaceLearningState,
     getMode: function () { return accessMode; },
     normalizeLegacy: normalizeLegacyState
+  };
+  // O adapter de emissão entrega o retorno bruto aqui; o segredo nunca é
+  // devolvido ao chamador nem persistido no estado de aprendizagem.
+  window.EUPlusCertificateDelivery = {
+    receiveIssueResult: function (result) {
+      const accepted = rememberRevocationCredential(result);
+      if (accepted && location.hash.startsWith('#certificado/')) render();
+      return accepted;
+    }
   };
   function loadCurriculum() {
     if (accessMode === 'locked' || curriculumLoading) return;

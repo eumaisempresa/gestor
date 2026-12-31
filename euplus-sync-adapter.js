@@ -31,6 +31,22 @@
       normalizeLegacy: function (value) { return bridge.normalizeLegacy(value); }
     });
     var client = root.EUPlusCourseClient.createClient({ enabled: enabled, bridgeUrl: root.EUPlusMF_BRIDGE_URL, bridgeOrigin: root.EUPlusMF_BRIDGE_ORIGIN, frontId: frontId, consent: false, certificateEnabled: root.EUPlusMF_CERTIFICATE_ENABLED === true });
+    if (typeof client.revokeCertificateDisplayByToken === 'function') {
+      root.EUPlusCertificateRevocationClient = Object.freeze({
+        revokeCertificateDisplayByToken: function (token) { return client.revokeCertificateDisplayByToken(token); }
+      });
+    }
+    ['issueCourseCertificate', 'issueGuestCourseCertificate'].forEach(function (method) {
+      if (root.EUPlusMF_CERTIFICATE_ENABLED !== true || typeof client[method] !== 'function') return;
+      var issue = client[method];
+      client[method] = function () {
+        var courseId = arguments[0];
+        return issue.apply(client, arguments).then(function (result) {
+          if (root.EUPlusCertificateDelivery && typeof root.EUPlusCertificateDelivery.receiveIssueResult === 'function') root.EUPlusCertificateDelivery.receiveIssueResult(result, courseId);
+          return result;
+        });
+      };
+    });
     if (root.location && root.location.origin === root.EUPlusMF_SITE_ORIGIN && typeof client.getFinalAvailabilityReadOnly === 'function') root.EUPlusFinalAvailabilityClient = Object.freeze({ getFinalAvailabilityReadOnly: function (courseId) { return client.getFinalAvailabilityReadOnly(courseId); } });
     root.EUPlusAssessmentClient = {
       hasSession: function () { return typeof client.getSessionToken === 'function' && Boolean(client.getSessionToken()); },
