@@ -50,8 +50,8 @@ test('saveCourseProgress envia somente campos oficiais e não altera avaliação
     window: b.hostWindow,
     document: b.document,
   });
-  client.setOptIn(true);
-  client.setSessionToken('synthetic-session', { emailVerified: true });
+  client.setSessionToken('synthetic-session', { emailVerified: true, saveProgressConsent: true });
+  assert.equal(client.isOptedIn(), true);
   const progress = {
     modulos: { '1': { concluido: true, campoIndevido: 'remover' } },
     books: { '1': { concluido: true, text: 'x'.repeat(80) } },

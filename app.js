@@ -8,6 +8,7 @@
   // Conteúdo aberto: cadastro e sincronização são opcionais e não controlam a navegação.
   let accessMode = 'temporary';
   let accountIdentity = null;
+  let accountSaveConsent = false;
   let state = emptyState();
   // Credenciais privadas de revogação ficam somente em memória nesta aba.
   // Nunca entram no estado de aprendizagem, URL, exportação ou mensagens de log.
@@ -29,10 +30,10 @@
 
   function persist(message) {
     if (typeof recordCompletionDates === 'function') recordCompletionDates();
-    if (accessMode === 'account') {
+    if (accessMode === 'account' && accountSaveConsent) {
       // Progresso de conta só é persistido pelo servidor após consentimento e confirmação.
       // A chave histórica local não é associada a uma identidade verificada: não ler nem gravar nela.
-      saveStatus.textContent = message || 'Andamento atualizado neste navegador; aguardando confirmação da conta.';
+      saveStatus.textContent = message || 'Andamento salvo na conta somente após confirmação do serviço.';
     } else {
       saveStatus.textContent = accessMode === 'temporary' ? 'Seu progresso ainda não está sendo salvo na sua conta. Se fechar ou recarregar esta página, as respostas podem se perder.' : 'Valide seu e-mail para acessar a trilha.';
     }
@@ -718,51 +719,47 @@
   }
 
   function showFinalAvailabilityStatus(course, heading) {
-    const status = el('p', 'status-line', 'Consultando disponibilidade da prova final…');
+    const status = el('p', 'status-line', 'Consultando disponibilidade da prova oficial…');
     status.setAttribute('role', 'status');
     heading.appendChild(status);
     const client = window.EUPlusFinalAvailabilityClient;
     if (!client || typeof client.getFinalAvailabilityReadOnly !== 'function') {
-      status.textContent = 'Não foi possível confirmar a disponibilidade da prova final agora.';
+      status.textContent = 'Não foi possível confirmar a prova oficial: serviço não conectado.';
       return;
     }
     try {
       Promise.resolve(client.getFinalAvailabilityReadOnly(course.course_id)).then((result) => {
         status.textContent = result && result.available === true
-          ? 'Disponibilidade da prova final confirmada pela ponte.'
+          ? 'Disponibilidade da prova oficial confirmada pelo serviço oficial.'
           : result && result.available === false
-            ? 'A prova final não está disponível para consulta neste curso.'
-            : 'Não foi possível confirmar a disponibilidade da prova final agora.';
+            ? 'A prova oficial não está disponível para consulta neste curso.'
+            : 'Não foi possível confirmar a prova oficial: serviço não conectado.';
       }).catch(() => {
-        status.textContent = 'Não foi possível confirmar a disponibilidade da prova final agora.';
+        status.textContent = 'Não foi possível confirmar a prova oficial: serviço não conectado.';
       });
     } catch (_) {
-      status.textContent = 'Não foi possível confirmar a disponibilidade da prova final agora.';
+      status.textContent = 'Não foi possível confirmar a prova oficial: serviço não conectado.';
     }
   }
 
   function renderAssessment(course) {
     const page = document.createElement('div');
     const heading = el('section', 'page-heading');
-    heading.append(el('p', 'eyebrow', 'EU+ GESTOR · AVALIAÇÃO FINAL OFICIAL'), el('h1', '', 'Avaliação final'), el('p', '', 'O conteúdo, a tentativa, a correção e a pontuação desta prova vêm exclusivamente do serviço oficial EU+.'));
+    heading.append(el('p', 'eyebrow', 'EU+ GESTOR · PROVA OFICIAL'), el('h1', '', 'Prova oficial de certificação'), el('p', '', 'Esta prova oficial é diferente da mini-prova aplicada de estudo. O conteúdo, a tentativa, a correção e a pontuação vêm exclusivamente do serviço oficial EU+.'));
     const actions = el('div', 'heading-actions no-print');
     actions.append(link('← Voltar ao curso', `#curso/${course.course_id}`), link('Abrir Book', `#book/${course.course_id}`));
     heading.appendChild(actions);
     page.appendChild(heading);
     const wrap = el('div', 'content-wrap narrow');
     const panel = el('section', 'assessment-card');
-    const status = el('p', 'status-line', 'Carregando o conteúdo oficial da avaliação…');
+    const status = el('p', 'status-line', 'Consultando disponibilidade da prova oficial…');
     status.setAttribute('role', 'status');
     panel.append(status);
     wrap.appendChild(panel); page.appendChild(wrap); setMain(page);
 
     const client = window.EUPlusAssessmentClient;
-    if (!client || typeof client.getFinalAssessment !== 'function') {
-      status.textContent = 'A prova oficial exige sessão autenticada e permanece indisponível nesta integração.';
-      return;
-    }
-    if (!client.hasSession || !client.hasSession()) {
-      status.textContent = 'Entre ou cadastre-se na área de acesso para carregar a prova oficial. Estudar continua aberto sem conta.';
+    if (!client || typeof client.getFinalAssessment !== 'function' || typeof client.getFinalAvailabilityReadOnly !== 'function') {
+      status.textContent = 'Prova oficial indisponível: o serviço oficial não está conectado.';
       return;
     }
     let attempt = null;
@@ -774,6 +771,7 @@
     let answers = [];
     let rubricInputs = [];
     let numericAnswers = false;
+    let availabilityConfirmed = false;
 
     const minimumText = (value, min) => typeof value === 'string' && value.trim().length >= min;
     const hasValidSession = () => Boolean(client.hasSession && client.hasSession() && client.getSessionToken && client.getSessionToken());
@@ -787,6 +785,7 @@
       && minimumText(justificationArea?.value, Number(official?.minJustificationChars) || 80)
       && responsesComplete());
     const refreshSubmitState = () => { if (finish) finish.disabled = !canSubmit(); };
+    const refreshStartState = () => { if (start) start.disabled = !availabilityConfirmed || !hasValidSession(); };
     const setAttemptControls = (enabled) => {
       if (textArea) textArea.disabled = !enabled;
       if (justificationArea) justificationArea.disabled = !enabled;
@@ -833,7 +832,7 @@
     const renderOfficial = (data) => {
       if (!data || data.available !== true) throw new Error('A avaliação final oficial não está disponível para este curso.');
       official = data;
-      panel.replaceChildren(el('p', 'eyebrow', 'CONTEÚDO OFICIAL'), el('h2', '', data.title || 'Avaliação final'), el('p', '', data.challenge || ''), el('p', '', data.deliverable ? `Entregável: ${data.deliverable}` : ''));
+      panel.replaceChildren(el('p', 'eyebrow', 'CONTEÚDO DA PROVA OFICIAL'), el('h2', '', data.title || 'Prova oficial de certificação'), el('p', '', data.challenge || ''), el('p', '', data.deliverable ? `Entregável: ${data.deliverable}` : ''));
       numericAnswers = data.mode === 'numeric';
       if (numericAnswers && Array.isArray(data.rubric)) {
         data.rubric.forEach((criterion) => {
@@ -866,7 +865,8 @@
         panel.appendChild(rubric);
       }
       start = actionButton('Iniciar tentativa oficial', 'button button-secondary', async () => {
-        if (!client.hasSession || !client.hasSession()) { status.textContent = 'Sessão autenticada necessária.'; return; }
+        if (!availabilityConfirmed) { status.textContent = 'A disponibilidade oficial ainda não foi confirmada.'; return; }
+        if (!hasValidSession()) { status.textContent = 'Sessão autenticada necessária.'; refreshStartState(); return; }
         start.disabled = true; status.textContent = 'Iniciando tentativa oficial…';
         try {
           const started = await client.startFinalAssessment(course.course_id);
@@ -880,9 +880,17 @@
       });
       finish = actionButton('Enviar avaliação oficial', 'button button-primary', submit); finish.disabled = true;
       panel.append(start, finish, status);
-      status.textContent = 'Conteúdo oficial carregado. Inicie uma tentativa para habilitar respostas e envio.';
+      refreshStartState();
+      status.textContent = 'Prova oficial carregada. Inicie uma tentativa oficial para habilitar respostas e envio.';
     };
-    Promise.resolve().then(() => client.getFinalAssessment(course.course_id)).then(renderOfficial).catch((error) => { status.className = 'feedback error'; status.textContent = error?.message || 'Não foi possível carregar a avaliação oficial. Nenhuma nova chamada foi feita.'; });
+    Promise.resolve().then(() => client.getFinalAvailabilityReadOnly(course.course_id)).then((availability) => {
+      if (!availability || availability.available !== true) throw new Error(availability && availability.available === false
+        ? 'A prova oficial não está disponível para este curso.'
+        : 'Não foi possível confirmar a disponibilidade da prova oficial.');
+      availabilityConfirmed = true;
+      if (!hasValidSession()) throw new Error('Prova oficial indisponível sem sessão autenticada. Estudar continua aberto sem conta.');
+      return client.getFinalAssessment(course.course_id);
+    }).then(renderOfficial).catch((error) => { status.className = 'feedback error'; status.textContent = error?.message || 'Prova oficial indisponível: não foi possível carregar o serviço. Nenhuma nova chamada foi feita.'; });
   }
 
   function privateCredentialPanel() {
@@ -933,7 +941,7 @@
     heading.append(el('p', 'eyebrow', 'EU+ GESTOR · RECONHECIMENTO'), el('h1', '', 'Certificado de conclusão'), el('p', '', enabled ? `Para solicitar o certificado de ${course.title}, é necessário cadastro autenticado, consentimento explícito e aprovação na avaliação final oficial com pelo menos 70%. Books, quizzes, atividades e autoavaliação não são gates.` : 'O serviço de certificação está desligado nesta versão. Você pode continuar estudando livremente: Books, quizzes, atividades e autoavaliação são opcionais e não condicionam o acesso.'));
     const req = el('section', 'panel');
     req.append(el('h2', '', 'Requisito'), el('p', '', `Resultado local de aprendizagem: ${progress.assessmentScore}% · não substitui a prova oficial.`), el('p', '', 'A elegibilidade e a nota consideradas para emissão vêm exclusivamente do servidor.'));
-    const status = el('p', 'feedback error', enabled ? 'A prova oficial ainda não foi iniciada.' : 'A emissão, prova oficial, impressão e exportação permanecem bloqueadas enquanto o gate público estiver desligado.');
+    const status = el('p', 'feedback error', enabled ? 'Emissão bloqueada: entre na conta, aceite a emissão, informe o nome completo e conclua a prova oficial com pelo menos 70%.' : 'A emissão, prova oficial, impressão e exportação permanecem bloqueadas enquanto o serviço oficial estiver desligado.');
     req.appendChild(status); wrap.append(heading, req);
     if (!enabled) {
       const disabledPanel = el('section', 'panel no-print certificate-disabled');
@@ -955,11 +963,17 @@
     let officialAssessmentEligible = false;
     let certificateConsentSaved = false;
     let displayConsentSaved = false;
+    let confirmedIssueChoice = false;
+    let confirmedDisplayChoice = false;
+    let issueConsentNonce = 0;
+    let displayConsentNonce = 0;
     const hasFullCertificateName = () => input.value.trim().length >= 3 && input.value.trim().split(/\s+/).filter(Boolean).length >= 2;
     const refreshIssueAvailability = () => {
       if (!issue) return;
       const hasSession = typeof enabled.hasSession === 'function' && enabled.hasSession();
       issue.disabled = !(hasFullCertificateName() && consent.checked && certificateConsentSaved && (!displayConsent.checked || displayConsentSaved) && hasSession && officialAssessmentEligible && !pendingCertificateIssue);
+      issue.title = issue.disabled ? 'Emissão exige sessão autenticada, consentimento de emissão, nome completo impresso e prova oficial aprovada com pelo menos 70%.' : 'Emitir certificado';
+      issue.setAttribute('aria-disabled', issue.disabled ? 'true' : 'false');
     };
     function officialAssessmentStatus(remote) {
       const finalAssessment = remote && remote.finalAssessment;
@@ -1008,7 +1022,8 @@
       if (!enabled.hasSession()) { certStatus.textContent = 'Sessão autenticada necessária.'; return; }
       const issueContext = { generation: identityGeneration, mode: accessMode, identity: accountIdentity };
       pendingCertificateIssue = issueContext;
-      issue.disabled = true; print.classList.add('hidden'); paper.classList.add('hidden'); learning.classList.add('hidden');
+      issue.disabled = true; consent.disabled = true; displayConsent.disabled = true;
+      print.classList.add('hidden'); paper.classList.add('hidden'); learning.classList.add('hidden');
       try {
         certStatus.textContent = 'Confirmando elegibilidade remota…';
         const remote = await enabled.getCourseCertificationStatus(course.course_id);
@@ -1031,22 +1046,61 @@
       }
       finally {
         if (pendingCertificateIssue === issueContext) pendingCertificateIssue = null;
-        refreshIssueAvailability();
+        if (issueContextIsCurrent(issueContext)) {
+          consent.disabled = false;
+          displayConsent.disabled = false;
+          refreshIssueAvailability();
+        }
       }
     });
     consent.addEventListener('change', async () => {
       if (!enabled) { consent.checked = false; return; }
+      const choice = consent.checked;
+      const nonce = ++issueConsentNonce;
+      const requestIdentity = { generation: identityGeneration, mode: accessMode, identity: accountIdentity };
+      const isCurrent = () => nonce === issueConsentNonce && issueContextIsCurrent(requestIdentity);
       certificateConsentSaved = false;
-      try { const result = await enabled.setCertificateConsent(consent.checked); if (!result || result.saved !== true || result.certificateConsent !== consent.checked || result.certificateIssueConsent !== consent.checked) throw new Error('Consentimento de emissão não confirmado pelo servidor.'); certStatus.textContent = consent.checked ? 'Consentimento de emissão confirmado.' : 'Consentimento de emissão revogado.'; } catch (error) { consent.checked = !consent.checked; certStatus.textContent = error.message || 'Consentimento não confirmado.'; }
-      if (consent.checked) certificateConsentSaved = true;
-      if (!consent.checked) { paper.replaceChildren(); learning.replaceChildren(); paper.classList.add('hidden'); learning.classList.add('hidden'); print.classList.add('hidden'); }
-      refreshIssueAvailability();
+      consent.disabled = true;
+      try {
+        const result = await enabled.setCertificateConsent(choice);
+        if (!isCurrent()) return;
+        if (!result || result.saved !== true || result.certificateConsent !== choice || result.certificateIssueConsent !== choice) throw new Error('Consentimento de emissão não confirmado pelo servidor.');
+        confirmedIssueChoice = choice;
+        certificateConsentSaved = choice;
+        certStatus.textContent = choice ? 'Consentimento de emissão confirmado.' : 'Consentimento de emissão revogado.';
+        if (!choice) { paper.replaceChildren(); learning.replaceChildren(); paper.classList.add('hidden'); learning.classList.add('hidden'); print.classList.add('hidden'); }
+      } catch (error) {
+        if (!isCurrent()) return;
+        consent.checked = confirmedIssueChoice;
+        certificateConsentSaved = confirmedIssueChoice;
+        certStatus.textContent = error.message || 'Consentimento não confirmado.';
+      } finally {
+        if (isCurrent()) { consent.disabled = false; refreshIssueAvailability(); }
+      }
     });
     displayConsent.addEventListener('change', async () => {
       if (!enabled) { displayConsent.checked = false; return; }
+      const choice = displayConsent.checked;
+      const nonce = ++displayConsentNonce;
+      const requestIdentity = { generation: identityGeneration, mode: accessMode, identity: accountIdentity };
+      const isCurrent = () => nonce === displayConsentNonce && issueContextIsCurrent(requestIdentity);
       displayConsentSaved = false;
-      try { const result = await enabled.setCertificateDisplayConsent(displayConsent.checked); if (!result || result.saved !== true || result.certificateDisplayConsent !== displayConsent.checked || !Array.isArray(result.revocationTokens)) throw new Error('Consentimento de exibição não confirmado pelo servidor.'); displayConsentSaved = true; certStatus.textContent = displayConsent.checked ? 'Consentimento de exibição confirmado separadamente.' : 'Consentimento de exibição revogado; certificado privado preservado.'; } catch (error) { displayConsent.checked = !displayConsent.checked; certStatus.textContent = error.message || 'Consentimento não confirmado.'; }
-      refreshIssueAvailability();
+      displayConsent.disabled = true;
+      try {
+        const result = await enabled.setCertificateDisplayConsent(choice);
+        if (!isCurrent()) return;
+        if (!result || result.saved !== true || result.certificateDisplayConsent !== choice || !Array.isArray(result.revocationTokens)) throw new Error('Consentimento de exibição não confirmado pelo servidor.');
+        confirmedDisplayChoice = choice;
+        displayConsentSaved = choice;
+        certStatus.textContent = choice ? 'Consentimento de exibição confirmado separadamente.' : 'Consentimento de exibição revogado; certificado privado preservado.';
+      } catch (error) {
+        if (!isCurrent()) return;
+        displayConsent.checked = confirmedDisplayChoice;
+        displayConsentSaved = confirmedDisplayChoice;
+        certStatus.textContent = error.message || 'Consentimento não confirmado.';
+      } finally {
+        if (isCurrent()) { displayConsent.disabled = false; refreshIssueAvailability(); }
+      }
     });
     input.addEventListener('input', () => { paper.classList.add('hidden'); learning.classList.add('hidden'); print.classList.add('hidden'); refreshIssueAvailability(); });
     if (!enabled) issue.disabled = true;
@@ -1162,7 +1216,7 @@
   function updateAccountControls() {
     exportButton.hidden = accessMode !== 'account';
     clearButton.hidden = accessMode !== 'account';
-    saveStatus.textContent = accessMode === 'account' ? 'Cadastro ativo somente quando a sincronização for confirmada pelo serviço.' : 'Seu progresso ainda não está sendo salvo na sua conta. Se fechar ou recarregar esta página, as respostas podem se perder.';
+    saveStatus.textContent = accessMode === 'account' && accountSaveConsent ? 'Salvamento em conta autorizado; cada gravação depende de confirmação do serviço.' : accessMode === 'account' ? 'Conta autenticada, mas o salvamento não foi autorizado. Este andamento fica só nesta sessão e pode se perder ao recarregar.' : 'Seu progresso ainda não está sendo salvo na sua conta. Se fechar ou recarregar esta página, as respostas podem se perder.';
   }
   exportButton.addEventListener('click', () => {
     const blob = new Blob([JSON.stringify({ exportedAt: new Date().toISOString(), app: 'EU+ Gestor', state: getLearningState() }, null, 2)], { type: 'application/json;charset=utf-8' });
@@ -1278,6 +1332,7 @@
     // Eventos de expiração/bloqueio nunca fecham conteúdo público nem rotas diretas.
     const nextMode = detail.mode === 'account' ? 'account' : 'temporary';
     const nextIdentity = typeof detail.identityKey === 'string' ? detail.identityKey : '';
+    accountSaveConsent = detail.saveConsent === true;
     if (accessMode === 'account' && nextMode !== 'account') {
       clearLearningState('A sessão da conta foi encerrada; o estado local foi limpo.');
       accountIdentity = null;
@@ -1292,7 +1347,7 @@
     // a previously visible Book (or any other learning screen) in the main area.
     render();
     if (accessMode === 'account' && detail.isNewAccount === true) saveStatus.textContent = 'Andamento local pronto; confirmação do salvamento em conta pendente.';
-    if (accessMode === 'temporary') saveStatus.textContent = 'Seu progresso ainda não está sendo salvo na sua conta. Se fechar ou recarregar esta página, as respostas podem se perder.';
+    if (accessMode === 'temporary') { accountSaveConsent = false; saveStatus.textContent = 'Seu progresso ainda não está sendo salvo na sua conta. Se fechar ou recarregar esta página, as respostas podem se perder.'; }
     loadCurriculum();
   });
   updateAccountControls();

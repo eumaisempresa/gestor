@@ -27,10 +27,11 @@ async function setup(assessment, submissionResult = { submitted: true, score: 20
   win.HTMLElement.prototype.scrollIntoView = () => {};
   let sessionToken = 'session-token';
   const calls = [];
-  win.EUPlusAssessmentClient = {
-    hasSession: () => Boolean(sessionToken),
-    getSessionToken: () => sessionToken,
-    getFinalAssessment: async () => assessment,
+	win.EUPlusAssessmentClient = {
+	  hasSession: () => Boolean(sessionToken),
+	  getSessionToken: () => sessionToken,
+	  getFinalAvailabilityReadOnly: async () => ({ available: true }),
+	  getFinalAssessment: async () => assessment,
     startFinalAssessment: async () => ({ started: true, attemptToken: TOKEN, expiresAt: '2099-01-01T00:00:00Z' }),
     submitFinalAssessment: async (courseId, attemptToken, fields) => { calls.push({ courseId, attemptToken, fields }); return submissionResult; }
   };

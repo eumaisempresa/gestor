@@ -29,7 +29,7 @@
     return {
       modules: passedModules, books: completedBooks, total: modules.length, assessment,
       profileTools, profileToolsTotal: profileModules.length,
-      complete: modules.length > 0 && passedModules === modules.length && completedBooks === modules.length
+      complete: modules.length > 0 && passedModules === modules.length
         && profileTools === profileModules.length && assessment
     };
   }

@@ -17,6 +17,12 @@ jobs:
     steps:
       - name: Obter arquivos
         uses: actions/checkout@v4
+      - name: Preparar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Instalar dependência DOM dos testes
+        run: npm install --prefix "$RUNNER_TEMP/euplus-test-deps" --no-save jsdom@22.1.0
       - name: Extrair pacote inicial
         run: |
           if [ -f gestor-release.zip ]; then
@@ -24,11 +30,15 @@ jobs:
             rm gestor-release.zip
           fi
       - name: Validar trilha e portal
+        env:
+          NODE_PATH: ${{ runner.temp }}/euplus-test-deps/node_modules
         run: |
           python3 scripts/build_curriculum.py
           python3 -m unittest discover -s tests -v
-          node --test tests/test_progress.js
-          node --check app.js
+          node --test tests/*.js
+          find . -type f -name '*.js' -not -path './.git/*' -print0 | xargs -0 -n1 node --check
+          python3 -m compileall -q scripts tests
+          git diff --check
       - name: Registrar arquivos iniciais
         run: |
           if git ls-files --error-unmatch gestor-release.zip >/dev/null 2>&1; then

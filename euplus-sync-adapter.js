@@ -53,6 +53,7 @@
     root.EUPlusAssessmentClient = {
       hasSession: function () { return typeof client.getSessionToken === 'function' && Boolean(client.getSessionToken()); },
       getSessionToken() { return typeof client.getSessionToken === 'function' ? client.getSessionToken() : null; },
+      getFinalAvailabilityReadOnly: function (courseId) { return typeof client.getFinalAvailabilityReadOnly === 'function' ? client.getFinalAvailabilityReadOnly(courseId) : Promise.reject(new Error('Consulta read-only de disponibilidade indisponível.')); },
       getFinalAssessment: function (courseId) { return client.getFinalAssessment(courseId); },
       startFinalAssessment: function (courseId) { return client.startFinalAssessment(courseId); },
       submitFinalAssessment: function (courseId, attemptToken, fields) { return client.submitFinalAssessment(courseId, attemptToken, fields); }

@@ -7,6 +7,7 @@ const { JSDOM } = require('jsdom');
 const ROOT = path.join(__dirname, '..');
 const read = (file) => fs.readFileSync(path.join(ROOT, file), 'utf8');
 const tick = () => new Promise((resolve) => setImmediate(resolve));
+const deferred = () => { let resolve; let reject; const promise = new Promise((r, j) => { resolve = r; reject = j; }); return { promise, resolve, reject }; };
 const courseId = 'curso-01';
 const state = { modules: {}, books: {}, assessments: {}, certificates: {}, profile: {}, journey: {} };
 const DISPLAY_TOKEN = 'd'.repeat(64);
@@ -22,8 +23,8 @@ function fetchFixture(url) {
 function makeClient(calls, overrides = {}) {
   return {
     hasSession: () => true,
-    setCertificateConsent: async (value) => { calls.push(['issue-consent', value]); return { saved: true, certificateConsent: value, certificateIssueConsent: value }; },
-    setCertificateDisplayConsent: async (value) => { calls.push(['display-consent', value]); return { saved: true, certificateDisplayConsent: value, revocationTokens: value ? [DISPLAY_TOKEN] : [] }; },
+    setCertificateConsent: async (value) => { calls.push(['issue-consent', value]); return overrides.issueConsent ? overrides.issueConsent(value) : { saved: true, certificateConsent: value, certificateIssueConsent: value }; },
+    setCertificateDisplayConsent: async (value) => { calls.push(['display-consent', value]); return overrides.displayConsent ? overrides.displayConsent(value) : { saved: true, certificateDisplayConsent: value, revocationTokens: value ? [DISPLAY_TOKEN] : [] }; },
     getCourseCertificationStatus: async (id) => { calls.push(['status', id]); return overrides.status || { courseId: id, eligible: true, certificateConsent: true, finalAssessment: { submitted: true, complete: true, passed: true, score: 85 } }; },
     issueCourseCertificate: async (id, name) => { calls.push(['issue', id, name]); return overrides.issue || issueResponse; },
   };
@@ -171,5 +172,51 @@ test('DOM Gestor preserva emissão quando entrega de credencial ocorre antes do 
   assert.match(win.document.querySelector('.certificate-paper').textContent, /TESTE-GESTOR-DELIVERY/);
   assert.match(win.document.body.textContent, /Certificado emitido/);
   assert.equal(win.document.querySelector('[data-certificate-terms-consent]').checked, true);
+  dom.window.close();
+});
+
+test('DOM Gestor ignora consentimento de emissão fora de ordem, bloqueia durante chamada e reverte falha', async () => {
+  const requests = new Map();
+  const { dom, win } = await setup({
+    issueConsent: (choice) => {
+      const request = deferred();
+      requests.set(choice, request);
+      return request.promise;
+    }
+  });
+  const consent = win.document.querySelector('[data-certificate-terms-consent]');
+  consent.checked = true;
+  consent.dispatchEvent(new win.Event('change', { bubbles: true }));
+  assert.equal(consent.disabled, true);
+  consent.checked = false;
+  consent.dispatchEvent(new win.Event('change', { bubbles: true }));
+  requests.get(true).resolve({ saved: true, certificateConsent: true, certificateIssueConsent: true });
+  await tick();
+  assert.equal(consent.checked, false);
+  assert.equal(consent.disabled, true);
+  requests.get(false).reject(new Error('falha remota'));
+  await tick(); await tick();
+  assert.equal(consent.checked, false);
+  assert.equal(consent.disabled, false);
+  assert.match(win.document.querySelector('.certificate-wrap .status-line').textContent, /falha remota/i);
+  dom.window.close();
+});
+
+test('DOM Gestor bloqueia alterações de consentimento durante emissão pendente', async () => {
+  const request = deferred();
+  const { dom, win } = await setup({ issue: request.promise });
+  await issueWithConsent(win);
+  const consent = win.document.querySelector('[data-certificate-terms-consent]');
+  const displayConsent = win.document.querySelector('[data-certificate-display-consent]');
+  const issue = win.document.querySelector('.certificate-wrap button.button-primary');
+  issue.click();
+  await tick();
+  assert.equal(issue.disabled, true);
+  assert.equal(consent.disabled, true);
+  assert.equal(displayConsent.disabled, true);
+  request.resolve(issueResponse);
+  await tick(); await tick();
+  assert.equal(consent.disabled, false);
+  assert.equal(displayConsent.disabled, false);
   dom.window.close();
 });
