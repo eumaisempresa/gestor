@@ -5,6 +5,7 @@ const path = require('node:path');
 
 const ROOT = path.join(__dirname, '..');
 const VERSION = '20270101-p0-findings-1';
+const APP_VERSION = '20270101-mobile-focus-1';
 const INDEX = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
 
 const UPDATED_SCRIPTS = [
@@ -17,10 +18,11 @@ const UPDATED_SCRIPTS = [
   'euplus-sync-adapter.js',
 ];
 
-test('página principal referencia todos os JS alterados com a versão de sincronização atual', () => {
+test('página principal referencia app.js com a versão nova e os demais JS com suas versões atuais', () => {
   for (const script of UPDATED_SCRIPTS) {
     const escaped = script.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    assert.match(INDEX, new RegExp(`src="${escaped}\\?v=${VERSION}"`), `referência sem versão atual: ${script}`);
+    const expectedVersion = script === 'app.js' ? APP_VERSION : VERSION;
+    assert.match(INDEX, new RegExp(`src="${escaped}\\?v=${expectedVersion}"`), `referência sem versão atual: ${script}`);
   }
 });
 
@@ -29,6 +31,7 @@ test('página principal não conserva versões anteriores nos JS alterados', () 
     const escaped = script.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
     const match = INDEX.match(new RegExp(`src="${escaped}\\?v=([^"\\s]+)"`));
     assert.ok(match, `script sem query version: ${script}`);
-    assert.equal(match[1], VERSION, `versão divergente: ${script}`);
+    const expectedVersion = script === 'app.js' ? APP_VERSION : VERSION;
+    assert.equal(match[1], expectedVersion, `versão divergente: ${script}`);
   }
 });
